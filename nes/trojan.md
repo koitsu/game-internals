@@ -224,7 +224,7 @@ L_C070:
 ```
 
 There is nothing special about the values at ROM $C070-C07F, nor their offset.
-The only thing unique about the values is that none of them are sequential.
+The only thing unique about the values is that most of them are not sequential.
 
 # Miscellaneous
 
