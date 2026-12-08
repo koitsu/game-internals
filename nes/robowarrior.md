@@ -1,4 +1,4 @@
-# Robowarrior
+# RoboWarrior
 
 ## RAM Locations
 
@@ -46,7 +46,7 @@
 As a kid, I learned of this trick from
 [Nintendo Power (Issue #9, page 78)](https://archive.org/details/Nintendo_Power_Issue001-Issue127/Nintendo%20Power%20Issue%20009%20November-December%201989).
 Years later I was surprised to see that GameFAQs and other websites on
-Robowarrior had no information it.
+RoboWarrior had no information it.
 
 There are some Japanese web pages that cover this trick, so it's safe to
 assume outside of Nintendo Power, this wasn't well-known in the
@@ -68,7 +68,7 @@ the nesdev forum.
 
 ## Features of debug mode
 
-- Unlimited items
+- Unlimited item use
 - Stage select: press Up + Left + Select on Controller 1
 - Disable collision detection: Start (pause game), hold Select + B on
   Controller 1, Start (unpause).  Keep holding Select + B to walk through objects and walls
@@ -95,7 +95,22 @@ Once these conditions are met:
 
 Debug mode is now enabled.
 
-## 6502 code
+## Game Genie equivalent
+
+You can use Game Genie code `PAZGGP` to enable debug mode.
+
+This only works when starting the game (reset or power-cycle).  It does not work once the
+game is already running.
+
+The code changes the initial value for debug mode, by changing $C124 from $00 to $01.
+The 6502 code for this is located at $C123-C127:
+
+```
+L_C123: lda #$00            ; With GG code, this becomes lda #$01
+        sta $01ED
+```
+
+## 6502 code for conditions
 
 The code which requires all these conditions is in the last (8th) PRG bank of the
 game, which is hard-wired to $C000-FFFF in ROM space.  The subroutine is $C6B0:
@@ -128,7 +143,7 @@ L_C61E: rts
 
 ## Miscellaneous
 
-* Values greater than $01 for debug mode (i.e. $02 to $FF) are treated as if
-debug mode is enabled.  Other subroutines which use $01ED only bother to check
-if the value is either zero (BEQ) or non-zero (BNE).
+- Values greater than $01 for debug mode (i.e. $02 to $FF) are treated as if
+  debug mode is enabled.  Other subroutines which use $01ED only bother to check
+  if the value is either zero (BEQ) or non-zero (BNE).
 
