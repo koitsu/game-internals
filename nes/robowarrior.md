@@ -12,7 +12,7 @@
 | $01B9   | 1    | Background music loop check ($01=Looped 1+ times, $00=Never looped) |
 | $01C6   | 1    | Energy metre, 8-tick ($FF=Full, $7F=1 missing, $3F=2 missing, etc.) |
 | $01C7   | 1    | Life pods ("tanks") ($0F=4, $07=3, $03=2, $01=1)                    |
-| $01ED   | 1    | Debug mode (unlimited items) ($01=Enabled, $00=Disabled)            |
+| $01ED   | 1    | Debug mode ($01=Enabled, $00=Disabled) (see "Debug mode")           |
 | $0528   | 1    | Last enemy killed (see "Enemies")      
 
 # Controller Input
@@ -40,31 +40,6 @@
 | $01   | Skraug                             |
 
 # Debug mode
-
-## History
-
-As a kid, I learned of this trick from
-[Nintendo Power (Issue #9, page 78)](https://archive.org/details/Nintendo_Power_Issue001-Issue127/Nintendo%20Power%20Issue%20009%20November-December%201989).
-Years later I was surprised to see that GameFAQs and other websites on
-RoboWarrior had no information it.
-
-There are some Japanese web pages that cover this trick, so it's safe to
-assume outside of Nintendo Power, this wasn't well-known in the
-English-speaking world:
-
-* https://urawaza.in/fc/bomberking.htm
-* http://marie.saiin.net/~capsule/game/waza_fc_ha.html
-* http://www5f.biglobe.ne.jp/~famicom/Urawaza/FC/BomberKing.htm
-* http://huurinsou.blog61.fc2.com/blog-entry-807.html (defunct)
-* http://hirobee.oops.jp/famikontalk/mugenzou.htm (attempts to download files on visit)
-
-In late 2016 I did
-[a write-up of this trick](https://forums.nesdev.org/viewtopic.php?t=14846)
-on the nesdev forum, but decided to import it here for safe keeping.
-
-I've also amended it to include the relevancy of the background music
-needing to loop at least once, which was reverse-engineered by ruadath on
-the nesdev forum.
 
 ## Features of debug mode
 
@@ -147,4 +122,29 @@ L_C61E: rts
 - Values greater than $01 for debug mode (i.e. $02 to $FF) are treated as if
   debug mode is enabled.  Other subroutines which use $01ED only bother to check
   if the value is either zero (BEQ) or non-zero (BNE).
+
+## History
+
+As a kid, I learned of this trick from
+[Nintendo Power (Issue #9, page 78)](https://archive.org/details/Nintendo_Power_Issue001-Issue127/Nintendo%20Power%20Issue%20009%20November-December%201989).
+Years later I was surprised to see that GameFAQs and other websites on
+RoboWarrior had no information it.
+
+There are some Japanese web pages that cover this trick, so it's safe to
+assume outside of Nintendo Power, this wasn't well-known in the
+English-speaking world:
+
+* https://urawaza.in/fc/bomberking.htm
+* http://marie.saiin.net/~capsule/game/waza_fc_ha.html
+* http://www5f.biglobe.ne.jp/~famicom/Urawaza/FC/BomberKing.htm
+* http://huurinsou.blog61.fc2.com/blog-entry-807.html (defunct)
+* http://hirobee.oops.jp/famikontalk/mugenzou.htm (attempts to download files on visit)
+
+In late 2016 I did
+[a write-up of this trick](https://forums.nesdev.org/viewtopic.php?t=14846)
+on the nesdev forum, but decided to import it here for safe keeping.
+
+I've also amended it to include the relevancy of the background music
+needing to loop at least once, which was reverse-engineered by ruadath on
+the nesdev forum.
 
