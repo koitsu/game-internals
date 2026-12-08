@@ -39,7 +39,7 @@
 | $02   | Grunt                              |
 | $01   | Skraug                             |
 
-# Unlimited items mode
+# Debug mode
 
 ## History
 
@@ -66,6 +66,13 @@ I've also amended it to include the relevancy of the background music
 needing to loop at least once, which was reverse-engineered by ruadath on
 the nesdev forum.
 
+## Features of debug mode
+
+- Unlimited items
+- Stage select: press Up + Left + Select on Controller 1
+- Disable collision detection: Start (pause game), hold Select + B on
+  Controller 1, Start (unpause).  Keep holding Select + B to walk through objects and walls
+
 ## The trick 
 
 The following conditions must be met:
@@ -78,10 +85,15 @@ The following conditions must be met:
 - Must shoot/kill a Lurcher
 - ...with the normal weapon only
 - ...while facing downward (final shot that kills the Lurcher must be done while facing down)
+
+Once these conditions are met:
+
 - Press Select to go into the Inventory screen
 - Move the cursor to Energy Tank item (far left, 2nd from top), but DO NOT use it yet!
 - On Controller 2 press and hold Up and Left
 - On Controller 1 press A twice (attempt to use the Energy Tank)
+
+Debug mode is now enabled.
 
 ## 6502 code
 
