@@ -102,8 +102,8 @@ You can use Game Genie code `PAZGGP` to enable debug mode.
 This only works when starting the game (reset or power-cycle).  It does not work once the
 game is already running.
 
-The code changes the initial value for debug mode, by changing $C124 from $00 to $01.
-The 6502 code for this is located at $C123-C127:
+The code changes the initial debug mode value by changing $C124 from $00 to $01.  The
+6502 code for this is located at $C123-C127:
 
 ```
 L_C123: lda #$00            ; With GG code, this becomes lda #$01
