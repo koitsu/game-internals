@@ -72,7 +72,7 @@ the nesdev forum.
 - Stage select: press Up + Left + Select on Controller 1
 - Disable collision detection: on Controller 1: press Start (pause), press (and hold) Select + B, then Start (unpause).
   Keep holding Select + B to walk through objects and walls.  You can also use this feature to access hidden rooms
-  normally accessed via the top of the screen.
+  normally accessed via the top of the screen
 
 ## The trick 
 
