@@ -126,7 +126,7 @@ L_C6B0: lda $0528           ; Ensure last enemy killed was a Lurcher
 L_C61E: rts
 ```
 
-# Miscellaneous
+## Miscellaneous
 
 * Values greater than $01 for debug mode (i.e. $02 to $FF) are treated as if
 debug mode is enabled.  Other subroutines which use $01ED only bother to check
