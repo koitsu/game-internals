@@ -12,7 +12,7 @@
 | $01B9   | 1    | Background music loop check ($01=Looped 1+ times, $00=Never looped) |
 | $01C6   | 1    | Energy metre, 8-tick ($FF=Full, $7F=1 missing, $3F=2 missing, etc.) |
 | $01C7   | 1    | Life pods ("tanks") ($0F=4, $07=3, $03=2, $01=1)                    |
-| $01ED   | 1    | Debug mode ($01=Enabled, $00=Disabled) (see "Debug mode")           |
+| $01ED   | 1    | Debug mode ($01=Enabled, $00=Disabled) (see "Debug Mode")           |
 | $0528   | 1    | Last enemy killed (see "Enemies")      
 
 # Controller Input
@@ -39,9 +39,9 @@
 | $02   | Grunt                              |
 | $01   | Skraug                             |
 
-# Debug mode
+# Debug Mode
 
-## Features of debug mode
+## Features
 
 - Unlimited item use
 - Stage select: press Up + Left + Select on Controller 1
