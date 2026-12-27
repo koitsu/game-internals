@@ -1,0 +1,59 @@
+# Attack of the Killer Tomatoes (U)
+
+Attack of the Killer Tomatoes (USA).nes
+
+- MD5: f97b6e5a2137143e2ca0f006d58cd690
+- SHA1: aee9881c78580ad6bda54afac39f4bea0edbee99
+- SHA256: e13df3405c6cdadc5748ca19781f03344547934a7d2643844b9b482e0894cc50
+
+## A private message: ROB LOVES SANDY
+
+1. Lose all your lives while you still have a continue left (you begin with two).
+2. When the screen goes black, hold **A + B + Down + Left** on controller 1 and keep holding.
+3. Instead of TRY AGAIN you read **ROB LOVES SANDY**.
+
+Confirmed: tried in the emulator.
+
+## Test functions that are switched off
+
+The program still has the makers' buttons for "cannot be hurt" (**A + B + Start**), "the counter does not run" (**A + Start**) and "end the stage" (**B + Start + Up**). All three are switched off in the cartridge and do nothing.
+
+Tried, but it did not work: they are blocked in the finished game.
+
+## Technical details
+
+Mapper 1, 8x16K PRG, 16x8K CHR. NMI $CF63, RESET $FFF1, IRQ $CFC4.
+
+Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+
+Pad routine: the controllers are read at bank 7 $D2B8. Buttons in `$0461`.
+Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+
+### Test functions in the pause
+
+All of these are for the pause or a text screen (held and new buttons in `$0461`):
+
+- **A + B + Start** (bank 7 $EE74): switches bits 6 and 7 of `$04CF` on or off. With bit 6 on, $F1E9 no longer takes anything from `$0722`, which is your energy: **you cannot be hurt**. With bit 7 on, the counter `$0718` at $F500 never runs down.
+- **A + Start**: switches only bit 7.
+- **B + Start + Up** (bank 7 $D6D6): sets bit 0 of `$26`, which ends the stage. (Switched off, see below.)
+- **A + B + Down + Left** on the text screen (bank 2 $B34D): shows another text ($B586).
+
+One more condition was not worked out: the code at $EE5D looks at `$04D0` and a byte at $CF62 first, so a part of it may be switched off in the finished game.
+
+**Correction: A + B + Start and A + Start cannot work in this cartridge.** Right before them the code at $EE68 tests the fixed ROM byte $CF62. It is $80, so the game always jumps over both checks (`bit CF62; bmi EE92`). The makers switched them off. Tried in MesenCE (26 December 2026): `$04CF` stays 0, in play and in the pause. B + Start + Up was tried once in the pause and did nothing (`$26` stayed 0).
+
+### Other places with more than one button
+
+- bank 2 $B34D: `lda 0461; cmp #C6; bne B35F; lda #86; sta EA; lda #B5; sta EB; jmp B367` (A + B + Down + Left)
+- bank 7 $D6D6: `lda 0461; cmp #58; bne D6EF; stx 31; lda 26; ora #01; sta 26; lda #FF` (B + Start + Up)
+- bank 7 $EE74: `lda 0461; cmp #D0; bne EE86; lda 04CF; eor #C0; sta 04CF; jmp EE92; and #80` (A + B + Start)
+
+### Read again in the code (26 December 2026)
+
+**A + B + Down + Left**: bank 2 $B325 chooses a text and puts its address into `$EA`/`$EB`. `$0716` = 0 (opening): $B519, the names of the makers. `$0716` not 0 and `$EA` = 0: $B5B9, DESIGNED BY ROB & FRANK HARRIS LAM. `$EA` not 0: normally $B55B, **TRY AGAIN**; with `$0461` = $C6 (held, exactly these four): $B586, **ROB LOVES SANDY**. `$EA` is made 1 at bank 0 $8AFA, when the lives `$0718` are 0 and a continue is left (`$0717`, 2 at the start, $837E). $8AFA also sets the lives back to 3. The buttons are read once, when the text starts ($A9EF).
+
+**B + Start + Up is switched off too.** $D6BD: when `$30` is 5 or more, $D6CD tests the same fixed byte $CF62 = $80 and `bmi` always leaves before the buttons are compared. When `$30` is below 5, Start alone does the same thing (it ends the scene): the demo and the opening.
+
+To test: `$0718` = 0 and `$0717` = 1 or 2 when you lose a life; hold the four buttons; `$EA` = $86 and `$EB` = $B5 when the text starts.
+
+Seen in MesenCE (26 December 2026): `$0718` = 0 and `$0717` = 2 were set by hand. The four buttons were held from the moment of $8AFA (last life lost): `$EB` = $B5 and the words ROB LOVES SANDY came in place of TRY AGAIN.

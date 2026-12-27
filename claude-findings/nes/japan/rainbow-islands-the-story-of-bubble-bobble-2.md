@@ -1,0 +1,65 @@
+# Rainbow Islands - The Story of Bubble Bobble 2 (J)
+
+Rainbow Islands - The Story of Bubble Bobble 2 (Japan).nes
+
+- MD5: 5772b9af3bf7efa401dbf620af591f55
+- SHA1: 4353b46dac24244e1f48ec9231631011567c67e3
+- SHA256: 4297801650429ff7da7ae6c8a754de45a17b4b2b45f770dfad86e2461509f1a3
+
+## Sound test
+
+1. On the title screen press **Up, Left, Right, Down, A, B, A, Up**. SOUND SELECT opens.
+2. **A** goes to the next number, **B** goes back, **Start** plays.
+
+Confirmed: tried in the emulator.
+
+## Choose the round
+
+1. On the title screen press **Left, B, Right, Up, Down, Left, Right, B**.
+2. Press **A** to change the number (1 to 7).
+3. Press **Start** to begin there.
+
+Confirmed: tried in the emulator.
+
+## All power-ups
+
+This works only once in a game.
+
+1. While you play, press **Start** for a pause.
+2. Press **B, A, A, Up, Down, Down, B, Right**.
+3. Press **Start** again. You have three power-ups at once. Which ones exactly was not checked; one is a helper that follows you.
+
+Confirmed: tried in the emulator.
+
+## Technical details
+
+Mapper 2, 8x16K PRG, no CHR ROM. NMI $E438, RESET $DB4A, IRQ $E481.
+
+Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+
+Pad routine: the controllers are read at bank 7 $DC8B. Buttons in `$00`, `$01`, `$02`, `$F7`.
+Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+
+### Result: no secret button code found
+
+Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
+
+A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+
+### Words in the program
+
+These words were found as text: SOUND SELECT. They can be part of an ordinary menu; no button code that leads to them was found.
+
+### Secrets: three codes
+
+New presses (`$F7`) go into a list of eight, newest first, at `$05AD`-`$05B4` (bank 7 $D850). $D86A compares it with a table (pointers $D885). The tables are also newest first:
+
+- $D88B `08 80 40 80 04 01 02 08`: sound select ($D7EE), number up to $28.
+- $D893 `40 01 02 04 08 01 40 02`: round select ($D8A3). `$05AA` goes up by one, `$0502` is the round.
+- $D89B `01 40 04 04 08 80 80 40`: in the pause ($E3F3, $D7CD). `$24` gets its three low bits set. Bit 1 is the helper that follows; bit 2 seems to be speed; the names were not read from the item code. `$05B5` lets it work only once.
+
+To test: watch `$05AA`, `$05FD`, `$24` and `$05B5`.
+
+Seen in MesenCE (26 December 2026): on the title the first code shows SOUND SELECT 00, the second one WORLD 1 (`$05AA` = 1). A game was not started from there.
+
+Seen in MesenCE (26 December 2026): in the pause of WORLD 1X1 the code set `$24` from 0 to 7 and `$05B5` to 1. What the three power-ups do was not seen.
