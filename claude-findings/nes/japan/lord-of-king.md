@@ -10,14 +10,14 @@ Lord of King, The (Japan).nes
 
 The first four codes are for the title screen. The American version, [Astyanax](../usa/astyanax.md), has the same codes.
 
-## Sound test
+### Sound test
 
 1. On the title screen press **Down, Right, Left, Up, Down, Right, Left**.
 2. Press **Start**. There are 19 numbers to listen to.
 
 Confirmed: tried in the emulator.
 
-## Watch the cutscenes
+### Watch the cutscenes
 
 1. On the title screen press **Up, Up, Down, Down, Down, A, B**.
 2. Press **Start**.
@@ -27,7 +27,7 @@ There is a **ninth scene**: in this viewer press **B, A, A, B, A, Up, Down**, th
 
 Confirmed: tried in the emulator.
 
-## Stage select
+### Stage select
 
 1. On the title screen press **Down, Left, Right, B, B, B, B**.
 2. Press **Start**.
@@ -35,7 +35,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## No hits from enemies
+### No hits from enemies
 
 In the game you start next, enemies no longer hurt you. Falling into a hole still costs a life.
 

@@ -6,7 +6,9 @@ Baseball Stars (USA).nes
 - SHA1: 290aa75dcdd8c7bde995107cca200cb03c314875
 - SHA256: b4f8e66953cff6e8a5cab2e95f06c21a39bc9a280b641b15cb93238f0ed12bcb
 
-## A team of star players, by a riddle
+## Secrets
+
+### A team of star players, by a riddle
 
 What you get: a new team that is far better than any other new team. Its first pitcher has 70 points; in a normal new team he has 33.
 
@@ -19,7 +21,7 @@ What you get: a new team that is far better than any other new team. Its first p
 
 Confirmed: tried in the emulator.
 
-## A team of women, by another riddle
+### A team of women, by another riddle
 
 What you get: a new team whose players are women. They are not stronger than the players of a normal new team.
 

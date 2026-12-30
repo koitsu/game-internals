@@ -6,7 +6,9 @@ Battle Baseball (Japan).nes
 - SHA1: f914daafb1a61a5a3a9779d4ccbf67015fec23d1
 - SHA256: 05eb07849254b8d9520d2455c97b23af779d93190a647be727b01c89f89931cb
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen hold **A + B + Start + Up**.
 2. The SOUND TEST opens, with numbers for the music (BGM) and the sound effects (SE).

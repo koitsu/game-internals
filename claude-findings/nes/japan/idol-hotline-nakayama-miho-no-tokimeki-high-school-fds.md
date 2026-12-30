@@ -30,7 +30,9 @@ Idol Hotline - Nakayama Miho no Tokimeki High School (Japan) (DV 6).fds
 - SHA1: 64c4ede350a9f706724512fa23bb8bbe63fa5d07
 - SHA256: 8dc491987f438b438025b9785eb32e98b742de0c370ef355ac23fbd72f8482b3
 
-## Hidden message
+## Secrets
+
+### Hidden message
 
 1. On the title screen press **Select 164 times**, then **Start**.
 2. In the menu hold **Down + Left** and choose the entry that is not one of the normal ways to play.

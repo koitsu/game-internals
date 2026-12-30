@@ -6,7 +6,9 @@ Ring King (USA).nes
 - SHA1: 1dd98b2b9a755341b031f21ea92f624de4dac566
 - SHA256: e4b5989bc51d4c970ce52a6bf50c215a1edf58eba025b3882f97b835b3a6b452
 
-## Your boxer never gets tired
+## Secrets
+
+### Your boxer never gets tired
 
 The boxer of player 1 (blue, on the left) loses no energy, so he cannot be worn down and knocked out. He can still lose on points. The price: the game no longer gives you a real password, so you cannot save your boxer.
 

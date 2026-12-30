@@ -6,7 +6,9 @@ Galaxy 5000 - Racing in the 51st Century (USA).nes
 - SHA1: 3930e3b329c1af5e0d6375f168b1f44d29903892
 - SHA256: 061c5fe6cf39d5ee0b2df65ddb09242f698365b00f24d5b613545d8ee36a57a8
 
-## Dr. Dave's cheat screen
+## Secrets
+
+### Dr. Dave's cheat screen
 
 A menu in which you choose the planet, the race and the car. It also has a sound test.
 
@@ -19,7 +21,7 @@ If it does not work, a button was missed; try again on the title screen.
 
 Confirmed: tried in the emulator.
 
-## See the ending
+### See the ending
 
 1. Lose the game, so that **Game Over** appears without any continues left.
 2. On controller 1, press **Left, Up, B, Left, Up, B**, one after the other, without long pauses.

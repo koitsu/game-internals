@@ -6,7 +6,9 @@ Aigina no Yogen - Balubalouk no Densetsu Yori (Japan).nes
 - SHA1: 5bf36c36e6f3b37650b8aaff585b1b9966920b3e
 - SHA256: f446c02a006b8ad803100c9b4a8433fbace03822b3126325630838011cc43d8b
 
-## How to pick things up
+## Secrets
+
+### How to pick things up
 
 This is a normal control of the game, but it is easy to miss. The manual may explain it; we cannot tell.
 
@@ -17,7 +19,7 @@ This is a normal control of the game, but it is easy to miss. The manual may exp
 
 Confirmed in the emulator. (The five things were put next to the player there by hand.)
 
-## Other secrets
+### Other secrets
 
 No secret button code was found in the parts of the code that check the buttons.
 

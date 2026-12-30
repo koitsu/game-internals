@@ -6,7 +6,9 @@ Fist of the North Star (USA).nes
 - SHA1: c3051cc517d661c164cedb4fc15d2958ab862ccc
 - SHA256: 3dc55cd062eb2d1a5d5d9352d9ad96a064afd07393e1327edf6f9002c9697a78
 
-## Hidden doors
+## Secrets
+
+### Hidden doors
 
 At certain places in stages 2, 3 and 6 you can walk through a door to another part of the stage.
 
@@ -18,7 +20,7 @@ The two doors that were looked at are drawn as open doorways, so they are easy t
 
 Confirmed for one pair of doors in stage 2: tried in the emulator.
 
-## Leftover
+### Leftover
 
 Other tools of the developers (a stage select and a start with full power) are still in the game, but they are switched off.
 

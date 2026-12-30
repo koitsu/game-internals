@@ -12,7 +12,9 @@ Madou Senki - Deep Dungeon (Japan).fds
 - SHA1: 190081dd13f2677deee4c353389acc07fff9c3cd
 - SHA256: a47ef4dabcea58976e07fa718f2dea3d63e6c0c22ae6f57d425166499f10c468
 
-## Hit every time
+## Secrets
+
+### Hit every time
 
 In a fight, hold exactly **A + Right** on **controller 2** while you choose the attack. By the code your blow then always lands, and with a special result that looks like a critical hit.
 

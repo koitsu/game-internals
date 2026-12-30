@@ -6,7 +6,9 @@ Rough World (Japan).nes
 - SHA1: 47621d6ed790bd873f8698671b1af99456de1db2
 - SHA256: 3a467ff32b24a5131ae183d97ab06edd6f0aee1c4114b9fdb251d9b4b217cb5c
 
-## Sound test and more continues
+## Secrets
+
+### Sound test and more continues
 
 1. On the title screen press **B** exactly **33 times**.
 2. Press **Start**. A menu opens. **Select** moves between its lines:

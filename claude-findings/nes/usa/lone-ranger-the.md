@@ -6,7 +6,9 @@ Lone Ranger, The (USA).nes
 - SHA1: 08940c5a8c0c593c7ec008660e1eb64a5f68206b
 - SHA256: c5e6f21e35768306e930b8c7383f09fedc3190411b34faad4fd99152a9ca6b7b
 
-## Area select and full supplies
+## Secrets
+
+### Area select and full supplies
 
 1. On the password screen enter **0810783032512** and choose the end of the entry.
 2. The game answers "GO AHEAD!" and asks for ZAPPER or CONTROLLER.

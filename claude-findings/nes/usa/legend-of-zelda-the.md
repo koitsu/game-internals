@@ -6,14 +6,16 @@ Legend of Zelda, The (USA) (Rev 1).nes
 - SHA1: 4671517d72d09799403f6c672cd2b395933e926e
 - SHA256: 44e33dc0a6fb663b98908ea761b33bbd77ca5092f25c624b10bf2a97e5406a5a
 
-## Start with the second quest
+## Secrets
+
+### Start with the second quest
 
 1. Register a new file with the name **ZELDA**. More letters after it do no harm.
 2. The file is shown with a sword, the mark of the second quest.
 
 Confirmed: tried in the emulator.
 
-## Save without dying
+### Save without dying
 
 1. Press **Start** to open the item screen.
 2. Hold **Up + A** on **controller 2**.

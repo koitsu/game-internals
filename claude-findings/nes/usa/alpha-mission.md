@@ -6,7 +6,9 @@ Alpha Mission (USA).nes
 - SHA1: 8c3486bf53f171efd3d64c1e24fbbdbd789be4c1
 - SHA256: 5e4f90524bf1fe1b592f8f1b2d7150430962f7c5a170f769f192cdd5be552c78
 
-## Continue after Game Over
+## Secrets
+
+### Continue after Game Over
 
 What you get: the next game goes on in the stage where you lost, and you keep your score.
 

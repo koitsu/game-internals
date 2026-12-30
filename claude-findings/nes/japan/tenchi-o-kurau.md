@@ -12,7 +12,9 @@ Tenchi o Kurau (Japan).nes
 - SHA1: edfc348a244a94c99853b7578ccdd06bf4de2d9a
 - SHA256: 5ef6a6dc083a604fc9d44c18c1936591496d49a6e6e172f9829d9e7669115912
 
-## The counterspell against Si Ma Yi's thunder
+## Secrets
+
+### The counterspell against Si Ma Yi's thunder
 
 This is a riddle of the story, not a cheat. It works as in the American version, [Destiny of an Emperor](../usa/destiny-of-an-emperor.md).
 
@@ -24,7 +26,7 @@ It is the same in both Japanese versions of the game.
 
 Not run in the Japanese game. Its code for this is the same as in the American version, where it was confirmed by the user.
 
-## Other secrets
+### Other secrets
 
 No other secret button code was found in the parts of the code that check the buttons.
 

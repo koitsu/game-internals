@@ -10,7 +10,7 @@ Abadox (Japan).nes
 
 There are three codes for the title screen. They are the same as in the [American version](../usa/abadox.md). Enter them while the title shows PUSH START KEY, one button at a time, on controller 1. After one wrong button the attempt is lost until the title screen comes round again.
 
-## Power refill
+### Power refill
 
 Each time you end a pause, your ship gets the laser, more speed, shield hits and its satellites.
 
@@ -20,7 +20,7 @@ Each time you end a pause, your ship gets the laser, more speed, shield hits and
 
 Confirmed: tried in the emulator.
 
-## Invincible, with power refill and stage select
+### Invincible, with power refill and stage select
 
 1. On the title screen press **A, A, Up, B, B, Down, A, B**.
 2. If you like, press a button for the stage (see the table below).
@@ -30,7 +30,7 @@ Without a stage button you are invincible from stage 1.
 
 Confirmed: tried in the emulator.
 
-## Stage select
+### Stage select
 
 1. On the title screen press **Left, Up, Right, Down, Up, Right, Left, Down**.
 2. Press the button for the stage:
@@ -49,14 +49,14 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Watch the ending
+### Watch the ending
 
 1. Enter the stage select code above.
 2. Press **B**, then **A**, then **Start**.
 
 Confirmed: tried in the emulator.
 
-## Invincible after finishing the game
+### Invincible after finishing the game
 
 1. Finish the game without the stage select or a power code.
 2. Play again. You are now invincible until you press Reset or switch off.

@@ -6,7 +6,9 @@ Willow (USA).nes
 - SHA1: 4df3205b69fe5dd3ed8d7db2cd65c00ac8a2dfbc
 - SHA256: 49b92340fca6d5e3622c8eaba449207d1bdcb8fbcf75a46cf09dced247d7ef12
 
-## Cheat passwords
+## Secrets
+
+### Cheat passwords
 
 Enter one of these passwords. Mind the capital and small letters. The I in the second one is a capital i.
 
@@ -36,7 +38,7 @@ Which numbers lead where was not written down.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 A code of 16 buttons for the same cheats is still in the game, but it does nothing.
 

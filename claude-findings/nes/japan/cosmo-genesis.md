@@ -6,7 +6,9 @@ Cosmo Genesis (Japan).nes
 - SHA1: 73c658e6306d0b7cfd8e35e2c4ffddf8ddb6689b
 - SHA256: fc9a67e74b62b67055f7aeb135ef03a8e25a6358df81008f0ac211075a1a9f1a
 
-## Start with the mission already done
+## Secrets
+
+### Start with the mission already done
 
 You start the game with nothing left to destroy.
 

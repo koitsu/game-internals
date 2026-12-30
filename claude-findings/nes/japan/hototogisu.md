@@ -6,7 +6,9 @@ Hototogisu (Japan).nes
 - SHA1: aacdbf31df8c924d3eb975dc9e2e7b70e4718d49
 - SHA256: c6d8eafed87bd4815e89665cb797415d4bad64e9d28d7aff02b708bddee938f8
 
-## See the trailer again
+## Secrets
+
+### See the trailer again
 
 The game has a trailer, like a film. The code only makes it play once more. It is not a continue.
 

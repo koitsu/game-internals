@@ -6,7 +6,9 @@ Shufflepuck Cafe (Japan).nes
 - SHA1: 234d4a1d6ac469608b39508709bdfd74e6f999fd
 - SHA256: be413fae2e0e3450ff86c54a633b1fa9911b23463ab88788b0133aaf8cb55e81
 
-## Start with five points
+## Secrets
+
+### Start with five points
 
 1. In the picture of the café there is one place where, by the code, you can press **Up** exactly **20 times**. Which one it is, is not known yet.
 2. Confirm. By the code every match now begins with 5 points for you.

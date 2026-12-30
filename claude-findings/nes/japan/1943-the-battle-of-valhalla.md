@@ -6,7 +6,9 @@
 - SHA1: 950c2aced4c1d4c47e988f96c77447349f3cb5ab
 - SHA256: 678623df3ea111871700ed2e7d05c51f46da2dd36a28947c67ceba163b2c16a8
 
-## Rapid fire
+## Secrets
+
+### Rapid fire
 
 Holding **B** on controller 1 then fires by itself, very fast. You need an extra controller in the expansion port of the Famicom.
 
@@ -16,7 +18,7 @@ Holding **B** on controller 1 then fires by itself, very fast. You need an extra
 
 Confirmed in the emulator. (The controller in the expansion port was imitated by a script.)
 
-## Leftover
+### Leftover
 
 Speed-up and test buttons for the developers on controller 2 are still in the game, but they do not work. The [American version](../usa/1943.md) has the same leftover rapid fire.
 

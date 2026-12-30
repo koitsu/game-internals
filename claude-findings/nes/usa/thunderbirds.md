@@ -6,7 +6,9 @@ Thunderbirds (USA).nes
 - SHA1: 155108009fbf581e5dbb115a64dc29a4fa47f87d
 - SHA256: 35f7b23437340133ead7dbcbf9a9bd3f6d82cf2ff1150e0e63908c453b353bbb
 
-## Skip a stage
+## Secrets
+
+### Skip a stage
 
 1. Press **Start** to pause.
 2. Hold **A + B + Select + Up + Left** and press **Start**.

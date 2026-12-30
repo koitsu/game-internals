@@ -6,7 +6,9 @@ Alien 3 (USA).nes
 - SHA1: a6732e8c1c262be949a27c821eda144cb7dc1a28
 - SHA256: 0d3e5af7e703c892e470edf1b19a2bb5531682dd0e01e7b9677954846c7ca2ad
 
-## Skip the stage
+## Secrets
+
+### Skip the stage
 
 1. Press **Start** to pause the game.
 2. Press **Left, Right, Up, Down, Left, Right, A, B, A, B**, one at a time.

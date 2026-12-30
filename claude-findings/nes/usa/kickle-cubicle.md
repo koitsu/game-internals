@@ -6,7 +6,9 @@ Kickle Cubicle (USA).nes
 - SHA1: 0c2a482047176bc4877af5b4b0fdbea5ce132cd5
 - SHA256: 41894aefb3a52d3f02175a4b5c364c4f6cea356af7b61b3252cd6cff40211912
 
-## Hidden menu: Special Game at once
+## Secrets
+
+### Hidden menu: Special Game at once
 
 1. Hold **Down** on controller 1 while you switch the console on or press **Reset**. The screen stays empty and light blue. That is the menu.
 2. Press one of these:
@@ -20,7 +22,7 @@ Kickle Cubicle (USA).nes
 
 Confirmed: tried in the emulator, except B on controller 2, which comes from reading the game's code.
 
-## Sound test
+### Sound test
 
 1. Hold **A + B** on controller 2 while you switch the console on or press **Reset**.
 2. The screen SOUND COLLECTION opens. **A** and **B** change the number, the **D-pad** plays it.
@@ -28,7 +30,7 @@ Confirmed: tried in the emulator, except B on controller 2, which comes from rea
 
 Confirmed: tried in the emulator.
 
-## A jewel that finishes the round
+### A jewel that finishes the round
 
 1. Hold **A** on controller 2 at the moment the title opening ends. A different picture appears and a sound plays.
 2. Play. In some rounds a small jewel appears after about 10 seconds. Touch it, and the round is finished at once.

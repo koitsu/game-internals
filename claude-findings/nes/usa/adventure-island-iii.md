@@ -6,7 +6,9 @@ Adventure Island 3 (USA).nes
 - SHA1: dae249756b7a511ba31bbb6f1a6c9c1f0b96a7c5
 - SHA256: 4d232816c6f47e99466e8debbb00ccc81e76df8064a3bd59bde662ffffae8472
 
-## Stage select
+## Secrets
+
+### Stage select
 
 You also start with one of each of the eight items.
 

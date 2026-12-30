@@ -6,7 +6,9 @@ Hello Kitty World (Japan).nes
 - SHA1: c7f744be2e59b9238e6b61fe3f8110b1d96aa77e
 - SHA256: caff435cc4f53b31ac1fca72492fb8ae50c5963abd82b8cbefe8b16eb0f8ab63
 
-## Sound test at the very end
+## Secrets
+
+### Sound test at the very end
 
 1. Finish the game and wait until the names of the makers are over and a still picture stays.
 2. Press **A + B + Select + Start** together, all at the same moment. Nothing on the screen changes.

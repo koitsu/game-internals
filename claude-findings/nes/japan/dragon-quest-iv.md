@@ -12,7 +12,9 @@ Dragon Quest IV - Michibikareshi Monotachi (Japan) (Rev 1).nes
 - SHA1: ee0afb257550ed358546889457f88967c5e420fa
 - SHA256: d5646b69e1ba48e1a83b4555efd6d5dbeddaf52e4f4d653374b195b7af2bac04
 
-## Statistics page
+## Secrets
+
+### Statistics page
 
 Shows a page with numbers about your games at the poker table: how often you had each winning hand, your records, and the coins you have bet and won in all.
 

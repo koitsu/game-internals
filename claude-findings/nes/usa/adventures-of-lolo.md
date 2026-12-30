@@ -10,7 +10,7 @@ Adventures of Lolo (USA).nes
 
 No secret code was found: no hidden button sequences and no special passwords. But there is a password for every room.
 
-## Passwords for all 50 rooms
+### Passwords for all 50 rooms
 
 | Floor | Room 1 | Room 2 | Room 3 | Room 4 | Room 5 |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@ No secret code was found: no hidden button sequences and no special passwords. B
 
 Confirmed: tried in the emulator.
 
-## Good to know
+### Good to know
 
 During play **Select** gives up a life and starts the room again.
 

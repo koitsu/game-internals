@@ -6,7 +6,9 @@ Kyuukyoku Harikiri Stadium - Heisei Gannen Ban (Japan).nes
 - SHA1: 23253798fc3fafea82017c915b89cb4be28dbc6d
 - SHA256: 48a79201cd544345a0582d5d2745b515b52c12737ee866498ddad2161048e571
 
-## Extra points for your own team
+## Secrets
+
+### Extra points for your own team
 
 This needs a game in which all 14 opponents have been beaten.
 

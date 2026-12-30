@@ -6,7 +6,9 @@ Where in Time Is Carmen Sandiego (USA).nes
 - SHA1: 1743d073a303303ff3f9748bbc7652c12242f328
 - SHA256: 88d3dd5688ab4176c0cc651d21ff702bd7e28051aed6a2e68c547c666e73e274
 
-## Seven sounds
+## Secrets
+
+### Seven sounds
 
 It only plays seven sounds, eleven times over. Nothing else changes.
 

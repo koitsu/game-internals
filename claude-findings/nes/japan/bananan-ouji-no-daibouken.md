@@ -6,7 +6,9 @@ Bananan Ouji no Daibouken (Japan).nes
 - SHA1: 7fafed3059ccb4166108d83a3f9b638c849612e7
 - SHA256: 72262fa2e5664069a00a7303efc5e1e732ee6ba19eaec692af2f38d1b1104544
 
-## Debug menu with stage select
+## Secrets
+
+### Debug menu with stage select
 
 1. Hold **A + Select + Start + Left** on controller 1 and switch the console on. Keep holding until the menu appears, then let go of all buttons.
 2. A menu with five lines opens. **Up** and **Down** choose a line, **Start** or **A** opens it.

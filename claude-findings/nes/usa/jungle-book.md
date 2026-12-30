@@ -6,7 +6,9 @@ Jungle Book, The (USA).nes
 - SHA1: 4606ba90a6bd026b13ac70ab2885ee047e9db868
 - SHA256: 26072022a09d4c98b89fe958e06322d9cb72974c9dbdd5cbd941d28843359ce4
 
-## Cheat menu
+## Secrets
+
+### Cheat menu
 
 1. On the title screen press **Select** for the options and go down to MUSIC/EFFECTS TEST. **Left** and **Right** change the number, **A** plays it.
 2. Play these sounds in this order: **40, 30, 20, 19, 18, 17, 16, 15**. The cheat menu opens at once.

@@ -6,14 +6,16 @@ Sky Destroyer (Japan).nes
 - SHA1: 850b769e79f5108d340f294c55d65e64151c3842
 - SHA256: f973676a4b13f97292e12ae19e9317730b2a8b0c323fc9bea7da63b1f38dcfa4
 
-## Your plane takes no damage
+## Secrets
+
+### Your plane takes no damage
 
 1. Hold **Start + Select** and switch the game on.
 2. Let go and play. Hits do not damage the wings.
 
 Confirmed: tried in the emulator.
 
-## Harder: your plane shoots slowly
+### Harder: your plane shoots slowly
 
 1. Hold **A + B** and switch the game on.
 2. Let go and play. When you hold A, the time between two of your shots is about three times as long as usual.

@@ -6,7 +6,9 @@ Ikari II - Dogosoken (Japan).nes
 - SHA1: 25e0ad89692c8a18c929a6311e2d7ec2b30ad671
 - SHA256: bc45f9186f80c16f6609653107a01e16fc491e08a5dca1468decfaec7adfd4c7
 
-## Continue
+## Secrets
+
+### Continue
 
 1. When you are dead, wait until the death scene is over.
 2. Within about 5 seconds press **A, B, B, A, A, A, A, A, A, B** (A, two times B, six times A, B). Let go of each button before the next.

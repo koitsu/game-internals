@@ -6,7 +6,9 @@ Zombie Hunter (Japan).nes
 - SHA1: 98513a9fc9d34240b887ea0a48421c14bffec54d
 - SHA256: ac51b2275fae2867b8511478192f9d8312f5b16f46fd5335ab72e9a273ea32c8
 
-## Use the console as a clock
+## Secrets
+
+### Use the console as a clock
 
 The game contains four clocks. You can use them to limit your playing time, for example.
 

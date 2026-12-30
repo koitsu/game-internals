@@ -6,7 +6,9 @@ Star Wars - The Empire Strikes Back (Japan).nes
 - SHA1: 231c733080804979de078b03c74847e2e11753f7
 - SHA256: 02646fd46702f083b328a679135741ebe587e67e948a5ab266cd8874de10ce4d
 
-## All powers, and stage skip
+## Secrets
+
+### All powers, and stage skip
 
 1. Press **Start** to pause, then press **Select**.
 2. Within about a second hold **A + B + Select + Start + Right** together.

@@ -6,7 +6,9 @@ Rockin' Kats (USA).nes
 - SHA1: 18903cccfcb6a60f015147af99c3ad4a18e9e66e
 - SHA256: cb41c211d3b4573dc30e19401d45c2a8b31a4095ccf28bdc26965333efad0c15
 
-## Full energy and 6 lives (in the pause)
+## Secrets
+
+### Full energy and 6 lives (in the pause)
 
 1. In a stage press **Start** to pause.
 2. Hold **A + B + Down** and press **Start** again.
@@ -15,7 +17,7 @@ You go on with full energy (10) and 6 lives. With **A + B + Up** instead of Down
 
 Confirmed: tried in the emulator.
 
-## Walk away from the roulette
+### Walk away from the roulette
 
 1. On the screen with the channels choose **B** (the bonus games) and take the roulette. It costs 50.
 2. Hold **A + B + Select + Up + Left** before the wheel comes, and keep them held.

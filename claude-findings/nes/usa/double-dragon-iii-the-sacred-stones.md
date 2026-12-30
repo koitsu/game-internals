@@ -6,7 +6,9 @@ Double Dragon III - The Sacred Stones (USA).nes
 - SHA1: c4eb74e7364e8baf70ed7370ea4bae5ac2eaeaa6
 - SHA256: ef9c9b34b8665846b2c63da943dab66054882f84bf2466c3b963cd04286f9e59
 
-## Skip the opening
+## Secrets
+
+### Skip the opening
 
 Hold exactly **A + B** on controller 1 while the first screen (the licence) ends.
 

@@ -12,7 +12,7 @@ No secret button code that works was found. The parts of the game's code that ch
 
 The Konami code on controller 2 is left over in the game, but it does nothing.
 
-## Go back to the title
+### Go back to the title
 
 1. At any time hold **Select** and press **Start**. Your settings are kept.
 

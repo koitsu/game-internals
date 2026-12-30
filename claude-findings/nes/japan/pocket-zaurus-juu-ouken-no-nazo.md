@@ -6,7 +6,9 @@ Pocket Zaurus - Juu Ouken no Nazo (Japan).nes
 - SHA1: 97f330772ebff916361e9fbb00d538caab1ea4a9
 - SHA256: 784424ae2698e4481528a707b6875a203cffb60d55c2448e636ea5e455a32fcc
 
-## Answers to the button riddles
+## Secrets
+
+### Answers to the button riddles
 
 At certain places the game shows the message アンゴウを ニュウリョクせよ！ ("Enter the code!") and waits for four buttons. This is a riddle that belongs to the game, not a cheat.
 
@@ -24,7 +26,7 @@ One wrong button is enough to fail: you are thrown into another time and place.
 
 Confirmed in the emulator: all five answers and one wrong one. (The riddle was started and its number was set there by hand. So it is not known at which place of the game each one is asked.)
 
-## Other secrets
+### Other secrets
 
 No other secret button code was found in the parts of the code that check the buttons.
 

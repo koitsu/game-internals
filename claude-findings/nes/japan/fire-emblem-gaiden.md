@@ -6,7 +6,9 @@ Fire Emblem Gaiden (Japan).nes
 - SHA1: cdead23d0114eec572d0aeadca415445bdae6602
 - SHA256: d03ae65bef342c20787e9ab096e4686a3d9b2526510efb4c314e232b93115d4f
 
-## Sound test
+## Secrets
+
+### Sound test
 
 There are two ways to open it.
 

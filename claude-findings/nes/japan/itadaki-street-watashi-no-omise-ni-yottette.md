@@ -6,7 +6,9 @@ Itadaki Street - Watashi no Omise ni Yottette (Japan).nes
 - SHA1: 26df0d8221c1ca1dc387f49c84feb957d71ee071
 - SHA256: a7ba02e8b8a513f5b887dfd22f638984f4ee60d2a2e598bfe6b6ffcf2d7534a8
 
-## Sound test
+## Secrets
+
+### Sound test
 
 A screen where you can play the music and the sound effects.
 
@@ -18,7 +20,7 @@ In the sound test: **Left** and **Right** choose the music line or the effect li
 
 Confirmed: tried in the emulator.
 
-## Turbo File menu
+### Turbo File menu
 
 A menu for the Turbo File, a memory box that you could plug into the Famicom.
 

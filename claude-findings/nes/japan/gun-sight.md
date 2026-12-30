@@ -6,7 +6,9 @@ Gun Sight (Japan).nes
 - SHA1: 9490bc82dbf6bed96de896e141a76ad8fd87388d
 - SHA256: ad7e7042d6a68f1b108c3acb7bdfcb308f09ea09fa29de59d70e6a54483f1c4c
 
-## Extra scene after the ending
+## Secrets
+
+### Extra scene after the ending
 
 1. Finish the game. When the last screen of the ending is about to end, hold exactly **A + Up + Left** on controller 1.
 2. Instead of the start of the game another scene comes. You move something with the **d-pad**, **Select** changes its picture. What it is, is not known yet.

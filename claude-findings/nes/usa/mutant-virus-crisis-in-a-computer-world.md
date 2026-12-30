@@ -6,7 +6,9 @@ Mutant Virus, The - Crisis in a Computer World (USA).nes
 - SHA1: 39bb7bb470e10c43d767f488d84a069bb9168d87
 - SHA256: 5e6c5849e85385009fec9fe6a6c4ec05aa7511b340848120c5ea107f5a3a8b40
 
-## Start in another level
+## Secrets
+
+### Start in another level
 
 1. On the title screen hold **A + B + Select + Up** and press **Start** at the same time.
 2. The game begins in another level: a larger area with much more virus than the normal first one.

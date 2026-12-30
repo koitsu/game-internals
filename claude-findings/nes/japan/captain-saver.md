@@ -6,7 +6,9 @@ Captain Saver (Japan).nes
 - SHA1: 16ad7e7a010f2af8bae6cd7122b68812633f52f3
 - SHA256: c2f47c77a6a055810ab62d116aea6b9d94a3a1b69e7a369b0a0df2a35947a60c
 
-## Sound test
+## Secrets
+
+### Sound test
 
 A list of the game's music that you can play, with the title SOUND MODE.
 

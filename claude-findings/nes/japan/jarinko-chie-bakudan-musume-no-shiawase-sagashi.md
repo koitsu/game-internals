@@ -6,7 +6,9 @@ Jarinko Chie - Bakudan Musume no Shiawase Sagashi (Japan).nes
 - SHA1: 0fbdab8ec6ea29f9305acf44f1401162ee25afbf
 - SHA256: 7f3d05d9145044cbdf8e957ba0b49298e6a5acf29c81b52521d6e3efc6aed4a9
 
-## A code with unknown effect
+## Secrets
+
+### A code with unknown effect
 
 1. On the title screen press **Up, Up, Down, Down, Left, Right, Left, Right, B, A**.
 

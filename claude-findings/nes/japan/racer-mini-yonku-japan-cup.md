@@ -6,7 +6,9 @@ Racer Mini Yonku - Japan Cup (Japan).nes
 - SHA1: 7f0b0ef1a281fed30fafe4f526afb7c24f05cd23
 - SHA256: 21013722cab63145aadaf9dab913713f6f22a272e9a8c81cea9372cf0c9fff23
 
-## Hidden race modes for several players
+## Secrets
+
+### Hidden race modes for several players
 
 1. When the opening races are running press **Start**. The title comes.
 2. Within a few seconds press one of these. The last button starts the mode:

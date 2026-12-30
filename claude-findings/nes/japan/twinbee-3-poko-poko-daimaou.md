@@ -6,7 +6,9 @@ TwinBee 3 - Poko Poko Daimaou (Japan).nes
 - SHA1: 3d451d7259866ac6a6e6956ea40d49abcbeaa758
 - SHA256: a7fa9f07d4736158975a22e91bc689fc141787f915344a97bc0c365fefc7925b
 
-## Music test
+## Secrets
+
+### Music test
 
 1. On the title screen press **Select** twice, so that the marker is on the third line, せってい (settings).
 2. On **controller 2** hold **Up** and **Left**, and no other button there.

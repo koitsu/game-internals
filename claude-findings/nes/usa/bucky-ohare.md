@@ -6,7 +6,9 @@ Bucky O'Hare (USA).nes
 - SHA1: 25a6a75df507d72987a4db8f583e3c913673e727
 - SHA256: 160a5be6bb94d7085386f1e41076f6085f7d26ff49e2a268a3bd9b116ce78989
 
-## Play in hard mode
+## Secrets
+
+### Play in hard mode
 
 Every hit kills you at once.
 
@@ -17,7 +19,7 @@ It lasts until Reset.
 
 Confirmed: tried in the emulator.
 
-## Passwords for later parts of the game
+### Passwords for later parts of the game
 
 All gauges are at the maximum. With MRM2X and MRM6X everybody is rescued. With MRM2M only one friend is with you; the other three are still missing.
 

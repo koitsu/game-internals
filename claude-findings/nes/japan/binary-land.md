@@ -6,7 +6,9 @@ Binary Land (Japan).nes
 - SHA1: c63e9eeb109260e7007efc3f80df5785526df6d9
 - SHA256: 7b0834b17924fc6ddff86612860755d4816d50b2ffe9bc344cd9e79d0015f11f
 
-## Play as Kiku and Megu
+## Secrets
+
+### Play as Kiku and Megu
 
 The couple gets other names: KIKU and MEGU instead of GURIN and MALON. The title also shows the line LOVE STORY.
 

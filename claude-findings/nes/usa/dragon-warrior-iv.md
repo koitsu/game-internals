@@ -6,7 +6,9 @@ Dragon Warrior IV (USA).nes
 - SHA1: 993a171a99d29805d6634cf40190de138b4a99b9
 - SHA256: 373be958cb33651fe599a6b282d2a232eb3b99559c258b2c70b53df0fa31e34a
 
-## Poker statistics
+## Secrets
+
+### Poker statistics
 
 Shows how often you had each poker hand, and how many coins you bet and won. It changes nothing.
 
@@ -16,7 +18,7 @@ Shows how often you had each poker hand, and how many coins you bet and won. It 
 
 Confirmed: tried in the emulator. (The table was opened there by hand.)
 
-## Leftover
+### Leftover
 
 Test functions of the developers (walking through walls, choosing the chapter) are still in the game, but they are switched off, and no button can turn them on.
 

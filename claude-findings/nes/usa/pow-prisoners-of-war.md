@@ -6,7 +6,9 @@ P.O.W. - Prisoners of War (USA).nes
 - SHA1: 8ba7f74d4f8a64dd13a33bdbd67c0f73efa9a1ef
 - SHA256: 5e121d8da5600dda436c248369930570afc5015f064f5147bf73d59ebc387733
 
-## 20 lives
+## Secrets
+
+### 20 lives
 
 1. On the title menu (START / CONTINUE) press **A, B, B, Up, Up, Down, Left** on controller 1. You have about 12 seconds before the demo starts.
 2. Press **Start**. You have 20 lives instead of 2.
@@ -15,7 +17,7 @@ After a wrong button start again.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 A stage select of the developers on controller 2 is still in the game, but it cannot be reached.
 

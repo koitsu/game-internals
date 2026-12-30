@@ -6,7 +6,9 @@ Titan (Japan).nes
 - SHA1: 6ba743d391a82fdf885c57e65331aa6173bdebd7
 - SHA256: 310c7df6c5363b9c61ae28603d400ac2d327f4dc690319200a402acf6e49f149
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Hold **A, B, Select, Start and Down** together on controller 1.
 2. Switch the game on or press Reset, and keep holding until MUSIC SOUND TEST UTILITY appears.
@@ -15,7 +17,7 @@ Titan (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Skip a stage
+### Skip a stage
 
 1. Hold **A, B, Select, Start and Down** on controller 1 and also **A and B** on controller 2.
 2. Switch the game on or press Reset. Keep holding for a moment.

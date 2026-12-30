@@ -12,7 +12,9 @@ Kirby's Adventure (USA).nes
 - SHA1: 57f02801d29d3ac1fb9da7294f0603c43a6f439f
 - SHA256: 3d9850e4e08aaf4c0915109e2021e9590d4b854b14122169021896f69af1d145
 
-## Restart the game
+## Secrets
+
+### Restart the game
 
 1. Hold **A + B + Select + Start** together for about a quarter of a second.
 2. The game restarts, as if you had pressed Reset.
@@ -21,7 +23,7 @@ It is the same in both versions of the game.
 
 Confirmed: tried in the emulator.
 
-## Other secrets
+### Other secrets
 
 No other secret button code was found in the parts of the code that check the buttons.
 

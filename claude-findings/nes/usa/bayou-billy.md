@@ -10,7 +10,7 @@ Adventures of Bayou Billy, The (USA).nes
 
 No secret button code was found. Two small extras come when you finish the game. No code is needed for them.
 
-## Hear the music of the ending
+### Hear the music of the ending
 
 1. Finish the game. Do not press Reset or switch off.
 2. In the title menu open the sound mode (fourth line).
@@ -18,7 +18,7 @@ No secret button code was found. Two small extras come when you finish the game.
 
 Confirmed: tried in the emulator. (Finishing the game was imitated there.)
 
-## Skip the ending
+### Skip the ending
 
 1. Finish the game a second time. Now **A** skips the ending. The first time it does nothing.
 

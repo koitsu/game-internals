@@ -6,7 +6,9 @@ Juuouki (Japan).nes
 - SHA1: 21eb7e8278a309d5d55468fa50f7690d4364ced9
 - SHA256: e0e01d33ac3b6fc87369466ddef4b3401a0adf8ca84d1149b508c013e29354ff
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Hold **Down** and switch the console on or press **Reset**. Hold it from before the start.
 2. Wait until the title picture has come in completely.

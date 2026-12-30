@@ -6,7 +6,9 @@ Gyruss (USA).nes
 - SHA1: 5bdab5756dadc202f1dd09a829d004625bee37f9
 - SHA256: 21d8cb04f68f148ef181c500db1c5faf788d2a91141ddc6b505aef9d41d3a918
 
-## 30 ships
+## Secrets
+
+### 30 ships
 
 1. On the title screen press **Start** once, so that the choice of one or two players appears.
 2. Press **A, B, Right, Left, Right, Left, Down, Down, Up, Up**. It is the famous Konami code backwards.

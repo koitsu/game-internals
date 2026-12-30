@@ -6,7 +6,9 @@ Chuugoku Janshi Story - Tonfuu (Japan).nes
 - SHA1: 9ec1e9a74392c69633b951b7970d3b624e1e5775
 - SHA256: 0705e924fcea68693b95c7e0e0749b3e01f9458facb600d286d6e58374bc017d
 
-## Draw a winning tile
+## Secrets
+
+### Draw a winning tile
 
 This may be in the manual.
 

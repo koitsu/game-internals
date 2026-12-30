@@ -6,7 +6,9 @@ Solomon no Kagi 2 - Coolmintou Kyuushutsu Sakusen (Japan).nes
 - SHA1: 69208654186a435f9961dacb97a4b47c74eaf116
 - SHA256: 7678dd8bcd81b48942a6c908194d3de7ebf1201ecc12496af0d9879e142db137
 
-## 50 extra levels and a sound test
+## Secrets
+
+### 50 extra levels and a sound test
 
 1. The title is the screen with PUSH START. Press **Start** once to skip the story before it.
 2. On the title hold **Select** and press **B ten times**.

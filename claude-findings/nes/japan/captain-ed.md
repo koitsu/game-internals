@@ -6,7 +6,9 @@ Captain ED (Japan).nes
 - SHA1: ca8dea229c6be129ad42a2366c5328021fab36ec
 - SHA256: 48deed404729b78eb990817be41dcda1c788b301f944e083ac4e887145cb9c64
 
-## All seven items and the last section of the stage
+## Secrets
+
+### All seven items and the last section of the stage
 
 1. Start a stage.
 2. Hold **A + B + Up** on controller 1 and press **Select**. The screen with your weapons and items opens.
@@ -15,7 +17,7 @@ Captain ED (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Cannot be hurt in the last battle
+### Cannot be hurt in the last battle
 
 1. In the last battle of the game press **Start** for the pause.
 2. Hold **A + B + Select + Up** on controller 1.

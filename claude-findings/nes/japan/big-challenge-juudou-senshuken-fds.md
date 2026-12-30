@@ -6,7 +6,9 @@ Big Challenge! Juudou Senshuken (Japan).fds
 - SHA1: 9293c072d53f1c52175627a1848afc8613713fbf
 - SHA256: bd0e8aeadcd26cc87ed645dea9a91780560babee1ea296fa538384f0419c8472
 
-## Names of the makers
+## Secrets
+
+### Names of the makers
 
 You need two controllers.
 

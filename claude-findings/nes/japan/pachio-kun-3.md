@@ -12,14 +12,16 @@ Pachio-kun 3 (Japan) (Rev 1).nes
 - SHA1: 82508cbaafd85abcbe08cb39f47e54687f509013
 - SHA256: 38bbd0ee53d1cccbeb3a6c50c96c16f714891cf88d455f62abe4133da1db303f
 
-## Switch on the makers' mode
+## Secrets
+
+### Switch on the makers' mode
 
 1. Hold **A on both controllers** and switch the game on. Keep A held for about two seconds. Press nothing else.
 2. On the next screen hold **B + Start on controller 1** and **B on controller 2**. A sound plays.
 
 Confirmed: tried in the emulator.
 
-## Jump to the end of the game (makers' mode)
+### Jump to the end of the game (makers' mode)
 
 1. With the makers' mode on, make a new record or choose an old one. The king speaks to you.
 2. When he has said では くぎをよくみて ぱちんこに とりくむんじゃ! ("now look well at the nails and get to work") and the small arrow blinks, hold **Select + Start** and press **A**. Keep the three buttons down until the map or the king comes back.
@@ -27,7 +29,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Win a machine at once (makers' mode)
+### Win a machine at once (makers' mode)
 
 1. Go to a machine in a shop and press **A**. The game asks あそびますか? (do you want to play?).
 2. Hold **Select + Start** and press **A** for はい (yes). Keep them held for about a second.
@@ -36,7 +38,7 @@ The machine counts as beaten.
 
 Confirmed: tried in the emulator.
 
-## Machine test (makers' mode)
+### Machine test (makers' mode)
 
 1. Go to a machine and press **A**. At the question hold only **Select** and press **A** for はい (yes).
 2. A black page with the name of a machine comes. Choose one of 20 machines with **Up** and **Down**.

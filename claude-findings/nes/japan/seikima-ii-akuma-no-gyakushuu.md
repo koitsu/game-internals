@@ -6,7 +6,9 @@ Seikima II - Akuma no Gyakushuu! (Japan).nes
 - SHA1: 9ae505ab08c49c394a522f4c7695e891579321ad
 - SHA256: f859daad8660e44968c057c48a8c71274235ed974d444595d1ff19c3211df982
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the title screen press **B, A, A, B, A, A, B, A, A, A, B, A, B**.
 2. A zone number appears at once at the bottom.
@@ -15,7 +17,7 @@ Seikima II - Akuma no Gyakushuu! (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Continue
+### Continue
 
 1. On the title screen hold **A + B** on controller 2.
 2. Press **Start** on controller 1. The game begins at the stage it has kept, instead of the first one.

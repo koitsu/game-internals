@@ -6,7 +6,9 @@ Takahashi Meijin no Bouken-jima II (Japan).nes
 - SHA1: 1ad426971885be52b5aaae9b0ee33c74fe93488e
 - SHA256: 55fe19f82dba84b4227e7f898bd1b50cd42b1ad8c4d13b153cd2702a757d2e53
 
-## Test menu
+## Secrets
+
+### Test menu
 
 1. On the title screen press **Right, Left, Right, Left, A, B, A, B**. These must be the first buttons you press there. If you press a wrong one, press Reset and try again.
 2. TEST MODE opens. **Up** and **Down** choose a line, **A** starts it. There are pictures, sounds, the ending, the staff list, a jump to any stage (WARP) and items.

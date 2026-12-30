@@ -6,7 +6,9 @@ Star Soldier (USA).nes
 - SHA1: 873078cdeec8f2c18933f91263f7fa1edfd1856c
 - SHA256: 2086726f7a7aa00d6795862652b4f65a1a064b328e6f081070ef93456201d6e6
 
-## Start with the strongest weapon
+## Secrets
+
+### Start with the strongest weapon
 
 Every stage and every life begins with the strongest weapon and a shield that takes 5 hits. You need two controllers.
 
@@ -19,7 +21,7 @@ It stays on after a game over, until Reset. Doing the code again switches it off
 
 Confirmed: tried in the emulator.
 
-## A second weapon in stage 6
+### A second weapon in stage 6
 
 You get a 40000 bonus and a long thin beam.
 
@@ -34,7 +36,7 @@ Confirmed: tried in the emulator. (The stage, the shield and the lives were set 
 
 Other stages also have hidden targets, but they give only points. They are listed in the technical details and were not tried.
 
-## Harder second round
+### Harder second round
 
 1. Finish stage 16.
 2. At the ending press **A**, **B**, **Select** or **Start**. You are back at the title.
@@ -42,7 +44,7 @@ Other stages also have hidden targets, but they give only points. They are liste
 
 Confirmed: tried in the emulator. (The end of stage 16 was forced by hand, so the real last boss was not beaten.)
 
-## Leftover
+### Leftover
 
 A code for the second round and one more target need the microphone of the Japanese Famicom. They do not work on the NES.
 

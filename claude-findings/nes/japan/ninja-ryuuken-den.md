@@ -6,7 +6,9 @@ Ninja Ryuuken Den (Japan).nes
 - SHA1: fcd14af737d32eb33081262b91c609bea861aa77
 - SHA256: 34e2b5b37349bac6217eb36532b3a7709d6eb0995e8e4410b6944bc5a00b6494
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen hold **A + B + Select + Down + Left**.
 2. Press **Start** and keep the five buttons held.
@@ -15,7 +17,7 @@ The sound test comes instead of the game.
 
 Confirmed: tried in the emulator.
 
-## Leftover: a stage select
+### Leftover: a stage select
 
 The program still has a sound and stage select (**A + B + Up + Start**), but the line that would start it was taken out. You cannot reach it.
 

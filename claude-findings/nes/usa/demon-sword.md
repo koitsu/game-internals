@@ -6,7 +6,9 @@ Demon Sword (USA).nes
 - SHA1: c213baecd412c9ad3dcb84263b3c8e1944b168ab
 - SHA256: d5e44d5691324799f883913e4aace9e9addd7cf92e7807b380d2af2c80764576
 
-## Get a password after Game Over
+## Secrets
+
+### Get a password after Game Over
 
 This does not work after a game over on the first stage.
 
@@ -15,7 +17,7 @@ This does not work after a game over on the first stage.
 
 Confirmed: tried in the emulator.
 
-## Enter a password
+### Enter a password
 
 This hidden screen is the only place for the passwords.
 
@@ -26,7 +28,7 @@ If the password is wrong, the game says MISS MATCH.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 Some test buttons of the developers on controller 2 are still in the game, but they are switched off.
 

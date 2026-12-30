@@ -6,7 +6,9 @@ Ai Senshi Nicol (Japan).fds
 - SHA1: 5ac7554a1b0748ba74e38198149c716d9c0e5899
 - SHA256: 5c98779cde3f90d33eb8f3a120cc57bd2462d4e505874281a5c008c89ced6277
 
-## Start in area 2 or 3
+## Secrets
+
+### Start in area 2 or 3
 
 1. Wait until the title has stopped sliding in. (A Start before that only stops the movement.)
 2. Hold **A + B + Right** for area 2, or **A + B + Left** for area 3.
@@ -14,7 +16,7 @@ Ai Senshi Nicol (Japan).fds
 
 Confirmed for area 2: tried in the emulator. For area 3 the code was accepted, but the area did not load in the test, because changing the disk side failed.
 
-## Skip the opening scene
+### Skip the opening scene
 
 Hold **Select** right after you press Start. The opening scene is left out.
 

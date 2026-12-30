@@ -6,7 +6,9 @@ Monitor Puzzle Kineko, The - Kinetic Connection II (Japan) (Disk Writer).fds
 - SHA1: 67c3feaaee356f6bba2ce4cb5066b364233902fe
 - SHA256: 85189a4e3e52bc198633e315626638659ef6afce08bee07454a7139b44a739ff
 
-## See the completion scene again
+## Secrets
+
+### See the completion scene again
 
 When all puzzles of a level are already solved, finish one of them again while you hold exactly **B + Up**. By the code the completion scene is shown again.
 

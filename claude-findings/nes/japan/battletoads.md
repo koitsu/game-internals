@@ -6,14 +6,16 @@ Battletoads (Japan).nes
 - SHA1: 1c7543cedaac393991474f5762cdd1859ab8549c
 - SHA256: d9cc5c7c90d1f72f517650b7190081cf7ad0000eb73b21cc7b3c64055e09fb54
 
-## 5 lives instead of 3
+## Secrets
+
+### 5 lives instead of 3
 
 1. On the title screen hold **Down + A + B**, and nothing else.
 2. Press **Start** while you hold them.
 
 Confirmed: tried in the emulator.
 
-## More continues
+### More continues
 
 1. On the title screen hold **Down + Left** and nothing else.
 2. Press **Start** while you hold them. The number of continues is then 9 instead of 4. You cannot use it together with the code for 5 lives.

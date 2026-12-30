@@ -6,7 +6,9 @@ Power Blazer (Japan).nes
 - SHA1: 69a688091193577953b02f57aa684193a94d4034
 - SHA256: 58f357e8826e48f96ebc0f5b0c2d5d689ec3fb1e42a527affe1bbb7fee65554a
 
-## Start with all power-ups
+## Secrets
+
+### Start with all power-ups
 
 1. On the title screen press **Left, Up, Right, Down, Up, Up, B, A, B, A**.
 2. Start the game. The P bar is full in the first stage.
@@ -15,7 +17,7 @@ The American version, Power Blade, does not have this code.
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. On the title screen hold **A + B + Left** on controller 2.
 2. Press **Start** on controller 1.

@@ -6,7 +6,9 @@ Tobidase Daisakusen (Japan).fds
 - SHA1: 26ceb781c4df69ed22f60f844bb0806fbeed30a3
 - SHA256: f522938722b7e9e5d0e223f4c6218d32f0f508856b73ade87304bfdf9bec538e
 
-## Double speed
+## Secrets
+
+### Double speed
 
 1. Start the disk and turn it over when the game asks for it. Wait for the title where the hero runs on the squares.
 2. Press **B** four times.
@@ -16,7 +18,7 @@ Everything comes towards you twice as fast. It works on the same screen after GA
 
 Confirmed: tried in the emulator on the title; after GAME OVER it is from the code.
 
-## Continue after GAME OVER
+### Continue after GAME OVER
 
 1. After GAME OVER wait for the title.
 2. Hold **A** and press **Start**.

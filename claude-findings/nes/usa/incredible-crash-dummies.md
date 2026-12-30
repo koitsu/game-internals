@@ -6,7 +6,9 @@ Incredible Crash Dummies, The (USA).nes
 - SHA1: 7764ecaf423cac124d5d55dd9488961c8ec5df58
 - SHA256: fba4af35ba01e72ba07831d8b0541964c8a5363fb927015b6068f1e9b55b2cdb
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the ONE PLAYER / TWO PLAYER screen press **Right, Right, Up, Left, Up, Right, Down, B, A, Select**. A sound plays.
 2. Press **Start**. The game says "AHHH! YOU'RE NO DUMMY" and shows a list from 11 to 52. For example, 22 is level 2, stage 2.

@@ -6,7 +6,9 @@ Laser Invasion (USA).nes
 - SHA1: 761a7962316c0fa5118da0413964bd5c5f7b635f
 - SHA256: e5857b6fc4c286fc90cce5801ea55bfcc22c4ce8543545c88201d56c1fec4f37
 
-## Extra scene after the ending
+## Secrets
+
+### Extra scene after the ending
 
 1. Finish the game. When the last screen of the ending is about to end, hold exactly **A + Up + Left** on controller 1.
 2. Instead of the start of the game another scene comes. You move something with the **d-pad**, **Select** changes its picture. What it is, is not known yet.

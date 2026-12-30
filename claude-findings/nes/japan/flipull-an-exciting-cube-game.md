@@ -12,7 +12,9 @@ Flipull - An Exciting Cube Game (Japan) (En) (Rev 1).nes
 - SHA1: 93334a2d60d4455036ed7f7c4d0bfa1187e5bc6a
 - SHA256: a669eb25a530c6b36004c5305ec253395a1787268aa66fdcdd9a4ad25c6e0106
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the title screen press **Down, Left, Right, Up, A, Right, Down, B, Up, Left**.
 2. Press **Start**.

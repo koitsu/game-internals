@@ -6,7 +6,9 @@ Knight Rider (Japan).nes
 - SHA1: fb275d4f0a07ec54151acfe061249a526625b0cb
 - SHA256: be10b880fe3a6ff412e8b15822798fbd15c42da2a5689c12b9e1d41462a81c41
 
-## Skip the stage (in the pause)
+## Secrets
+
+### Skip the stage (in the pause)
 
 1. While you drive, press **Start** to pause.
 2. Hold **A + B + Up + Left** and press **Select**.

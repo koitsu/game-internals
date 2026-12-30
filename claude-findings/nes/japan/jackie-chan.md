@@ -6,7 +6,9 @@ Jackie Chan (Japan).nes
 - SHA1: 17b9c4f6e9234d062e488c7d2b354dc51790a8c0
 - SHA256: 5b0ee7b8b82f4b8515b8d1f803f98c2e82492530af018308d315c09b52d92312
 
-## Stage select and 99 continues
+## Secrets
+
+### Stage select and 99 continues
 
 1. After a game over wait for the title screen. The marker stands on **CONTINUE**.
 2. Press **Up, Up, Down, Down, Up, Down, B, A**. These must be the first eight buttons you press there.

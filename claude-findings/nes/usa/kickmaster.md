@@ -6,7 +6,9 @@ KickMaster (USA).nes
 - SHA1: e329254370f4a66b110fee46988da585989a586e
 - SHA256: 00ad4a0c6612319bb9f918ca36d6e93b4e5d996716c0570a3ec92bd60533881b
 
-## Debug room
+## Secrets
+
+### Debug room
 
 A menu where you can start at any stage and round.
 
@@ -16,7 +18,7 @@ A menu where you can start at any stage and round.
 
 Confirmed: tried in the emulator.
 
-## Raise your level in the pause
+### Raise your level in the pause
 
 1. On the title screen choose OPTIONS, then PASSWORD.
 2. Enter **L ! W ! ! G  ! M ! N ! ?** and choose **END**. The game starts at the first stage.
@@ -24,7 +26,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Leftover: a stage select
+### Leftover: a stage select
 
 The game still has a STAGE SELECT screen, but nothing in the finished game opens it. After the third round you see the staff roll and a password, and the game goes on.
 

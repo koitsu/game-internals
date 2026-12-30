@@ -6,7 +6,9 @@ Gimmick! (Japan).nes
 - SHA1: bb19be49dad26236b03c91d086e90abdbc94da1d
 - SHA256: ce2f84618dfe3d5581fcdf11a10190b717853af3be0bea7988cd27cd1498c092
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen hold **Select** and press **Start**.
 2. The list MUSIC SAMPLER opens:
@@ -17,7 +19,7 @@ Gimmick! (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 Test functions of the developers (full energy, one more life, jumping to another part of the stage) are still in the game, but they are switched off.
 

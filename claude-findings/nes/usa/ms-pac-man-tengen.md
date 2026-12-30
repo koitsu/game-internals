@@ -6,7 +6,9 @@ Ms. Pac-Man (USA) (Tengen) (Unl).nes
 - SHA1: 394b4b310657acf1709be135a97894f295a9bc79
 - SHA256: 4a0246a39d6f799c28c3aec8a7865a38c1c45090d06b4bdd633ef9069ea944e6
 
-## Higher starting levels and level skip
+## Secrets
+
+### Higher starting levels and level skip
 
 Enter this **while the game is paused** (press **Start**), on the controller of the player whose turn it is. It has three parts:
 
@@ -25,7 +27,7 @@ Enter this **while the game is paused** (press **Start**), on the controller of 
 
 Confirmed: tried in the emulator.
 
-## Reversed controls
+### Reversed controls
 
 1. Pause the game.
 2. Hold **B + Select**. Up and Down change places, and so do Left and Right.
@@ -35,7 +37,7 @@ It works for each controller separately.
 
 Confirmed: tried in the emulator.
 
-## Back to the title
+### Back to the title
 
 1. Press **A + B + Select + Start** together on controller 1. The game ends and the title comes back.
 

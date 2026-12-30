@@ -6,7 +6,9 @@ Mouryou Senki Madara (Japan).nes
 - SHA1: e6b6a78a78116223f14903158e813f0ed7cdbcf3
 - SHA256: ff920b007fa3678f9f99615231cf130c16b60b0f1fccf92ee64ffd9863627ff5
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen press **Down, Down, Up, Up, Right, Left, Right, Left, A, B**.
 2. The screen goes black with only the KONAMI logo. This is the sound test; the number is not shown:

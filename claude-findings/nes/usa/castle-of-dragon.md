@@ -6,7 +6,9 @@ Castle of Dragon (USA).nes
 - SHA1: 1929a62192ab944f8cca7088051531d80a2bc2c2
 - SHA256: 28d4b91a730344eba2bc4b964cc3880efd7b2420b4975d2fd06a3d2c3cbcace6
 
-## Test mode
+## Secrets
+
+### Test mode
 
 1. On the title screen press **A, A, Left, Left** and do that **8 times** (32 presses). After a wrong button begin again. There is no time limit.
 2. TEST MODE appears on the title screen. **Up** and **Down** choose a line. **A** and **B** change a number by 1, **Right** and **Left** by 16.

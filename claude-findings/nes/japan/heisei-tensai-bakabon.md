@@ -6,7 +6,9 @@ Heisei Tensai Bakabon (Japan).nes
 - SHA1: 58bf2b4fb198af56d09f0001f678ee6ed67f17b9
 - SHA256: a3f74b5908c43055ef2a94bc7037b521e50459d3989e65ba86116ba139148284
 
-## Restart the game
+## Secrets
+
+### Restart the game
 
 1. Hold **Start** and press **Select**. The game restarts, as if you had pressed Reset.
 

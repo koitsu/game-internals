@@ -6,7 +6,9 @@ Eliminator Boat Duel (USA).nes
 - SHA1: 164de7b01eebf97f146298f7d0b172940a2d09ad
 - SHA256: 64eb235324a3ea404eee3260f4f8bc7e8e7ba48cd3e1e0d88befc5c2cbf6edc5
 
-## Choose or win races
+## Secrets
+
+### Choose or win races
 
 1. On the title menu press **Start** and at once hold **B + Up**. Keep holding for about 3 seconds, until your opponent speaks.
 2. On the map before a race hold **Left** and press **Select** to go to the next race (1 to 8) and its opponent. You can do this again and again.

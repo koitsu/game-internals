@@ -6,7 +6,9 @@ Lagrange Point (Japan).nes
 - SHA1: 750b7ea5b31a303f9bea37f4e4749958e48e675a
 - SHA256: 843cfa8d691879dee4436dd57494bdc0e583fa93f79a806a1891042a91ed69c1
 
-## Another set for each character
+## Secrets
+
+### Another set for each character
 
 When you get certain things in this game, it works out again which of them each character can use. If you hold a combination on two controllers at that moment, it uses a different set for every character. Some characters get things that they cannot normally use, and lose others.
 

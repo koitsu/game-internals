@@ -6,7 +6,9 @@ Touchdown Fever (USA).nes
 - SHA1: ddfb5ea5e0acc3b017f109ab162ce18a3704c208
 - SHA256: 2028778f61031f6ffccf2f8ea2ea1bb205cab166a34bfcdcc86c507609370970
 
-## Sound test after the ending
+## Secrets
+
+### Sound test after the ending
 
 1. Win the championship and watch the whole ending with the names of the makers.
 2. When the last page has come and nothing moves any more, press on controller 1: **Up, Down, A, B, Left, Right, B, A, Select, Start**.

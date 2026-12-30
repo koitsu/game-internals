@@ -12,7 +12,9 @@ Dr. Mario (Japan, USA) (En).nes
 - SHA1: d51bf5cabd06ffac94d3b72e6d9bbc0f014ecc9c
 - SHA256: db97089822667cb5befe91ebc9e5c72be04383d60e6dbca9531ef2ba62187382
 
-## Go back to the title
+## Secrets
+
+### Go back to the title
 
 1. During play or in the pause, hold **A + B + Select + Start** on controller 1.
 2. The game goes back to the title screen.
@@ -21,13 +23,13 @@ It is the same in both versions of the game.
 
 Confirmed: tried in the emulator.
 
-## Keep your high scores
+### Keep your high scores
 
 Pressing **Reset** keeps the high scores and the menu settings. Switching the power off loses them.
 
 Confirmed in the emulator, with test scores that were set by hand.
 
-## Other secrets
+### Other secrets
 
 No other secret button code was found in the parts of the code that check the buttons.
 

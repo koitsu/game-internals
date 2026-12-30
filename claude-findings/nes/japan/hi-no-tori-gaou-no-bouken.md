@@ -6,7 +6,9 @@ Hi no Tori - Houou Hen - Gaou no Bouken (Japan).nes
 - SHA1: 18f0a38e8308de395e65db8d172eee7e9dfc1f2a
 - SHA256: ccb290a2b27f6184e6960b6e077ab4e3c3ee799c5e12fa86eb9076e096bab3d1
 
-## 90 lives
+## Secrets
+
+### 90 lives
 
 All of this must be true at the same moment:
 
@@ -19,7 +21,7 @@ The code does not ask for a certain stage.
 
 Confirmed in the emulator, but only with the score, the time and the place set by hand. Nobody has done it in a real game yet.
 
-## Hidden message
+### Hidden message
 
 1. Hold **A + B** while you switch the console on or press **Reset**.
 2. The game tests itself and shows HINOTORI ONE.

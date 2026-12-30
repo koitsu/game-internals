@@ -6,7 +6,9 @@ Burai Fighter (USA).nes
 - SHA1: 6b3c6cd63ef3e07b78eb6437a4ba8c2334084ba4
 - SHA256: bd6842982f8b674435b954fe9669625838ce68dc7a71235154008fe5c63f37df
 
-## Two special passwords
+## Secrets
+
+### Two special passwords
 
 Both start at stage 1 on the easiest level, EAGLE.
 
@@ -17,7 +19,7 @@ Both start at stage 1 on the easiest level, EAGLE.
 
 Confirmed: tried in the emulator.
 
-## The hidden level ULTIMATE
+### The hidden level ULTIMATE
 
 Normally this fourth level appears only after you finish the game.
 
@@ -26,7 +28,7 @@ Normally this fourth level appears only after you finish the game.
 
 Confirmed: tried in the emulator.
 
-## Passwords for all stages
+### Passwords for all stages
 
 | Stage | EAGLE | ALBATROSS | ACE | ULTIMATE |
 |---|---|---|---|---|

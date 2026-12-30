@@ -6,7 +6,9 @@ Chitei Senkuu Vazolder (Japan).nes
 - SHA1: d015f8df3d5feb9ec3436178dd6f174df9c2edce
 - SHA256: 7080be0cf26f753adfe6f23d32698664ae7b5bdf8dac46912deaf02e3320070f
 
-## Sound test
+## Secrets
+
+### Sound test
 
 Lets you play the music (BGM) and the sound effects (S.E.) of the game.
 
@@ -19,7 +21,7 @@ In the sound test, use controller 1: **Select** changes between BGM and S.E., **
 
 Confirmed: tried in the emulator.
 
-## Stage select and test mode
+### Stage select and test mode
 
 Start at any stage, and switch on a test mode in which you do not die when your energy runs out.
 

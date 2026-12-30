@@ -6,14 +6,16 @@ Smash T.V. (USA).nes
 - SHA1: dcd64d1bc14b8a32a86b4554b00bc37ec42992ff
 - SHA256: a071db0e688c73c6569074ff43013f81c7ce66de1c732efddc6faa0ecd90f1e0
 
-## Choose the starting circuit
+## Secrets
+
+### Choose the starting circuit
 
 1. On the screen where you choose the controls, press **Start** to go on. While it fades out hold exactly **B + Down**.
 2. The screen CIRCUIT WARP! opens. Choose circuit 1 to 3 with **Up** and **Down** and press **Start**.
 
 Confirmed: tried in the emulator.
 
-## Skip the enemies in a room
+### Skip the enemies in a room
 
 1. Hold exactly **A + Select** as a room starts.
 2. No enemies come. After a short wait the room counts as cleared.

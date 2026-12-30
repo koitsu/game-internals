@@ -6,7 +6,9 @@ Mappy-Land (Japan).nes
 - SHA1: 2318fc3587541a3011c2f49dfa9409d147922905
 - SHA256: d12bcda317d22f92f848cfa4f47760e9dafaadf17ddffc4759a9647e9e555ab6
 
-## Round select
+## Secrets
+
+### Round select
 
 1. Wait for the title screen. Do not press Start.
 2. On controller 1 press **Up, A, Down, B, Left, A, Right, A**, one at a time. Let go of each button before the next one.

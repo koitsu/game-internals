@@ -6,7 +6,9 @@ Super Chinese (Japan).nes
 - SHA1: 4dc5a289020ff5fe1f8ece28c0cbbc3c253ed98d
 - SHA256: d621e639f24758b5a67cb262a409a2db25fd1ebdac0aa51ec4a896be7913174b
 
-## Continue after a game over
+## Secrets
+
+### Continue after a game over
 
 1. After a game over wait for the title.
 2. Hold **A** and press **Start**.

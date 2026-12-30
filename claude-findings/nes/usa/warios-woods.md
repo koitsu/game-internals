@@ -6,13 +6,15 @@ Wario's Woods (USA).nes
 - SHA1: 0d6bc457ca0da0210ff45f966dc8116e407e1336
 - SHA256: 6f265e6433ba432e033eb397b11abf3f759178742dc644fd21e6ac29d1f8b3a6
 
-## Back to the menu without Reset
+## Secrets
+
+### Back to the menu without Reset
 
 1. Hold **Select** and press **Start** on controller 1. The GAME MODE menu comes back.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 A function of the developers for ending a round at once is still in the game, but it cannot be used.
 

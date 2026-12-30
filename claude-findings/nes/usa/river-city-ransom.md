@@ -6,7 +6,9 @@ River City Ransom (USA).nes
 - SHA1: 50ddef044cbcdd681198697093858b82ef26bc8f
 - SHA256: 276c1a1a37685717c0d808490100874a949ea79b68bdef0fcaeeab4586a72f62
 
-## Hidden portraits
+## Secrets
+
+### Hidden portraits
 
 A screen with pictures of the two heroes and their Japanese names, くにお (Kunio) and りき (Riki). It changes nothing in the game.
 
@@ -16,7 +18,7 @@ A screen with pictures of the two heroes and their Japanese names, くにお (Ku
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 A function of the developers for skipping an area is still in the game, but it cannot be used.
 

@@ -6,7 +6,9 @@ Destiny of an Emperor (USA).nes
 - SHA1: cc58ba9c622b0ee09ccef2ed9f9e2deef4b518d4
 - SHA256: 82bd336d183b7f1e19a39303dd9c4da14a62d19abe5530e2719004926cb464e4
 
-## The counterspell against Si Ma Yi's thunder
+## Secrets
+
+### The counterspell against Si Ma Yi's thunder
 
 This is a riddle of the story, not a cheat. The game tells you the answer itself.
 

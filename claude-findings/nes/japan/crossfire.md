@@ -6,7 +6,9 @@ CrossFire (Japan).nes
 - SHA1: b079cb110e6095a46d97781f946be8b15195d006
 - SHA256: 1eeefd822029964987846162d8578dfacadec178c4d247e95af5a8798418648e
 
-## Choose the round
+## Secrets
+
+### Choose the round
 
 1. On the title screen wait for PUSH START BUTTON.
 2. On controller 1 press **Select, Select, A, B, B, Select, B, Select, A** and then **Start**.
@@ -16,7 +18,7 @@ CrossFire (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## You do not die when your energy is gone
+### You do not die when your energy is gone
 
 1. On the title screen wait for PUSH START BUTTON.
 2. Press **B, B, B, A, B, Select, Select, B, A, A, Select** and then **Start**.
@@ -24,7 +26,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Both together
+### Both together
 
 On the title screen press **Select, B, Select, B, A, B, B, A, B, B, Select, Select** and then **Start**. You can choose the round and do not die either.
 

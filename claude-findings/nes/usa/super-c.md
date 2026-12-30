@@ -6,7 +6,9 @@ Super C (USA).nes
 - SHA1: 032708cc9eb6e25d7ab43f50a3e572222f755239
 - SHA256: d291f87376798251cc96828b91ec36c884594194cea1d90cee7f3c103f943a25
 
-## 10 lives
+## Secrets
+
+### 10 lives
 
 1. On the title screen press **Right, Left, Down, Up, A, B** on controller 1.
 2. Press **Start**. You have 10 lives instead of 3. The screen draws only four medals.
@@ -17,20 +19,20 @@ Super C (USA).nes
 
 Confirmed: tried in the emulator. (That it also works for continues and later games comes from reading the game's code.)
 
-## Sound test
+### Sound test
 
 1. On the title menu hold **A + B** on controller 1 and press **Start**.
 2. In the SOUND MODE **Up** and **Down** choose, **B** plays, **A** stops, **Start** leaves.
 
 Confirmed: tried in the emulator.
 
-## Take a life from your partner
+### Take a life from your partner
 
 1. In a game for two players, when you have no lives left, press **A**.
 
 Confirmed: tried in the emulator. (The numbers of lives were set by hand.)
 
-## Leftover
+### Leftover
 
 A stage select of the developers is still in the game, but it cannot be reached.
 

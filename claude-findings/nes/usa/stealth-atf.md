@@ -6,7 +6,9 @@ Stealth ATF (USA).nes
 - SHA1: b4baf4b9981312b2cbeff7c6d0d5b81c73222e31
 - SHA256: db0d7f20a45bc515825a67bbd82b0bc6587dc628ae45110d5c1dae56860d1aa1
 
-## Skip the take-off
+## Secrets
+
+### Skip the take-off
 
 After the orders for the mission hold exactly **A + Left**. You are in the air at once, without the take-off.
 

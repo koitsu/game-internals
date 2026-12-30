@@ -6,7 +6,9 @@ Jackie Chan's Action Kung Fu (USA).nes
 - SHA1: ec54d08c911e81313de9514fb4f2a5ea270ee35b
 - SHA256: 63f0c2405b9ffa8f985d6e5f7b22d92c0ab8e89aeae40db495bd1737753bd766
 
-## Stage select and 99 continues
+## Secrets
+
+### Stage select and 99 continues
 
 1. After a game over wait for the title screen. The marker stands on **CONTINUE**.
 2. Press **Up, Up, Down, Down, Up, Down, B, A**. These must be the first eight buttons you press there.

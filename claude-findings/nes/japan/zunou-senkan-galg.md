@@ -6,7 +6,9 @@ Zunou Senkan Galg (Japan) (En).nes
 - SHA1: d645319daf51c89a25abf69699fd75d8b9f3de81
 - SHA256: 996510932abb21856add056158d101cd7701ba1d4f11efed8919c4f2356f1058
 
-## Endless lives
+## Secrets
+
+### Endless lives
 
 1. On the title screen press **A, A, Down, Left, Right, Right, Right, B, Up, Up, Up, Up**.
 2. Press **Start**.

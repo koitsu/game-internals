@@ -6,7 +6,9 @@ Golgo 13 - Top Secret Episode (USA).nes
 - SHA1: 9d3d822d51cc4582cf742fe70ccc181b23890447
 - SHA256: 54b339a022edd29f6da47ac644cbf29fe1d7e4f821054f2a8411fb0601999dac
 
-## Choose the act (two controllers)
+## Secrets
+
+### Choose the act (two controllers)
 
 1. Wait for the fourth picture of the opening, **Golgo 13's eyes** (about 42 seconds after switching on), and press **Start** there. The title screen opens.
 2. On controller 2 hold **A + B + Up + Left**.

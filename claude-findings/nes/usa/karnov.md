@@ -6,7 +6,9 @@ Karnov (USA).nes
 - SHA1: ce5da31ff7e5783d4e64b8ca015602778c22c49b
 - SHA256: 0d49c1120fc13ead1efe4429f7cbb4f01b90e2486c66661c46e922dda6dc830a
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the title screen hold exactly **A + B + Select + Right** on controller 1.
 2. Press **A** on controller 2 once for every stage you want to skip (8 at most). Three presses start at stage 4.
@@ -14,7 +16,7 @@ Karnov (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Lose a life at once
+### Lose a life at once
 
 Useful only when you are stuck.
 

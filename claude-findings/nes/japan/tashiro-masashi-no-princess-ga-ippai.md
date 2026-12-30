@@ -6,7 +6,9 @@ Tashiro Masashi no Princess ga Ippai (Japan).nes
 - SHA1: de19b3144506b1dc9451a8143127877b36db101c
 - SHA256: 36c7ba2f06d2189369b86710ac4e55d11b5a7bec3183a643fd7886b97b2beb17
 
-## Full energy with the microphone
+## Secrets
+
+### Full energy with the microphone
 
 1. During a stage hold **A + B** on **controller 2**.
 2. Make a noise into the microphone of controller 2.

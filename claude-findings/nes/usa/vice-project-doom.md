@@ -6,7 +6,9 @@ Vice - Project Doom (USA).nes
 - SHA1: 36b9dfa6fa60652ca0ad15e7a5c13192b62606bc
 - SHA256: 4ce488710acc6ba9aba812c69ab7a7c2a08587f9fef95ec6e5a67b50792e2cf2
 
-## Test mode: stage select and speed
+## Secrets
+
+### Test mode: stage select and speed
 
 1. Hold **A** on either controller while you switch the console on or press **Reset**. The screen shows nothing special.
 2. From now on you can use **controller 2** at any time, also during a stage:

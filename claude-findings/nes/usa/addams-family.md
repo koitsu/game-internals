@@ -6,7 +6,9 @@ Addams Family, The (USA).nes
 - SHA1: 1655f644f9480959ab6bef3d517a3627f985a9a0
 - SHA256: 17ea2174f806bcfe077c56308559d9fe10b1e2c57c1a6b1e0f073e5ac0789bd6
 
-## Infinite lives
+## Secrets
+
+### Infinite lives
 
 1. On the title screen press **A, B, B, A, Left, Right, Left, Right**, one after the other. Let go of each button before the next one.
 2. A small green "C" appears near the top left of the title screen. That means it worked.

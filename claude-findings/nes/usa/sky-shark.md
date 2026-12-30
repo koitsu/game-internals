@@ -6,7 +6,9 @@ Sky Shark (USA).nes
 - SHA1: 28beae2e27019dd6ea2de2f1b02e9e49f216481a
 - SHA256: 802543d743213e9b4edfec34bc19d19a42e874078da9cc24ccf1d81d52acb485
 
-## 8 planes and 8 bombs
+## Secrets
+
+### 8 planes and 8 bombs
 
 1. Press **Start** to pause.
 2. Press **A, B, A, A, A, B, B, A, A, B, A, B, A, A, B, B**. When it is right, a sound plays twice.

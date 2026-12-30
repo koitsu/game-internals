@@ -6,7 +6,9 @@ Akuu Senki Raijin (Japan) (Disk Writer).fds
 - SHA1: f43863b8b24a21455151f957a0e99ef48ab711f8
 - SHA256: 2551957a85526801307855711f85e05666fe2b3e7f80184dade314f96eeb5d47
 
-## Four special names
+## Secrets
+
+### Four special names
 
 These names work only in the **third** of the three places for a name. Enter the name there, then start the game with it. The game looks at the name when it starts.
 

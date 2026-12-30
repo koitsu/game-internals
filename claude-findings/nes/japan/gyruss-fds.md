@@ -6,7 +6,9 @@ Gyruss (Japan).fds
 - SHA1: 8f1f8a32ccd5c19302fe8842309bd16469337b76
 - SHA256: 76f9ec4e606f26eaa680d28b3d49ef2d70b329da4a82c40f57711916dd6c4d0e
 
-## 30 ships
+## Secrets
+
+### 30 ships
 
 1. Press **Start** during the story to get the title screen with CONTROL A and CONTROL B.
 2. At once press **A, B, Right, Left, Right, Left, Down, Down, Up, Up**. Be quick: after a few seconds the title goes back to the story.

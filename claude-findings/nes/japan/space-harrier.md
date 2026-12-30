@@ -6,7 +6,9 @@ Space Harrier (Japan).nes
 - SHA1: 9d57a43070d80a8e99dedb4811a9fe9213ea7a11
 - SHA256: d9ab501fe8e39858076c5721e718a18dd9a37f547a0ebdcdc9287da2a7c4b79a
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen press **Start** once, so that the menu appears.
 2. Press **Right, Left, Down, Up**. SOUND TEST opens.
@@ -16,7 +18,7 @@ A wrong press does no harm.
 
 Confirmed: tried in the emulator.
 
-## Continue after game over
+### Continue after game over
 
 1. When you lose your last life, GAME OVER is shown for about 13 seconds. Do not press A or B in this time.
 2. While it is shown, press **Right, Left, Down, Up**. You go on with 3 lives. This works two times in a game.

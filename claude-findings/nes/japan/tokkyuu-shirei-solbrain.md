@@ -6,7 +6,9 @@ Tokkyuu Shirei Solbrain (Japan).nes
 - SHA1: db5170c1051fca111a98980bc3342883f95cc848
 - SHA256: 21728c46646e497219b9607b50cb30b5e1ca04b64d9684c86274b08355b7cb0f
 
-## Test mode: music, sounds and six bosses
+## Secrets
+
+### Test mode: music, sounds and six bosses
 
 1. On the title screen press **A, A, A, A, B, B, B, B, A, B, A, B, A, B, A, B**.
 2. TEST MODE opens. **Select** moves down, **Start** chooses:

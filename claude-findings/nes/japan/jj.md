@@ -6,7 +6,9 @@ JJ (Japan) (Famicom 3D System).nes
 - SHA1: 8787ea6b987fc091c13b1e8e778af3b1df4db8a9
 - SHA256: 6b3d546d369ee4189f1f95fc2273c4d95fdba1a4c9223aaa1b1c9942f50599fb
 
-## Double speed
+## Secrets
+
+### Double speed
 
 1. On the title screen press **B** exactly four times.
 2. Hold **Up + Left** and press **Start**.
@@ -14,7 +16,7 @@ JJ (Japan) (Famicom 3D System).nes
 
 Confirmed: tried in the emulator.
 
-## Go on in the last world
+### Go on in the last world
 
 After you have lost, hold **A** on the title screen and press **Start**. You begin in the world you reached last.
 

@@ -6,16 +6,18 @@ Apple Town Monogatari - Little Computer People (Japan).fds
 - SHA1: 961124e9c20f9194b88e7ebfc5e2028b4287b832
 - SHA256: de2d85e94e11dd5df0f6bc8e7eea925667a40ce8e689d10c12ce9f609d9462e2
 
+## Secrets
+
 All of these work while you watch the house. "Microphone" is the one in controller 2.
 
-## Two more commands
+### Two more commands
 
 1. Close the menu and press on controller 2: **Up 20 times, Down 20 times**.
 2. The menu now has two more pictures. One makes the colours flash, the other makes the person and the pet do a show with music.
 
 Not tried yet: this comes from reading the game's code.
 
-## Small surprises
+### Small surprises
 
 | What to do | What happens |
 |---|---|

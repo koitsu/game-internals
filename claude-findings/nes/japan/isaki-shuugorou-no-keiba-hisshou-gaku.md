@@ -6,7 +6,9 @@ Isaki Shuugorou no Keiba Hisshou Gaku (Japan).nes
 - SHA1: 9a24ab9912c694f4e824d56e59f6aeb456099f8c
 - SHA256: 56dcaf31bd16ccc64ac299b1fea8964255c4512bacb382e4f638357d1c2ed6d1
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. If the opening is running, press **Start** once and wait for the title screen. There hold **A + B** on controller 2.
 2. Press **Start** on controller 1.

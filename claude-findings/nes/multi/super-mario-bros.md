@@ -6,7 +6,9 @@ Super Mario Bros. (World).nes
 - SHA1: 33d23c2f2cfa4c9efec87f7bc1321ce3ce6c89bd
 - SHA256: 0b3d9e1f01ed1668205bab34d6c82b0e281456e137352e4f36a9b2cfa3b66dea
 
-## Continue in the world you died in
+## Secrets
+
+### Continue in the world you died in
 
 1. After a game over wait for the title screen. Do not wait too long: do it before the demo starts.
 2. Hold **A** and press **Start**.
@@ -14,7 +16,7 @@ Super Mario Bros. (World).nes
 
 Confirmed: tried in the emulator.
 
-## Choose the world after finishing the game
+### Choose the world after finishing the game
 
 1. Finish the game. After the ending in world 8 press **B**.
 2. On the title screen each press of **B** now changes the world (1 to 8). Do it before the demo starts.

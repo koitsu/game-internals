@@ -6,7 +6,9 @@ Famimaga Disk Vol. 1 - Hong Kong (Japan).fds
 - SHA1: b401fe92c86a0496a3f7247ba8738b69be120114
 - SHA256: 86ebd1fb3b62e498899985d6d6f7f4fa746e6a50471cef15ae31bd1cffcdd669
 
-## Boards without the usual order
+## Secrets
+
+### Boards without the usual order
 
 Normally the game builds each board by a rule about which places may get the next tile. With this combination it puts the tiles in free places at random. Such a board may be impossible to clear.
 

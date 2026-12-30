@@ -6,7 +6,9 @@ Kamen Rider SD - Granshocker no Yabou (Japan).nes
 - SHA1: cb898ed41a5e87b6bd238c180b738ed80210757a
 - SHA256: 05f70b46a2bde1a02a87ca175f70d3364f9d9ef307e7a503d636cb801b8a8a02
 
-## See the end scene at once
+## Secrets
+
+### See the end scene at once
 
 1. Hold exactly **B + Right** on controller 1 while you switch the console on or press **Reset**.
 2. The scenes of the ending run. At the end the game stops; press **Reset** to leave.

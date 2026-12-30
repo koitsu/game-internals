@@ -6,7 +6,9 @@ U.S. Championship V'Ball (Japan).nes
 - SHA1: 911650c0bd4e7d5ab1b291c21c0d3bc02885c896
 - SHA256: 31fb9152d1aeab9657096ba5dc9ea3de3f2a9c04504385f49e7d819ff726a082
 
-## Hidden choice in the mode menu
+## Secrets
+
+### Hidden choice in the mode menu
 
 1. In the menu GAME MODE put the arrow on the last line.
 2. Hold exactly **A + B** on controller 2 and press **Up**, **Down** or **Select** on controller 1.

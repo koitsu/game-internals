@@ -10,7 +10,7 @@ Abadox - The Deadly Inner War (USA).nes
 
 There are three codes for the title screen. Enter them on the **second** screen, the one with the copyright text and PRESS START. (The logo comes first; press Start there.) You have about 10 seconds. After one wrong button the attempt is lost until the title comes round again.
 
-## Power refill
+### Power refill
 
 Each time you end a pause, your ship gets the laser, more speed, shield hits and its satellites.
 
@@ -22,7 +22,7 @@ In one part of stage 7 the refill does not work.
 
 Confirmed: tried in the emulator.
 
-## Invincible, with power refill and stage select
+### Invincible, with power refill and stage select
 
 1. On the title screen press **A, A, Up, B, B, Down, A, B**.
 2. If you like, press a button for the stage (see the table below).
@@ -32,7 +32,7 @@ Without a stage button you are invincible from stage 1. It lasts until Reset, al
 
 Confirmed: tried in the emulator.
 
-## Stage select
+### Stage select
 
 1. On the title screen press **Left, Up, Right, Down, Up, Right, Left, Down**.
 2. Press the button for the stage:
@@ -51,14 +51,14 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Watch the ending
+### Watch the ending
 
 1. Enter the stage select code above.
 2. Press **B**, then **A**, then **Start**.
 
 Confirmed: tried in the emulator.
 
-## Invincible after finishing the game
+### Invincible after finishing the game
 
 1. Finish the game without the stage select or a power code.
 2. Play again. You are now invincible until you press Reset or switch off.

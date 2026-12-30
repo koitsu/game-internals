@@ -12,7 +12,9 @@ Wrath of the Black Manta (USA).nes
 - SHA1: 8eb25e1af72e4851f9be71cebd1568ab6f67e652
 - SHA256: ba6dd9cb4f59560ca3b2f751f11cd8b09f4b0dc40a09b71e60959744f8fe6af7
 
-## Passwords that do not work
+## Secrets
+
+### Passwords that do not work
 
 The Japanese version, [Ninja Cop Saizou](../japan/ninja-cop-saizou.md), has button codes for the title screen that start at a later stage. The list is still in the American game, but the game never looks at it. There is no password screen either.
 

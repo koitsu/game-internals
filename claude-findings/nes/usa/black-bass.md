@@ -6,7 +6,9 @@ Black Bass, The (USA).nes
 - SHA1: ecc9fc8131a04fd36b49d659180ee50ace27c2ff
 - SHA256: 5d41545ea3953706989b4f4ded3fd81954ce189b8b2a6111e7aab56b5fe90190
 
-## Secret name HBMAX
+## Secrets
+
+### Secret name HBMAX
 
 1. Enter **HBMAX** as the name of the player. **Down** goes through the letters, **Right** goes to the next letter, **A** ends the name.
 
@@ -14,14 +16,14 @@ The name is accepted.
 
 Confirmed: tried in the emulator.
 
-## Full power throw with Start
+### Full power throw with Start
 
 1. Play with the name HBMAX.
 2. When you throw the line, the power bar goes up and down. Normally you press **A** at the right moment. Press **Start** instead: the throw has full power at once.
 
 Confirmed: tried in the emulator.
 
-## See how close the line is to breaking
+### See how close the line is to breaking
 
 1. Play with the name HBMAX and hook a fish.
 2. The number on the screen now shows the strain on the line, from 0.0 to 12.7. At **10.0** comes the warning sound; above 12.7 the line breaks. Holding **A** (pull in) raises it. Give line with **B**, or let go, before that.

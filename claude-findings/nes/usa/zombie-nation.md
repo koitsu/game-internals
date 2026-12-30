@@ -6,7 +6,9 @@ Zombie Nation (USA).nes
 - SHA1: ea63840b39029b57e249be2a83624d0b9dc94ea7
 - SHA256: c75280da6bbbffd0674bf20b4569841e29cc653bbd4d7e4fc04a5431c222e577
 
-## Refill your health
+## Secrets
+
+### Refill your health
 
 1. Press **Start** to pause.
 2. Press **Up, Up, Down, Down, Left, Right, Left, Right**.
@@ -16,7 +18,7 @@ You have one use at the start, and one more for every stage or boss part you cle
 
 Confirmed: tried in the emulator.
 
-## Invincibility: press Reset 77 times
+### Invincibility: press Reset 77 times
 
 1. Switch the console on. Then press **Reset exactly 77 times**.
 2. Start a game and use the code above in a pause.
@@ -24,7 +26,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Choose the round: press Reset 25 times
+### Choose the round: press Reset 25 times
 
 1. Switch the console on. Then press **Reset exactly 25 times**.
 2. On the title screen, while its music plays, press **Up, Up, Down, Down, Left, Right, Left, Right**.
@@ -37,7 +39,7 @@ In edit mode the **D-pad** moves the view. If you hold **A + B** while you start
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. Hold exactly **A + B + Up** on controller 1 while you switch the console on or press **Reset**, until the sound test opens.
 2. **Left** and **Right** change the column, **Up** and **Down** the number.
@@ -45,7 +47,7 @@ Confirmed: tried in the emulator.
 
 Confirmed in the emulator: it opens and shows the names of the pieces.
 
-## Self-test of the cartridge
+### Self-test of the cartridge
 
 1. Hold **A + B + Up + Left** on **controller 2** while you switch the console on or press **Reset**.
 2. The screen CHECK SUMS appears. Any button on controller 1 leaves it.

@@ -6,7 +6,9 @@ Jumbo Ozaki no Hole in One Professional (Japan).nes
 - SHA1: 7068ead753a4512aeed20a9ea17100034d608854
 - SHA256: e26b1b5e42668a8f905f1c16c94518f5012dcfe3e14508ab82158af71537c56e
 
-## Much longer shots
+## Secrets
+
+### Much longer shots
 
 1. On the shot screen press **B**, so that the course is shown larger. Without this the trick does not work.
 2. Hold **Up + Left** on controller 1.

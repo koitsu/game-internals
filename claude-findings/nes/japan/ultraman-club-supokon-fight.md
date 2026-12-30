@@ -6,7 +6,9 @@ Ultraman Club - Supokon Fight! (Japan) (Datach).nes
 - SHA1: 4ee182f34f68f5acb51369aa7d9398749e55b3f1
 - SHA256: 3bfe0216c485534c10e9931389e0265e6f27382c2eed3b102cc53434b2920f1b
 
-## Test of the cartridge
+## Secrets
+
+### Test of the cartridge
 
 Hold **Select** on controller 1 and **Select + Start** on controller 2 while you switch the console on. By the code the game then checks its own memory. It is a test of the makers and gives the player nothing.
 

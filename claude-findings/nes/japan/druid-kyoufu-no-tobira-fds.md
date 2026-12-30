@@ -6,7 +6,9 @@ Druid - Kyoufu no Tobira (Japan).fds
 - SHA1: c3d9912603efaef76f000836491889c2c013a7c9
 - SHA256: 2bf69697f34f6c59235e2e55c51716bf00bbae44dfddfeb4054e692b3a34d491
 
-## Skip the wait at the end
+## Secrets
+
+### Skip the wait at the end
 
 The last screen of the ending waits about 30 minutes and then changes. With this combination it changes at once.
 

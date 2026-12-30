@@ -6,7 +6,9 @@ R.C. Pro-Am II (USA).nes
 - SHA1: d536d1a6d87fa2c9d32f58f76c9545cc506fea8f
 - SHA256: 2965f53490601f48cf1202ec64949b4c57662fafedda6325a49cdfb32a45cb1e
 
-## Special initials
+## Secrets
+
+### Special initials
 
 1. On the screen ENTER INITIALS enter one of these. **Left** and **Right** choose a letter, **A** accepts it, **B** goes back.
 
@@ -19,7 +21,7 @@ Each player can use one of the two.
 
 Confirmed: tried in the emulator.
 
-## Take a continue from another player
+### Take a continue from another player
 
 For two or more players. The continue screen appears after a race, from the second track on, when a player comes in last.
 

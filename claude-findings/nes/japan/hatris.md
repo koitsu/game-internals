@@ -6,7 +6,9 @@ Hatris (Japan).nes
 - SHA1: 9ce58457a8847eaec01f73d43b5e889cd91d838c
 - SHA256: 45088828d1ac32dc126f95b9e2eb82142bf4ece9329f4f512ec81862837477d3
 
-## Jump to the end scene
+## Secrets
+
+### Jump to the end scene
 
 1. Wait for the title screen.
 2. On controller 1, hold **B + Select + Left** together, and no other button.
@@ -15,7 +17,7 @@ The game jumps to the scene at the end: a picture of the sea with a balloon, and
 
 Confirmed: tried in the emulator.
 
-## Something changes with Down + Start (not certain)
+### Something changes with Down + Start (not certain)
 
 1. On the title screen, hold **Down** on controller 1.
 2. Keep holding and press **Start**.

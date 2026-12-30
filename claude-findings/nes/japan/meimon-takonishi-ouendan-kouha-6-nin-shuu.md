@@ -6,7 +6,9 @@ Meimon! Takonishi Ouendan - Kouha 6 Nin Shuu (Japan).nes
 - SHA1: 35ecf7a0c3f5ebdf9b3db6591934cfaf94d0f75c
 - SHA256: 1048d7e7aae570cbfdd2c2988db055fd374f2e00db4ae0830603d395594aa0e6
 
-## Your team takes no damage
+## Secrets
+
+### Your team takes no damage
 
 1. Win the first battle. Before that the menu line パスワード (password) does nothing.
 2. On the map choose パスワード in the menu at the bottom right. The screen "こんかいの パスワードは" (this time's password is) comes.
@@ -17,7 +19,7 @@ A sound plays. From now on your fighters lose no energy (PW) when they are hit. 
 
 Confirmed: tried in the emulator.
 
-## The makers' list after the ending
+### The makers' list after the ending
 
 1. Finish the game and wait until the ending stands still (about 5 more seconds).
 2. Press **Up, Up, Down, Down, Left, Right, Left, Right, B, A, B, A, A, B, A, B, Right, Left, Right, Left, Down, Down, Up, Up**.

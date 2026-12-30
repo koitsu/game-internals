@@ -6,7 +6,9 @@ Dragon Unit (Japan).nes
 - SHA1: 5ffb091bc0d463c7792654976ff921d69f525f3f
 - SHA256: cf04d97fabb6de916dc1d43af50e76cac6c6a1b2ad7a927e27087a8348d49f7c
 
-## Test mode
+## Secrets
+
+### Test mode
 
 1. On the title screen press **A, A, Left, Left** and do that **8 times** (32 presses). After a wrong button begin again. There is no time limit.
 2. TEST MODE appears on the title screen. **Up** and **Down** choose a line. **A** and **B** change a number by 1, **Right** and **Left** by 16.

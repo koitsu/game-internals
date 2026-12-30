@@ -6,7 +6,9 @@ North and South (USA).nes
 - SHA1: a6eb07d7606bb7414f420244d14d7aa715a1b327
 - SHA256: 0cabc479fa5fd579b2e5b3534c4017e3826d63f48a62e2b3104840ec52d82468
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Switch on or press **Reset**. Wait for the opening screen with the horseman, until the licence text has scrolled away (about 14 seconds).
 2. Press **Up, Up, Down, Down, Left, Right, Left, Right, B, A** on controller 1. Be quick: the screen stays only as long as its music plays.

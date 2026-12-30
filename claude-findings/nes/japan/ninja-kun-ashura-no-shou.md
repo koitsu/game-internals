@@ -6,7 +6,9 @@ Ninja-kun - Ashura no Shou (Japan).nes
 - SHA1: ec8c841b374c30600e1cb4923a5d701310d286ec
 - SHA256: ad037315548420ed463d271ae08225fa8b04f1861d8070201d1e4cc5def103e5
 
-## A title code without a visible gain
+## Secrets
+
+### A title code without a visible gain
 
 1. On the title screen press **A, B, A, B, B, A, B, A**.
 2. Press **Start**.

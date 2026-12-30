@@ -12,7 +12,9 @@ Famicom Meijin Sen (Japan).nes
 - SHA1: 2c16282c287252b5c6f1698aa5efd8bc5d8b4233
 - SHA256: b4ee84ed3475468ee2a40e04bdbd19067e725ba8a0f73f6978101e9d4ca015cc
 
-## Erase all records
+## Secrets
+
+### Erase all records
 
 **This deletes what you have saved.** Hold exactly **A + B** on both controllers while you switch on.
 

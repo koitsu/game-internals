@@ -12,7 +12,9 @@ Super Mario Bros. 2 (USA).nes
 - SHA1: d3f8cfd7822c1cf634c2132009f877b44244850f
 - SHA256: 41300bc4942a8a4f9b53148b404dd5cae3dd708ebdd9b617888d290a51a83e43
 
-## Give up a life
+## Secrets
+
+### Give up a life
 
 Useful only when you are stuck.
 

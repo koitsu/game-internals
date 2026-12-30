@@ -12,7 +12,9 @@ Karate Champ (USA).nes
 - SHA1: e593b2ef7a0da2ffc1e8b176348656391ec9a77b
 - SHA256: ba626a6b1868961b571cacaf74569debf12077ecd32b949be26ca1631c71b52f
 
-## A number that does nothing
+## Secrets
+
+### A number that does nothing
 
 On the title screen press **Up, Right, Down, Left, Down, Right, Up, Left, A, B** as the first ten buttons. After that every press of **A** raises a number up to 99. But the game never uses this number, so you do not notice anything.
 

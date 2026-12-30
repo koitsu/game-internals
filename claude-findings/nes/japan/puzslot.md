@@ -6,7 +6,9 @@ Puzslot (Japan).nes
 - SHA1: 8d0fcbeadd4524d5f648b88c2bf47506025d466a
 - SHA256: e59a6d5e4291d6840a9c28c96b76b774bd713fd5ff0e325381522e814c365881
 
-## No picture pages, and another ending picture
+## Secrets
+
+### No picture pages, and another ending picture
 
 1. On the title leave the cursor on the first choice. Do not touch Left or Right.
 2. Press **B five times**, then **A three times**. Let go of the button completely each time. You have about 19 seconds.
@@ -16,7 +18,7 @@ After rounds 10 and 20 the game goes straight on, without the page with a pictur
 
 Confirmed: tried in the emulator after rounds 10 and 30. (The end of those rounds was set by hand there. After round 20 is from the code only.)
 
-## Start at a later round
+### Start at a later round
 
 1. Do steps 1 and 2 above.
 2. Hold **Down** and press **Start**.

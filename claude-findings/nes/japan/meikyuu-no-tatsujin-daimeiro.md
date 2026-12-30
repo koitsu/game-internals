@@ -6,7 +6,9 @@ Meikyuu no Tatsujin - Daimeiro (Japan).nes
 - SHA1: fa49aed818753b06985dd552f10b61f70af6f514
 - SHA256: fbd23f1fb5c35c5da8df9023be47b0a8fbee40f09a6e5464f53f81cf5b9aee1b
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen press **A, B, Up, Right, Down, Left, A, B**.
 2. Press **Start**.

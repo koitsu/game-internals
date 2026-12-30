@@ -6,7 +6,9 @@ Youkai Club (Japan).nes
 - SHA1: 52acff881dc8b305dec29eb8f9ccfb179b542806
 - SHA256: 8b40a27c499216f874bbce9b7b8e693c38600f33e9f5614da599d9d21b39bae4
 
-## Start at stage 2 or 3
+## Secrets
+
+### Start at stage 2 or 3
 
 On the title screen press **Start** and then at once one of these, before the game begins. They must be the first four buttons after Start:
 

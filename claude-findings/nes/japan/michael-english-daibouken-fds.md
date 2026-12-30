@@ -6,7 +6,9 @@ Michael English Daibouken (Japan).fds
 - SHA1: 5c7eaf8d0ebdf61aba9b978c9a7841894831c924
 - SHA256: b06baa25fe499325391cb012fd8dbef07fe628caa11da76590fc9e3a9dedfed1
 
-## Watch the end picture
+## Secrets
+
+### Watch the end picture
 
 1. Switch on and wait for the title screen. It says PLEASE SET DISK B; leave side A in.
 2. Hold **B + Select + Start** and press **A**.

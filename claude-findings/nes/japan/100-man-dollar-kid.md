@@ -6,7 +6,9 @@
 - SHA1: bd3f155e1097ecc434fd1f0c6ae9f5c093eef83e
 - SHA256: 8a506e04eceea3e7cd36f925c6116b05454224dfc35d6f18a5f64fc536d1f789
 
-## Four special names
+## Secrets
+
+### Four special names
 
 When you start a new game you enter a name. Four names do something special if you also hold the right buttons at the moment when you finish the name.
 
@@ -25,7 +27,7 @@ In the test mode the casino machines give the result that you point at with your
 
 Confirmed: tried in the emulator.
 
-## A message from the makers
+### A message from the makers
 
 1. On the map, go to the place where you pay to travel to another area.
 2. Hold **A + Left** on controller 2, and no other button on it, while you go in.

@@ -6,7 +6,9 @@ Cat Ninden Teyandee (Japan).nes
 - SHA1: e64bc2b02a3ef8bf2fa3a642f10871ebfe271287
 - SHA256: ebc74f6380a2ac879827a68d9533ade37a1534442ba16c31d7ab699bbeeafa19
 
-## A harder game
+## Secrets
+
+### A harder game
 
 1. Wait for the title screen (START / PASSWORD).
 2. Hold **A + B** on controller 2 and, at the same moment, press and hold **B + Select + Start** on controller 1.

@@ -6,7 +6,9 @@ Aspic - Majaou no Noroi (Japan).fds
 - SHA1: 2d1a8a1ea95f015e3dea37ce3ab6105d38eb64f6
 - SHA256: 39b50df59a820fac359d6e59f52fbf1d20b4a6ec74557b9594b1374680851db5
 
-## Watch the ending at once
+## Secrets
+
+### Watch the ending at once
 
 1. Start a game from the title menu, up to the message that asks you to turn the disk to the other side.
 2. Hold **A + B + Select + Start** on controller 1 just before this message appears and keep holding.

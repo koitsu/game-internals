@@ -12,7 +12,9 @@ Gradius (Japan).nes
 - SHA1: daef341207b31fd0917bcfce23d36def913b6c86
 - SHA256: cb2c51f8c8bb54e5aeaab20f102a3b5534256adf5339fe56ddab7799cec1be7e
 
-## Power-ups
+## Secrets
+
+### Power-ups
 
 1. During play press **Start** to pause.
 2. Press **Up, Up, Down, Down, Left, Right, Left, Right, B, A**.
@@ -20,14 +22,14 @@ Gradius (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Continue
+### Continue
 
 1. While GAME OVER is on the screen (only 2 seconds), press **Down, Up, B, A, B, A, B, A, B, A**.
 2. The game goes on with three lives and a score of 0.
 
 Not tried yet in this version: the same code is in the game, and it works in the American version.
 
-## Self-test of the cartridge
+### Self-test of the cartridge
 
 1. Hold **A + B** while you switch the console on or press **Reset**.
 2. The screen says KONAMI ONE and GRADIUS ONE. Then the game starts normally.

@@ -6,7 +6,9 @@ Viva! Las Vegas (Japan).nes
 - SHA1: 584806a24fd0aa31e2f3b6ec41ae7f509cfa8165
 - SHA256: 11d5188ac8bff41ed7313f56c3b359c97822329a9743d341d170400b7f0d89b4
 
-## Test screens
+## Secrets
+
+### Test screens
 
 1. Begin a game and go on until the casino screen **GAME SELECT** with the four cards Black Jack, Roulette, Slot machine and Keno.
 2. There press **B, A, A, B, A, A, B, A, A, A, B, A, B**. These must be the first buttons you press on this screen. A sound tells you that it worked.

@@ -6,7 +6,9 @@ Meikyuu-jima (Japan).nes
 - SHA1: 43959be16a89c4605dfa7b4148758c734d54ad0a
 - SHA256: 2ff67e227ba6f0f38446d5286ac5b0b9cc475fe01575c311de42c3bf63c3d35d
 
-## Sound collection
+## Secrets
+
+### Sound collection
 
 A screen called SOUND COLLECTION, where you can play the game's music.
 
@@ -17,7 +19,7 @@ In the sound collection use controller 1: **A** raises the number, **B** lowers 
 
 Confirmed: tried in the emulator.
 
-## Hidden bonus fields with vegetables
+### Hidden bonus fields with vegetables
 
 1. Switch the game on and hold **A on controller 2** while the title is built up. Do not skip it with Start. Let go when START and PASSWORD are there. A sound tells you that it worked.
 2. Start a game. In three rooms of the game, wait about **20 seconds** after you land. A hole opens for about 10 seconds. The three rooms are one on the first island, one on the second, and the **first room of the fourth island** (the toy land). In that room the hole is near the top, in the middle.

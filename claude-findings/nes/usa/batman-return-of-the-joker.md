@@ -6,7 +6,9 @@ Batman - Return of the Joker (USA).nes
 - SHA1: 81ae6a89d59dac003871e1f2560c26dfb7b369c1
 - SHA256: 266bcbd902fb4a23ae4fa44099cb5de8cfdbc367b36a933fc2c88a7628dd7990
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title menu choose NEW GAME.
 2. Hold **A + Start**, and nothing else, until the screen changes. A quick press is not enough.
@@ -18,14 +20,14 @@ Batman - Return of the Joker (USA).nes
 
 Confirmed: tried in the emulator.
 
-## A password the game never shows
+### A password the game never shows
 
 1. On the password screen enter **NXRD**.
 2. You start at the same place as with GPZT, the last normal password.
 
 Confirmed: tried in the emulator.
 
-## All passwords
+### All passwords
 
 In the order of the game: **LPRZ, MDRR, NMLL, NWKL, LGZQ, GPTW, GNXF, KHCN, QGVN, WBZT, FFHG, CKQG, GPZT**. No password gives you lives or weapons.
 

@@ -6,7 +6,9 @@ Future Wars - Mirai Senshi Lios (Japan).nes
 - SHA1: 50765e729213742611434117d50d0f774049b5d6
 - SHA256: 4c7d9abde582f1130304372cd41fb5bbda31bce6af797dd94b42a299e82e9af6
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On controller 1, hold **B + Select + Up** (no other button).
 2. Keep holding and switch the console on, or press **Reset**. Hold until the sound test appears.
@@ -15,14 +17,14 @@ In the sound test: **Up** and **Down** change the number, **Left** and **Right**
 
 Tried, but it did not work: the game goes to the sound test, but it gets stuck there. The screen stays green and no button does anything.
 
-## See the ending
+### See the ending
 
 1. On controller 1, hold **A + Select + Up** (no other button).
 2. Keep holding and switch the console on, or press **Reset**. The game shows the scene that normally follows the last stage.
 
 Confirmed: tried in the emulator.
 
-## Continue your saved game at once
+### Continue your saved game at once
 
 1. On controller 1, hold **A + Select + Down** (no other button).
 2. Keep holding and switch the console on, or press **Reset**. The game loads the saved game and starts without the title screen.

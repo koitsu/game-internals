@@ -6,7 +6,9 @@ Juuryoku Soukou Metal Storm (Japan).nes
 - SHA1: e236acd0e34bb5d0ba4e880aded33c7f9c8ba608
 - SHA256: b09fb4e11060f0033c00cd5e4b19039b96d0b3ee9e061059a1fb42cd257f08ae
 
-## Swap the gravity controls
+## Secrets
+
+### Swap the gravity controls
 
 1. Pause the game with **Start**.
 2. Hold **Select** and press **Start** to go on.

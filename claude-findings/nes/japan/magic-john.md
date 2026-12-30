@@ -6,7 +6,9 @@ Magic John (Japan).nes
 - SHA1: 8b2b3cacdf147496f4830f40860d62efb0f00e82
 - SHA256: 9016edf86ec64c49a4244ef1d223d743e0ab0d74757a2b9ad72755534d1ff9b6
 
-## Stage select and sound test
+## Secrets
+
+### Stage select and sound test
 
 1. On the title screen press **Up, Down, Down, Left, Left, Right, Right** on controller 1. These must be the last seven buttons before step 2.
 2. Press **Start**. A hidden menu opens with ROUND, DEMO, MUSIC and EFFECT.
@@ -14,7 +16,7 @@ Magic John (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Names of the makers
+### Names of the makers
 
 1. On the title screen press **Left, Left, Right, Up, Down, Down, Up** on **controller 2**.
 2. Press **Start** on controller 1. The names of the people who made the game are shown in big letters.

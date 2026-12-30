@@ -6,7 +6,9 @@ Don Doko Don (Japan).nes
 - SHA1: d182547d7a09e45f1d1a57d5db1f63e5214f1fbb
 - SHA256: c3905e70ce37cb49082b83ebeb3fcbda9699cd394ee18b756be486b7e1c5e568
 
-## 12 credits instead of 6
+## Secrets
+
+### 12 credits instead of 6
 
 1. On the title press **Start**. The screen with 1 PLAYER, 2 PLAYERS and CREDIT 6 comes.
 2. Hold **A** on controller 1 and press **Left, Up, Right, Down, Up, Right, Left, Down**.

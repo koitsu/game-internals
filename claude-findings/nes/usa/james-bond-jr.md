@@ -6,7 +6,9 @@ James Bond Jr (USA).nes
 - SHA1: 8d30594ae9f3a352ab826b7dae4cdc6a8e83851d
 - SHA256: 73f2132917a651f320fc434776c955215a26242641606984f3ab0bec7c6412d0
 
-## Secret passcodes
+## Secrets
+
+### Secret passcodes
 
 1. On the title screen press **Select**. The passcode screen appears.
 2. Choose a digit with **Left** and **Right**, change it with **Up** and **Down**.

@@ -6,7 +6,9 @@ Chip to Dale no Daisakusen (Japan).nes
 - SHA1: d488c43131d494a3302f8d468037629072c4c1a5
 - SHA256: d1baf0c5dc52e2cf396d1bd7591829409adad177e008ed3ba67e01bf5e6c12d3
 
-## Give up
+## Secrets
+
+### Give up
 
 1. During play press **Select**. The game pauses.
 2. Press **A** and **B** at the same moment. The question GIVE UP? comes.

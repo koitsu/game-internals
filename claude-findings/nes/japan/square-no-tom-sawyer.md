@@ -6,7 +6,9 @@ Square no Tom Sawyer (Japan).nes
 - SHA1: 836eec5f90f2e4e33794102feda90a609d74336a
 - SHA256: fb26bf8b6a4041ec56a46dda7bc20365eeffd41eec064629209bf8c787cc97e6
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. After the logos a menu with CONTINUE, START and SPEED comes.
 2. On **controller 2** press **Up, Up, Down, Down, A, B, Up, Down**.
@@ -15,7 +17,7 @@ A desk with a radio comes. **Right** and **Left** on controller 1 change the num
 
 Confirmed: tried in the emulator.
 
-## Six hidden functions, chosen by a name
+### Six hidden functions, chosen by a name
 
 You need a saved game in which the special move of the **first character** has one of these names. You choose this name yourself in the game, on the katakana keyboard. (That it is the name of the special move was read in the code, and it is very likely but not certain.)
 
@@ -34,7 +36,7 @@ With any other name you get the sound test. A letter stays until you press **Sta
 
 Confirmed: tried in the emulator. The names were put into the memory by hand.
 
-## One more hidden letter: White Rabbit
+### One more hidden letter: White Rabbit
 
 1. Call the special move of the first character **ホワイトラビット**.
 2. In the menu for special moves choose the one to look at your move, and hold **B on controller 2**.

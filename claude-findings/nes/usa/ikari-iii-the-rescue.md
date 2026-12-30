@@ -6,7 +6,9 @@ Ikari III - The Rescue (USA).nes
 - SHA1: 7ee312dfdb9bb2d205b263e145e13cd4f9e35594
 - SHA256: 8e189a3d8f587dcdf6d3ad596e78b59fbae9edbc6b46b5a45769e2da13e64d6c
 
-## Join in, or come back after your last life
+## Secrets
+
+### Join in, or come back after your last life
 
 1. Hold exactly **A + Up + Right** on the controller of the player who is out.
 2. The player comes back with 3 lives and a score of 0.

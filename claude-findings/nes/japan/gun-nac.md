@@ -6,7 +6,9 @@ Gun Nac (Japan).nes
 - SHA1: 36e1b4d816669c19688bbd6851cca22c6ab52898
 - SHA256: 6c107f9f9bd0ba4097177efcb09e2e30130c1899ab056d2f7e18dc571cd2d90a
 
-## Control room
+## Secrets
+
+### Control room
 
 1. Hold **A + B** while you switch on or press Reset. A menu opens.
 2. **Up** and **Down** choose a line, **Left** and **Right** change it, **Start** begins the game.
@@ -15,19 +17,19 @@ You can choose the difficulty, whether enemies shoot back when you hit them, and
 
 Confirmed: tried in the emulator.
 
-## Choose the area
+### Choose the area
 
 In the control room set SOUND TEST to **5**. Now the line AREA can be reached with **Up** and changed, up to 8.
 
 Confirmed: tried in the emulator.
 
-## Money in the first shop
+### Money in the first shop
 
 In the very first shop hold **Select + Left** while you close the last page of the welcome text with **A** or **B**. You have 10 dollars.
 
 Confirmed: tried in the emulator. It works in the American version.
 
-## Money turns into bombs
+### Money turns into bombs
 
 In a shop put the cursor on **4. END**, hold **Right** and press **Start**. From now on every 10 dollars you collect become a bomb.
 

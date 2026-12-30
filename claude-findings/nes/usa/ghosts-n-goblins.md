@@ -6,7 +6,9 @@ Ghosts'n Goblins (USA).nes
 - SHA1: 3430811ecc007fa469f5b74db277f872679266dd
 - SHA256: a263db625853b563aca356a8651f69c9092428dd2b665b6fd5c75ea5b1439d31
 
-## Stage select
+## Secrets
+
+### Stage select
 
 Do this on the title screen with controller 1. Choose one or two players first. Press the buttons one at a time and let go of each.
 
@@ -21,7 +23,7 @@ Any other button after the code spoils it, also Select. After a mistake wait unt
 
 Confirmed: tried in the emulator.
 
-## Names of the makers after the ending
+### Names of the makers after the ending
 
 1. Finish the game and wait for the last page of the ending. It ends with "RETURN TO STARTING POINT. CHALLENGE AGAIN."
 2. Within about 5 seconds press **A, B, Up, Down, A, B, Left, Right**, one at a time.

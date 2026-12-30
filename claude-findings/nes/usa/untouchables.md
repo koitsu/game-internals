@@ -12,7 +12,9 @@ Untouchables, The (USA).nes
 - SHA1: affb691a24c29d33f6bc0d24e2902205da0982a1
 - SHA256: 805ab40d1f1b9d1341e8c10b4dcec4af27b583e7f644a2f325199fbd4045e796
 
-## Skip a scene with the name XVQ
+## Secrets
+
+### Skip a scene with the name XVQ
 
 1. Get into the high score list and enter the name **XVQ**. It can stand on any line. Do not switch off.
 2. Start a game and wait for the page with the text before a scene, where you go on with Start.

@@ -6,7 +6,9 @@ Radical Bomber!! Jirai-kun (Japan) (Disk Writer).fds
 - SHA1: a896836cff997341f767f9f6f72d205809d82356
 - SHA256: 3b6dbeb35bd0bb6ada0ddc4d63976557982a1b910072c697c013641e45155b53
 
-## Empty the whole map in the map editor
+## Secrets
+
+### Empty the whole map in the map editor
 
 1. In the first menu choose こんすとらくしょん (construction) and then まっぷえでぃっと (map edit).
 2. Press **Select** to go to the row of tools at the bottom, choose まっぷ (map) and press **A**. A small picture of the whole map appears.

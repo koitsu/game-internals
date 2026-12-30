@@ -6,7 +6,9 @@ Mahou no Princess Minky Momo - Remember Dream (Japan).nes
 - SHA1: 3e2c584210a5859c3d94163d47210fc880ea3bb8
 - SHA256: ec7cdf936b81199a74914f234f27b808c6b3799a2627d0b754c3841b9221b051
 
-## A secret password
+## Secrets
+
+### A secret password
 
 1. On the password screen enter **おねかいきいて♡** ("please grant my wish").
 2. The game starts in front of the house.

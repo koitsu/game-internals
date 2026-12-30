@@ -6,7 +6,9 @@ MetalMech - Man & Machine (USA).nes
 - SHA1: 87f656fddf9393f041922c494a45686bf5c269b9
 - SHA256: 6688a045de310c1b8bfcf3f5fd3a7c845796587c4bf06264b6669e4e8532880e
 
-## Finish the stage at once
+## Secrets
+
+### Finish the stage at once
 
 1. While you sit in the machine, press **Start** for the pause menu.
 2. Choose the third line with **A** or **B**.

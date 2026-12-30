@@ -6,7 +6,9 @@ Star Trek - 25th Anniversary (USA).nes
 - SHA1: 26866222c9131a761fc4b8338877332388b09aa0
 - SHA256: 4732c71c4f264af2559e8bcc098689f208f5ca8de8578ab1c286f4e600bf6625
 
-## The name PHIL fills the screen
+## Secrets
+
+### The name PHIL fills the screen
 
 Probably the signature of a programmer. It has no other use.
 

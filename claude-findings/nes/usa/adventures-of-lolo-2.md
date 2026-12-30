@@ -6,7 +6,9 @@ Adventures of Lolo 2 (USA).nes
 - SHA1: 6e732ac696bb685f4a14879e32bb27d24759d88c
 - SHA256: 90e150a53bc7ecdc078f9be04e8da2038ea9bc2eee0cf80c97dc1b7ff2db3fe3
 
-## Change the buttons
+## Secrets
+
+### Change the buttons
 
 1. On the password screen enter **CSTM**.
 2. The screen CUSTOMIZE KEY ASSIGNMENT opens.
@@ -15,7 +17,7 @@ Adventures of Lolo 2 (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Four extra Pro rooms
+### Four extra Pro rooms
 
 These rooms are not part of the normal game.
 
@@ -24,7 +26,7 @@ These rooms are not part of the normal game.
 
 Confirmed: tried in the emulator.
 
-## Passwords for all rooms
+### Passwords for all rooms
 
 In room order, five in each row. The last one is room 51:
 
@@ -44,7 +46,7 @@ In room order, five in each row. The last one is room 51:
 
 Confirmed: tried in the emulator. All 51 were tried.
 
-## Good to know
+### Good to know
 
 During play **Select** gives up a life and starts the room again.
 

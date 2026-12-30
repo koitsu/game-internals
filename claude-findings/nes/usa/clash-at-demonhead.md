@@ -6,7 +6,9 @@ Clash at Demonhead (USA).nes
 - SHA1: 175d58dc6d236734d1ffc5c239f2f20a8b71fe1d
 - SHA256: 699debe720eec8b4334f035aea506bf134a0afb2987948c683dace687ff10b61
 
-## The secret password
+## Secrets
+
+### The secret password
 
 You get everything: the most money, all five powers, three of every shop item, both special items, and nearly all progress in the story.
 
@@ -17,7 +19,7 @@ It is Japanese: TENSAI WA WASURETA KOTO WO OMOIDASU, roughly "a genius remembers
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 A menu of the developers for choosing the route is still in the game, but it cannot be opened with the controller.
 

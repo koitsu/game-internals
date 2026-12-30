@@ -6,7 +6,9 @@ Rockman 2 - Dr. Wily no Nazo (Japan).nes
 - SHA1: 883ccf8256558b783bd3ac85492f9001cfdaa54d
 - SHA256: c6742f79d0665e12a2687bed8a32118e77a7320c9e6c152ca6cbe2471768918f
 
-## Birds instead of stars
+## Secrets
+
+### Birds instead of stars
 
 When you choose a boss, he lands on a screen full of stars. You can turn the stars into flapping birds.
 

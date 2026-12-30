@@ -6,7 +6,9 @@ Layla (Japan).nes
 - SHA1: 81d4b74b7d491e00f69c49819f80293fc5759196
 - SHA256: b377b01603baa1a482ad5e948ba246ea8b3a78199e92f7a0e323bf984f068e93
 
-## Secret passwords
+## Secrets
+
+### Secret passwords
 
 1. On the title screen press **Select** to open the password entry.
 2. **Right** and **Left** move to another letter. **A** gives the next letter, **B** the one before. The order is 0 to 9, then A to Z.

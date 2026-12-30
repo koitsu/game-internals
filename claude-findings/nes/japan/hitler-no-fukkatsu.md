@@ -6,7 +6,9 @@ Hitler no Fukkatsu - Top Secret (Japan).nes
 - SHA1: b86aa7638e70f6cc8d2e276a120089bd7167e057
 - SHA256: 5e85993cff95d5f9a952ab2e80582e9fb6f3da0569b10fea0609819b4e85e172
 
-## Go back to the map
+## Secrets
+
+### Go back to the map
 
 1. In an area hold **A + B + Start**. You leave the area and return to the map.
 

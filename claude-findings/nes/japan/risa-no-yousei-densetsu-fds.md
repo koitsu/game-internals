@@ -6,7 +6,9 @@ Risa no Yousei Densetsu (Japan).fds
 - SHA1: 45562775a083f4bc18793b8755ea1d8ca639ba4a
 - SHA256: ef02149e18eb5df52852843363cee91e7e98148c0b8144b0247aa45f9ea514f5
 
-## Hidden epilogue after the ending
+## Secrets
+
+### Hidden epilogue after the ending
 
 1. Finish the game. The last page of the ending shows あなたの きーわーど (your keyword) and some letters. The game seems to be over here.
 2. Wait until the page is complete and press **Left, Right, Left, Right, Down, Up**.
@@ -15,7 +17,7 @@ One more scene comes: さいかい… (meeting again). Risa and the hero meet at
 
 Confirmed: tried in the emulator. We jumped to the last page by a changed program.
 
-## Secret name
+### Secret name
 
 1. On the screen where you enter your name, enter **らりされえぶ**.
 

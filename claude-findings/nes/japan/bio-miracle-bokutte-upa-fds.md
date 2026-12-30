@@ -6,7 +6,9 @@ Bio Miracle Bokutte Upa (Japan).fds
 - SHA1: 58db028d52c3a538c92881eafbc1c154e02f9241
 - SHA256: ff6b701acba09e6c044991a8bba771ee05f105a3930f36b196e52a03268f3e95
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the title screen hold **A + Select + Up** on controller 1 and **B + Down** on controller 2.
 2. The number 1-1 appears under PUSH START KEY.

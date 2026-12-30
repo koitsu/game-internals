@@ -12,7 +12,9 @@ Solomon no Kagi (Japan) (Disk Writer).fds
 - SHA1: 16f74fc9e3c64e13e8c09ee43b02a36d90031b71
 - SHA256: 79f1dd072833f067eebb193c6ae83b5f3ea1a1e3bee7872720acc50dbba10419
 
-## Continue after Game Over
+## Secrets
+
+### Continue after Game Over
 
 1. On the Game Over screen hold exactly **Up + A + B**.
 2. You go on in the same room. If you were beyond room 40, you go back to room 40, or the continue is refused.

@@ -6,7 +6,9 @@ Spelunker II - Yuusha e no Chousen (Japan).nes
 - SHA1: 622c57e2354599adb0b070600468364a32886488
 - SHA256: a3306dc7c4455c20fb5cb1e2d2ee554daf5930c6a770f728f77878513cc439c0
 
-## Continue after a game over
+## Secrets
+
+### Continue after a game over
 
 After a game over the game counts down for five seconds. During that time:
 

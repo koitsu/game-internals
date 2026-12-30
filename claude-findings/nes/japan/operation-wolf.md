@@ -6,7 +6,9 @@ Operation Wolf (Japan).nes
 - SHA1: 7b80dfee5bde45ef1020cce676760cc87140b1c2
 - SHA256: a13d8e58028ed586b067287c63e90945189f149ba41d39859d11042973602c19
 
-## See where you shot on the stage screen
+## Secrets
+
+### See where you shot on the stage screen
 
 1. On the title screen press **Up, Down, Right, Left, A, B, Down, Up**.
 2. On the screen where you choose a stage, a small white mark flashes for a moment at the point you shot at.

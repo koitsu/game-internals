@@ -6,7 +6,9 @@ Tenchi o Kurau II - Shokatsu Koumei Den (Japan) (Rev 1).nes
 - SHA1: ffdcd0d879bd963c5c26eb04bc78a4996f026329
 - SHA256: b1171c571f794781f73ea01e4840dae967694a5e880d545676203aa012ec72c3
 
-## Stop the lightning of シバイ (Shibai, Sima Yi)
+## Secrets
+
+### Stop the lightning of シバイ (Shibai, Sima Yi)
 
 This is a riddle of the story, not a cheat. The same buttons are used in the [first game](tenchi-o-kurau.md).
 
@@ -21,7 +23,7 @@ With a wrong sequence, or without コウメイ in the party, the lightning strik
 
 Confirmed in the emulator. (The talk was started by hand at the beginning of the game.)
 
-## Other secrets
+### Other secrets
 
 No other secret button code was found in the parts of the code that check the buttons.
 

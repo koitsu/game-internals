@@ -6,7 +6,9 @@ Minelvaton Saga - Ragon no Fukkatsu (Japan).nes
 - SHA1: ea681b2da5d30db3842bce406e5fc2d3dae00323
 - SHA256: ff92b8d7647f0978b5e5c321d199e2a0ddc24facd7de07e22dc6c3a6930126b5
 
-## Walk faster and meet no new enemies
+## Secrets
+
+### Walk faster and meet no new enemies
 
 1. On the title menu press **Up, Up, Down, Left, A, Left, Right, Down, Down, B**. These must be the first and only buttons you press there. (Select does not count.)
 2. Press **Start**. A sound plays.

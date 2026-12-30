@@ -6,7 +6,9 @@ Akumajou Densetsu (Japan).nes
 - SHA1: c3248da0b075ffe93f1d65aa8a1579c91e560309
 - SHA256: 87d47be4241e9a3ef9d868f18d9488e850da4c6b0949092ef682f0ac96f14405
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title menu hold **A** or **B** and press **Start**.
 2. In the sound mode:
@@ -17,7 +19,7 @@ Akumajou Densetsu (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 An editor for the stage and the character is still in the game, but nothing was found that opens it. No special names, like the one in the American Castlevania III, were found.
 

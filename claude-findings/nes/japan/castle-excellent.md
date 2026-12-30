@@ -6,7 +6,9 @@ Castle Excellent (Japan).nes
 - SHA1: 6c301dee5d45970f34d3a2f3f71f37590643c653
 - SHA256: 7646f5c420ca90f780c6e68bee9f52e2713cc2258686a346e89399b6a9751bb3
 
-## Menu on controller 2
+## Secrets
+
+### Menu on controller 2
 
 Useful when you are stuck. It may be in the manual.
 

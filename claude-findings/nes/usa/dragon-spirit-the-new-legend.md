@@ -6,7 +6,9 @@ Dragon Spirit - The New Legend (USA).nes
 - SHA1: e702ecbdc094c03cd0def87cbd39b8d9d2fbb047
 - SHA256: cfa64af416cb3e54e078d09bc0ea42cc6c7476040ee6f41d4d0806f77ef0e0c1
 
-## Sound test
+## Secrets
+
+### Sound test
 
 A list of the game's music and sounds that you can play (SOUND TEST).
 
@@ -19,7 +21,7 @@ In the sound test, use controller 1: **Right** and **Left** change the number, *
 
 Confirmed: tried in the emulator.
 
-## Stage select
+### Stage select
 
 Start in any of the 9 areas. It is hidden inside the sound test.
 
@@ -30,7 +32,7 @@ Start in any of the 9 areas. It is hidden inside the sound test.
 
 Confirmed: tried in the emulator.
 
-## 20 lives
+### 20 lives
 
 1. Start a new game and play the opening stage. It does not matter if you win or die.
 2. The story text and one more screen follow. On controller 2, hold **A + B** (no other button).

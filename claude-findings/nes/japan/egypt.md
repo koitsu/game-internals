@@ -6,7 +6,9 @@ Egypt (Japan).nes
 - SHA1: c62b6a6bf63839c3a1303e56bf82d2db63b10274
 - SHA256: d03f392ce96a9fb5c3bd9ecbc87d34176b174548bb98c7069e64aead924dcfc9
 
-## Picture and sound test
+## Secrets
+
+### Picture and sound test
 
 A screen where you can look at the game's pictures and play its music and sounds.
 

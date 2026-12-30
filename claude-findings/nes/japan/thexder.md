@@ -6,7 +6,9 @@ Thexder (Japan).nes
 - SHA1: 705db0064f96f3b3ccdfe498b0c5a0b1fe5a8e2a
 - SHA256: d047d6bd011eb1868190660955451f5f6cec7a14271024a2123b14a8504abcf9
 
-## Names of the makers
+## Secrets
+
+### Names of the makers
 
 1. On the title screen press these 25 directions on controller 1:
    - **Up, Right, Down, Left, Up, Right, Down, Left,**

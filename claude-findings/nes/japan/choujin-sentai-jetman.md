@@ -6,7 +6,9 @@ Choujin Sentai - Jetman (Japan).nes
 - SHA1: d84a55694b87e636c22149c74fc78f1ff942d204
 - SHA256: 6287bd6786c2fa33ae26175470ec804519085b668db2ea7ddd26955506c2745a
 
-## Hard mode with one bar of energy
+## Secrets
+
+### Hard mode with one bar of energy
 
 You start every stage with one bar of energy instead of eight, so one hit is enough to lose.
 
@@ -16,7 +18,7 @@ You start every stage with one bar of energy instead of eight, so one hit is eno
 
 Confirmed: tried in the emulator.
 
-## Restart the game
+### Restart the game
 
 Hold **A + B + Select + Start** together. The game restarts, as if you had pressed Reset.
 

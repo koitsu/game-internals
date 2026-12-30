@@ -6,7 +6,9 @@ Guerrilla War (USA).nes
 - SHA1: e9bd81efa98d6dfe81e8529120fbf1a4e84af069
 - SHA256: d42032b8fa954a22346c11439831eefe0c0ea1a1cb6fa4dd4029cef9878395af
 
-## Choose the area and the difficulty
+## Secrets
+
+### Choose the area and the difficulty
 
 1. On the screen ONE PLAYER MODE / TWO PLAYERS MODE hold **A** or **B** and press **Start** on controller 1.
 2. The screen COMMAND SELECTION opens:
@@ -16,7 +18,7 @@ Guerrilla War (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Join in, or come back after your last life
+### Join in, or come back after your last life
 
 1. Hold **A + B**, and nothing else, on the controller of the player who is out.
 2. The player appears next to the other one with new lives and a score of 0.

@@ -6,7 +6,9 @@ Teenage Mutant Ninja Turtles II - The Arcade Game (USA).nes
 - SHA1: 78e552f3d881451cead6060e4bfa9211c070d281
 - SHA256: d4540da6c0ad508a1bb46e01c8724b43d7a03e973e79e011f1816fd79bd6e51f
 
-## 10 lives and stage select
+## Secrets
+
+### 10 lives and stage select
 
 Enter one of these codes on controller 1, on the title screen where you choose 1 or 2 players. Then press **Start**.
 
@@ -22,7 +24,7 @@ After a wrong button start again. A new code replaces the one before.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 More buttons for the stage select (such as losing no energy) are still in the game, but they do nothing.
 

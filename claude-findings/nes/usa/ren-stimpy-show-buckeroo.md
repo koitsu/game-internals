@@ -6,7 +6,9 @@ Ren & Stimpy Show, The - Buckeroo$! (USA).nes
 - SHA1: fb25137e48217a682c4d3c84389f283a823669f0
 - SHA256: ffe2f4d7f78c7b9dd58dcc6f9420fdb99daa6733751ba3227f4eba9ecfa23533
 
-## Hidden screen
+## Secrets
+
+### Hidden screen
 
 1. As soon as the first text appears, press **Up** once, **Right** once, **Down** 9 times and **Left** 6 times, in any order. You have about four seconds.
 2. By the code another picture is shown. Press **Up** there for the settings of the buttons.

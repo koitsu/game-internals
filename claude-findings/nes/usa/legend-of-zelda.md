@@ -6,13 +6,15 @@ Legend of Zelda, The (USA).nes
 - SHA1: 799459548f9636dd263200da494f04058f5540e2
 - SHA256: 1dff2d002168e0234d206938afc5189a79eb0ec055ada12f2cd4e105f713fc7d
 
-## Start with the second quest
+## Secrets
+
+### Start with the second quest
 
 Register a new file with the name **ZELDA**. It begins with the second quest.
 
 Not tried in this version. It works in the later American version, and the code is the same.
 
-## Save without dying
+### Save without dying
 
 On the item screen hold **Up + A** on **controller 2**. The screen with CONTINUE, SAVE and RETRY appears.
 

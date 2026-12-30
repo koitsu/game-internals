@@ -6,7 +6,9 @@ G.I. Joe - A Real American Hero (USA).nes
 - SHA1: f366690291bea3025ff63733f52c91632dffa445
 - SHA256: fb6da50d97e9bfb20157e63c5f4721aca2115aee6d43844c8034b958ec8c5585
 
-## Test buttons that are switched off
+## Secrets
+
+### Test buttons that are switched off
 
 The program still has two button combinations of the makers: **A + B + Right** loses a life and **A + B + Left** finishes the area. They were meant for the game itself, not for the password screen, and are switched off in the cartridge.
 

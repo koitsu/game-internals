@@ -6,7 +6,9 @@ Pennant League, The - Home Run Nighter '90 (Japan).nes
 - SHA1: 612aa32718da9e806863e9c5722791cbae03381f
 - SHA256: 398ba301d85456baae499a23fa13b82b8496710dd1a68f786a182c5a6045685f
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Press **Start** in the opening until the title with LEAGUE, 1P PLAY and 2P PLAY is there.
 2. Hold **A + B on controller 2**.
@@ -14,7 +16,7 @@ Pennant League, The - Home Run Nighter '90 (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## An empty baseball field
+### An empty baseball field
 
 1. On the same title hold **A + B + Select + Start on controller 1**.
 

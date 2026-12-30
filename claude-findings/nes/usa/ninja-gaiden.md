@@ -6,7 +6,9 @@ Ninja Gaiden (USA).nes
 - SHA1: 282c846ddbe968cc5e4d1adc56dc9b8e3bef4753
 - SHA256: ce3245591dd63e535287851e5e7a6881d81f7f74c7e22152903fbd6e9a2585cd
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Switch on. While the first screen (TECMO PRESENTS 1989) is shown, hold **A + B + Select + Down + Left** and press **Start**.
 2. Keep holding all of them until the picture has faded out.
@@ -18,7 +20,7 @@ Ninja Gaiden (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 A stage select of the developers is still in the game, but it cannot be reached.
 

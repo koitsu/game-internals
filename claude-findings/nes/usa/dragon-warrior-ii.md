@@ -6,7 +6,9 @@ Dragon Warrior II (USA).nes
 - SHA1: c05b550694a8c0276b60736a61955d5bbf0c1f3d
 - SHA256: 59a92deae3677f257b121b8defa32375b0ef562390c1420541b473ddccb32150
 
-## Battle messages without any waiting
+## Secrets
+
+### Battle messages without any waiting
 
 1. In the settings choose the third (slowest) message speed.
 2. Go to one special square on the world map. It is on grass at the north end of a narrow strip of land, near the top right corner of the map. A small wooded island with a shrine or monument lies just to the west. (The exact position is 235 from the left and 20 from the top.)
@@ -19,7 +21,7 @@ It is saved with your game, until you choose a message speed again. With the two
 
 Confirmed: tried in the emulator. (The message speed and the position were set there by hand.)
 
-## Leftover
+### Leftover
 
 The developers' trick of walking through walls (holding **B**) is still in the game, but it is switched off, and no button can turn it on.
 

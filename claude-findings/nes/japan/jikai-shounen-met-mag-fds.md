@@ -6,7 +6,9 @@ Jikai Shounen Met Mag (Japan).fds
 - SHA1: 6e6750fa06e1565fcefaaa1a91ee02e28be5b356
 - SHA256: cda5bb2f2f743830d1d6beedb3eb34191d31a2cdcadda4059e51687ffb9220a5
 
-## Lives never run out
+## Secrets
+
+### Lives never run out
 
 You need two controllers.
 

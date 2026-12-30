@@ -12,7 +12,9 @@ Gauntlet (USA).nes
 - SHA1: 9c9593cfc6077ebc8cca736d81feda8a7e667df5
 - SHA256: 1580e531d7a37bfab993b08129cdd679e89a214ebff43d78f879a2051503b713
 
-## Restart the game
+## Secrets
+
+### Restart the game
 
 1. At any time, hold **A + B + Select + Start** on controller 1.
 2. The game restarts, as if you had pressed Reset.
@@ -21,13 +23,13 @@ It is the same in both variations (Tengen and U).
 
 Confirmed: tried in the emulator.
 
-## Enter a password
+### Enter a password
 
 This is not really a secret, because the game has a text that tells you. On the screen HOW MANY PLAYERS hold **A** and press **Start**.
 
 Confirmed: tried in the emulator.
 
-## Other secrets
+### Other secrets
 
 No other secret button code and no special password was found. A colour editor of the developers is left in the game, but it cannot be opened.
 

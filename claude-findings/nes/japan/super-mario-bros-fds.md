@@ -6,7 +6,9 @@ Super Mario Bros. (Japan).fds
 - SHA1: 383ad8e3890a95de9595f0a6087648f51177da13
 - SHA256: 56ba4c39fd7f9628bffac4c6ee0d5364f86de36d27c904ffc70f0abc97ae0d3a
 
-## Continue in the world you died in
+## Secrets
+
+### Continue in the world you died in
 
 1. After a game over wait for the title screen. Do not wait too long: do it before the demo starts.
 2. Hold **A** and press **Start**.
@@ -14,7 +16,7 @@ Super Mario Bros. (Japan).fds
 
 Confirmed: tried in the emulator. (The world was set there by hand.)
 
-## Choose the world after finishing the game
+### Choose the world after finishing the game
 
 1. Finish the game. After the ending in world 8 press **B**.
 2. On the title screen each press of **B** now changes the world (1 to 8).

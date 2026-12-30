@@ -6,7 +6,9 @@ Pachi-Slot Adventure 2 - Sorotta-kun no Pachi-Slot Tanteidan (Japan).nes
 - SHA1: 102a967a6689b8a86e6e14199b429219f39c21d9
 - SHA256: aa4379cd572f46b3fcada56a270f86e355245ea68a8dd2e5e9933672e3af8a07
 
-## Win a bonus whenever you like
+## Secrets
+
+### Win a bonus whenever you like
 
 At the slot machine hold exactly **A** or exactly **B** and start the reels with **Down**. By the code you get a bonus, one kind with A and the other with B. It does not work while a bonus is running.
 

@@ -6,7 +6,9 @@ New York Nyankies (Japan).nes
 - SHA1: 56b4df374bdb385c33ddd456d86e0e4230617936
 - SHA256: 9e8edbb2e585263d0692d9bb7de7e1a6742107520202e53318ccfe5409963cef
 
-## Full energy and 6 lives (in the pause)
+## Secrets
+
+### Full energy and 6 lives (in the pause)
 
 1. In a stage press **Start** to pause.
 2. Hold **A + B + Down** and press **Start** again.
@@ -15,7 +17,7 @@ You go on with full energy (10) and 6 lives. With **A + B + Up** instead of Down
 
 Confirmed: tried in the emulator.
 
-## Walk away from the roulette
+### Walk away from the roulette
 
 1. On the screen with the channels choose **B** (the bonus games) and take the roulette. It costs 50.
 2. Hold **A + B + Select + Up + Left** before the wheel comes, and keep them held.

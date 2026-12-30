@@ -6,9 +6,11 @@ Destination Earthstar (USA).nes
 - SHA1: e9e6e5c5958d94a1ae3b28d6db36263cfb0d6b6f
 - SHA256: 1ed802b58ee5c84b0d113ae5813ada654c318d00cf42e5173dbba2908650fc39
 
+## Secrets
+
 All of this is done on **controller 2**.
 
-## Switch the test buttons on
+### Switch the test buttons on
 
 1. During the game hold **Select + Down** on controller 2.
 2. With these held, press and let go of **B** three times.
@@ -18,13 +20,13 @@ If you pressed B more or less than three times, nothing happens and you can star
 
 Confirmed: tried in the emulator.
 
-## Finish the stage at once
+### Finish the stage at once
 
 Switch the test buttons on, then press **A + Start + Right** on controller 2. The game goes on as if you had beaten the stage.
 
 Confirmed: tried in the emulator.
 
-## Repair the ship
+### Repair the ship
 
 Switch the test buttons on, then press **B + Select + Left** on controller 2. All damage is gone.
 

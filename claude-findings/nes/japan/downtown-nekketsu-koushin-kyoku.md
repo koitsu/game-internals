@@ -6,7 +6,9 @@ Downtown - Nekketsu Koushinkyoku - Soreyuke Daiundoukai (Japan).nes
 - SHA1: 1f1b4776e4a96067657c20f083cd67dd4e88ec99
 - SHA256: db8b1d55f0ff2ada4f8f49d4985fe8efdb5e252d64ba32393fe5135752612a09
 
-## Let the computer play for you
+## Secrets
+
+### Let the computer play for you
 
 In a game for one player, the computer then also controls player 1.
 
@@ -16,7 +18,7 @@ In a game for one player, the computer then also controls player 1.
 
 Confirmed: tried in the emulator.
 
-## See another special scene
+### See another special scene
 
 Hold **Select + Up** during the title animation. The game then shows a fourth special scene instead of one of the three normal ones.
 

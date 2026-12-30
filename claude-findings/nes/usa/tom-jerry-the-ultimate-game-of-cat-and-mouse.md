@@ -6,7 +6,9 @@ Tom & Jerry - The Ultimate Game of Cat and Mouse! (USA).nes
 - SHA1: 705c8b0886cd9eb37b898011815f66305d601449
 - SHA256: 13c6f478367901754a857bc1ba53dfbd8e1c117c13761a45d9b094543cdd8cec
 
-## Endless lives
+## Secrets
+
+### Endless lives
 
 1. On the title screen press **Right, Right, Up, Left, Up, Right, Down, B, A, Select**. A sound plays.
 2. Press **Start** and play. In the game **99** stands in place of the number of lives, and you never lose one.

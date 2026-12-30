@@ -6,7 +6,9 @@ Adventures of Gilligan's Island, The (USA).nes
 - SHA1: e010e3edf5601235010ffbe7975dd8d255153872
 - SHA256: 6c4fcde6792ec1000839c310a2c363d736ccc2c2f8e12dc51aee5622a9ab4455
 
-## Sound test after the ending
+## Secrets
+
+### Sound test after the ending
 
 1. Finish the game and wait for the last screen, THE END.
 2. Hold **Up + A** on controller 2.
@@ -17,7 +19,7 @@ After a wrong button start counting again. To leave the sound test, press **Rese
 
 Confirmed: tried in the emulator. (THE END was reached there by hand; the tunes were not listened to.)
 
-## Leftover
+### Leftover
 
 A level select on controller 2 is in the game, but it is broken and cannot work.
 

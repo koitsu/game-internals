@@ -6,7 +6,9 @@ Big Challenge! Dogfight Spirit (Japan).fds
 - SHA1: ea5151959eb237f8208b264536331b2b868b3c5a
 - SHA256: 51e825895f0db3c791a48607381c7821e5243196b47064f119f3a14246a232da
 
-## Continue after Game Over
+## Secrets
+
+### Continue after Game Over
 
 1. When GAME OVER is on the screen, do not press Start; that leads to the title.
 2. Press **B + Select** together. The mission begins again.

@@ -6,7 +6,9 @@ Pirates! (USA).nes
 - SHA1: d2c1ad14ee7eacfa52e825c93cdddfe83cdeffda
 - SHA256: a1e6d984c2d7bb7ab0584ad07b1e14a1c82706e04e2c8f67298a850d217f504a
 
-## Erase the saved games
+## Secrets
+
+### Erase the saved games
 
 Careful: this deletes saved games for good.
 
@@ -17,7 +19,7 @@ All saved games are marked as empty.
 
 Confirmed: tried in the emulator.
 
-## Clear the Hall of Fame
+### Clear the Hall of Fame
 
 Careful: this deletes the list of the best pirates for good.
 

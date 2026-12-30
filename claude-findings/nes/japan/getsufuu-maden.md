@@ -6,7 +6,9 @@ Getsu Fuuma Den (Japan).nes
 - SHA1: 763608ba14c8734d952773c754c90e96e559637e
 - SHA256: a413567542aab4cf27ff835fd390773455bb61f2af9711ad85043e0a9196033e
 
-## Password that shows the ending
+## Secrets
+
+### Password that shows the ending
 
 1. Go to the password screen.
 2. Enter **おわりをみたいな** ("I want to see the ending") **twice**, 16 characters in all.
@@ -15,7 +17,7 @@ Getsu Fuuma Den (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Leftovers
+### Leftovers
 
 Holding A on the title screen would give you all weapons and items, but the game takes them away again when you start. Some test functions of the developers are also left, but they cannot be used.
 

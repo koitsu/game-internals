@@ -6,7 +6,9 @@ Knight Rider (USA).nes
 - SHA1: cd2357bfc5ca4ad278a553e22d2d4c92c433038b
 - SHA256: 90ac24010e3014cbee60f7856cf77d6289f09447d6af8ff6ad602b494b903296
 
-## Skip the stage (in the pause)
+## Secrets
+
+### Skip the stage (in the pause)
 
 1. While you drive, press **Start** to pause.
 2. Hold **A + B + Up + Left** and press **Select**.
@@ -16,7 +18,7 @@ The road is over at once and the big truck, the boss of the stage, comes. You st
 
 Confirmed: tried in the emulator.
 
-## Choose the mission with a password
+### Choose the mission with a password
 
 1. On the START / PASSWORD screen press **Select** and choose PASSWORD.
 2. Enter **MIYAZAWASAKAI**.

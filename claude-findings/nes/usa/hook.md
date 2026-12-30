@@ -6,7 +6,9 @@ Hook (USA).nes
 - SHA1: 2eaac08f5cf4636e66b5066003bc76074babe8b1
 - SHA256: 795fe7cb519d802b7537abaa887401bc3839d3ce54a2e950a6f81468c5bd84ef
 
-## Free choice of stage
+## Secrets
+
+### Free choice of stage
 
 1. On the title screen press **Right, Up, Up, Down, Down, Right, Left, Up**. A sound plays.
 2. On the map you can now enter every place, open or not. (Hold **B** there to get the usual rule back.)

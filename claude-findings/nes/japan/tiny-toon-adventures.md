@@ -6,14 +6,16 @@ Tiny Toon Adventures (Japan).nes
 - SHA1: f10131ff6e78943bfeb37e8b8792b4d06347a8b1
 - SHA256: 0fe5ac99634d552b442a0b9d48d0965e52993e561c32b0e4f7ccae97e72acbf5
 
-## Choose the stage
+## Secrets
+
+### Choose the stage
 
 1. On the title screen press **A** 3 times, **B** 3 times, **Select** 3 times, then **A** once.
 2. Press **Start**. STAGE SELECT opens. **Up** and **Down** choose the stage, **Start** begins.
 
 Confirmed: tried in the emulator.
 
-## Stage select with "no damage"
+### Stage select with "no damage"
 
 1. On the title screen press **Up, Right, Down, Left, Up, Right, Down, Left, B, A**, then **Select** 3 times.
 2. Press **Start**. The same screen opens, but now **Select** switches PLAYER NO DAMAGE on and off.

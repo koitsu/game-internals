@@ -6,13 +6,15 @@ Spy Hunter (USA).nes
 - SHA1: 73fc8e46d0bc6dc109f37974542f2dccfb3be67d
 - SHA256: a2fd4a6b376d32f628eed5f586c1ab88560b83c8efea69e4f304860bac9e61d0
 
-## Start with all three special weapons
+## Secrets
+
+### Start with all three special weapons
 
 1. Hold **A + B + Select + Start** on controller 1 while the game starts. The letters M, S and O appear on the screen.
 
 Confirmed: tried in the emulator.
 
-## Start with 10 cars
+### Start with 10 cars
 
 1. Hold **Select + Right** on controller 1 while the game starts.
 
@@ -20,7 +22,7 @@ You can have both: hold **A + B + Select + Start + Right**.
 
 Confirmed: 10 cars were tried in the emulator. Both together comes from reading the game's code.
 
-## Silent pause
+### Silent pause
 
 1. During play press **A** on controller 2. The game stops, without any text.
 2. Press it again to go on.

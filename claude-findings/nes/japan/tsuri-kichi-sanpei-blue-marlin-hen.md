@@ -6,7 +6,9 @@ Tsuri Kichi Sanpei - Blue Marlin Hen (Japan).nes
 - SHA1: a326fd5f72219316375e44633b9548f6ba7ffd8f
 - SHA256: a7d7e23dcedb02a6b739e66f1712758bd6b17e0ce099b4bc15c76a40ba557ba0
 
-## Write words on the map
+## Secrets
+
+### Write words on the map
 
 At the start of each day you see a map with 26 places to fish. Each place stands for one letter:
 

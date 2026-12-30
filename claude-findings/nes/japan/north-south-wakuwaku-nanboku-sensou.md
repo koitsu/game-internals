@@ -6,7 +6,9 @@ North & South - Wakuwaku Nanboku Sensou (Japan).nes
 - SHA1: 3183426f0ee7622d1a053c75381e3421ab38b9bd
 - SHA256: e8c80bff0d5eb1fa2f421de0003f57e7d2e9c308fc934ebc64b0825e757e3cf6
 
-## Hidden sound test
+## Secrets
+
+### Hidden sound test
 
 1. Switch the game on. Press nothing before the code: one other button blocks it until you switch on again or press Reset.
 2. On the opening or title screen press **Up, Up, Down, Down, Left, Right, Left, Right, B, A**.

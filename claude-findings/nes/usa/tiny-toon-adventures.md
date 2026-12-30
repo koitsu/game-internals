@@ -6,7 +6,9 @@ Tiny Toon Adventures (USA).nes
 - SHA1: 334396235caeda58a249b41b5e9ef644b10ad744
 - SHA256: ac16bac211aba891529a50854556cf22e9f8f3a485002aa62d9f93179edfac8d
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the title screen press **A** 3 times, **B** 3 times, **Select** 3 times, then **A** once. Either controller works. If you press a wrong button, start again.
 2. Press **Start**. STAGE SELECT opens. **Up** and **Down** choose the stage, **Start** begins.

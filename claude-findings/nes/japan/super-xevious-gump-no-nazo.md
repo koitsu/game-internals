@@ -6,7 +6,9 @@ Super Xevious - Gump no Nazo (Japan).nes
 - SHA1: 6758bc7e8ae987bfa57bb45f3899f2d714073d2d
 - SHA256: 6fff9e82a223330e68dfb631227d016d2ece2d237916ef10a592ba09a10379fb
 
-## Stage passwords
+## Secrets
+
+### Stage passwords
 
 1. Start a game. Do not shoot anything: the score must stay 0.
 2. When the words SOLVALOU LEFT are gone, press **Start** at once. PAUSE appears. This must be in the first seven seconds of the game.

@@ -6,7 +6,9 @@ Guardic Gaiden (Japan).nes
 - SHA1: 3c0e6a844e1890ea79bd824fff30d3e84a770719
 - SHA256: 6a24597b85919c472f842d944a4ab51bab9462cc6c55045fa4aa24160b246d7c
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Hold exactly **A + B** when the title screen appears.
 2. SOUND TEST and a number appear on the title screen:
@@ -18,7 +20,7 @@ To leave it, press **Reset**.
 
 Confirmed: tried in the emulator.
 
-## Play only the shooting stages
+### Play only the shooting stages
 
 1. On the password screen enter **えいえるじい** ("ei, eru, jii", the English letters A, L, G). Leave the other places empty.
 2. The game starts in space at AREA 0.

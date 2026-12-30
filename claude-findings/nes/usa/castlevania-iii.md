@@ -6,7 +6,9 @@ Castlevania III - Dracula's Curse (USA).nes
 - SHA1: 0bb28dd9c2f8dfabb3349d1f65407b941ee78435
 - SHA256: 085ec6395681c7ebfda19c2986069c21a3d27738cc61ada76249de70a07ed7d3
 
-## Special player names
+## Secrets
+
+### Special player names
 
 Enter one of these as your name when you start. It also works for a game with a password. The rest of the name must stay empty; HELP ME has one space.
 
@@ -22,7 +24,7 @@ The three partner names work only when you have no partner yet. **Select** chang
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. On the title menu hold **A** or **B** and press **Start**.
 2. In the SOUND MODE:
@@ -33,7 +35,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 A stage select of the developers is still in the game, but it cannot be opened with the controller.
 

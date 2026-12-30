@@ -6,7 +6,9 @@ Takahashi Meijin no Bugutte Honey (Japan).nes
 - SHA1: edf8d2de88e32c0116612a31fc28ce8a20d18f0a
 - SHA256: 2a1a2e5d5ecef767e17a5fd9b418559698f7b480d64acf93091debc4b8766725
 
-## Continue after a game over
+## Secrets
+
+### Continue after a game over
 
 1. At GAME OVER, while the tune is still playing, hold any **direction** and press **Start**.
 2. You go on with 3 lives.

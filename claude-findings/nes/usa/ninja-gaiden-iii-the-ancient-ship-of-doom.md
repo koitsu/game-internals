@@ -6,7 +6,9 @@ Ninja Gaiden III - The Ancient Ship of Doom (USA).nes
 - SHA1: 13641795d5cecaf433dbcd614a77ebbda1028525
 - SHA256: c04c5c03653d1611ba9164ce5276748347f5fd3baeb867101b2a06b9b249a9b4
 
-## 99 continues
+## Secrets
+
+### 99 continues
 
 1. Switch on and press nothing. The opening and the title screen take turns.
 2. Wait until the title screen appears for the **eighth time**.
@@ -16,7 +18,7 @@ You have 99 continues instead of 5. If you miss the eighth time, press Reset and
 
 Confirmed: tried in the emulator. (Instead of waiting, the number of title screens was set there by hand.)
 
-## Leftover
+### Leftover
 
 A stage select and sound test of the developers is still in the game, but it is switched off, and no button can turn it on.
 

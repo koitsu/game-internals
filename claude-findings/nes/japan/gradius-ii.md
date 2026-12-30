@@ -6,7 +6,9 @@ Gradius II (Japan) (En).nes
 - SHA1: 58785fce729c02c435b4ce9cacc528b57b822dae
 - SHA256: 859bbc0fc5fa31dad15a4d24cd1df19140b55a2c4b4b5936eec439f035166cf7
 
-## 30 lives
+## Secrets
+
+### 30 lives
 
 1. On the title screen press **Up, Up, Down, Down, Left, Right, Left, Right, B, A** on controller 1.
    - If you skipped the opening with Start, begin at once: the title goes away after about 4 seconds.
@@ -17,7 +19,7 @@ After a wrong button the code does not work until the title starts again.
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. On the title screen hold **A + B** and press **Start**.
 2. In the list SOUND MODE:

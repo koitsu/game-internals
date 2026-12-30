@@ -6,7 +6,9 @@ Kings of the Beach - Professional Beach Volleyball (USA).nes
 - SHA1: f050bf9c78694332c27d7b9fdb9ef7150c30f45a
 - SHA256: a38e9a8789230af6312c9299199d52c625d3167c0c29960f1f9c0d723e3c62fb
 
-## Passwords for the later tournaments
+## Secrets
+
+### Passwords for the later tournaments
 
 | Password | You start in |
 |---|---|

@@ -6,14 +6,16 @@ King's Knight (USA).nes
 - SHA1: d0b6680f41119a135276df8fe9d1620bd3fc5c3c
 - SHA256: 52aaaa54685a1fe6fb148f837d868139900d25e62491b96b35e5cc778b3a63a1
 
-## A much better hidden room
+## Secrets
+
+### A much better hidden room
 
 1. In the stage of the **fourth knight**, hold **Select** while you enter the hidden cave.
 2. You get another room than usual: a wide path full of power-ups (11 arrows that give back life, and two better items), with no enemies until the boss at the end.
 
 Confirmed: tried in the emulator. (The cave was entered there by changing the game's memory. What comes after the boss was not checked.)
 
-## Choose which knights to play again
+### Choose which knights to play again
 
 1. Play the stages of all four knights once.
 2. On the title screen press **Select** instead of Start.

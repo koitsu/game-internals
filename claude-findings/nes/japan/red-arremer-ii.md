@@ -6,7 +6,9 @@ Red Arremer II (Japan).nes
 - SHA1: db8235fa5167ee4b0c459f18f047593514ce57ce
 - SHA256: 7acd93fc97b08f91871c8693465f5fc5199ba4d65748553a717776f5fa2f2ad0
 
-## Master password
+## Secrets
+
+### Master password
 
 You start at the beginning of the game with 9 lives in reserve and all five powers.
 

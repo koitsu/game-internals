@@ -6,33 +6,35 @@ Astyanax (USA).nes
 - SHA1: 684d5c6dd88df406af2ee8f4b56efb713e065d03
 - SHA256: 258e35984b39aee9110caaa57d334c7c77c53e0183175eb4ac9a3ecf63e63a2b
 
+## Secrets
+
 Press **Start** once first, so that the title says PUSH START BUTTON. Enter one of the codes and press **Start** again.
 
-## Sound test
+### Sound test
 
 **Down, Right, Left, Up, Down, Right, Left**, then **Start**. There are 19 numbers.
 
 Confirmed: tried in the emulator.
 
-## Cutscene viewer
+### Cutscene viewer
 
 **Up, Up, Down, Down, Down, A**, then any button except Start, then **Start**. **Select** chooses one of 8 scenes, **Start** shows it.
 
 Confirmed: tried in the emulator.
 
-## Stage select
+### Stage select
 
 **Down, Left, Right, B, B, B**, then any button except Start, then **Start**. **Select** chooses one of 10 stages (2-1 to 6-2), **A** starts it.
 
 Confirmed: tried in the emulator.
 
-## Enemies cannot hurt you
+### Enemies cannot hurt you
 
 **Up, Up, Up, Down, Left, Right**, then any button except Start, then **Start**. In all games until you switch off or press Reset, touching an enemy or a shot does nothing. Holes should still cost a life.
 
 Confirmed: tried in the emulator.
 
-## A ninth scene
+### A ninth scene
 
 In the cutscene viewer press **B, A, A, B, A, Up, Down**, then **Start**. The viewer shows a scene which is not among the 8 choices: the ending, where the princess thanks Astyanax.
 

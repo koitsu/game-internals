@@ -6,7 +6,9 @@ Star Soldier (Japan).nes
 - SHA1: 9e5c4820be045d5d84fbcde3fdfa1e2b96a4ebf8
 - SHA256: 2ed9fc0eb90deace5ea7cb5f0b0bf71593fe4b06d36f91f2a837f1c007ab3f72
 
-## Start with the strongest weapon
+## Secrets
+
+### Start with the strongest weapon
 
 Every stage and every life begins with the strongest weapon and a shield that takes 5 hits. You need both controllers.
 
@@ -17,7 +19,7 @@ Every stage and every life begins with the strongest weapon and a shield that ta
 
 Confirmed: tried in the emulator.
 
-## Harder second round with the microphone
+### Harder second round with the microphone
 
 This works only on the Japanese version, because the NES has no microphone.
 
@@ -30,7 +32,7 @@ It stays on after Reset. Doing it again switches it off.
 
 Confirmed: tried in the emulator. That the round is harder comes from reading the code.
 
-## A second weapon in stage 6
+### A second weapon in stage 6
 
 The hidden brick that gives BONUS 40000 and a long thin beam is also in this version. [The American write-up](../usa/star-soldier.md) says where it is.
 

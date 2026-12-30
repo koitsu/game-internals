@@ -6,7 +6,9 @@ Daikaijuu Deburas (Japan).nes
 - SHA1: fa8f9a417161d1731e7f26bbd8ca13dd06963c4f
 - SHA256: fdfb8e051b0e2b8e5da04da58cdd63250172f3d3c307028847c96d4b6f84f9d1
 
-## Secret codes after you have finished the game
+## Secrets
+
+### Secret codes after you have finished the game
 
 Three codes that you enter with the direction buttons. They only work after you have seen the ending. The game remembers this in its battery memory. The codes stop working when no saved game is left.
 

@@ -6,7 +6,9 @@ Castelian (USA).nes
 - SHA1: 73bda3b67a8d0ae67a0cca24676497c0cb636a0e
 - SHA256: a32a26ec2d7436bfc6794bf4c87ca1a1c35c017988ceda0e44c78b66a2b743e2
 
-## Hidden copyright notice
+## Secrets
+
+### Hidden copyright notice
 
 1. Lose all your lives.
 2. While the words GAME OVER and your score are shown, hold **A + Select + Up** together until the screen changes.

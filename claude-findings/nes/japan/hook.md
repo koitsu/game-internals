@@ -6,7 +6,9 @@ Hook (Japan).nes
 - SHA1: bd4b5ac91b7e1f5e0a766fafb9244cda37cea790
 - SHA256: 32e62add9555dcb9a0cd866ed2087930ba542963b17f75e4f9007c05d5d5de2d
 
-## Enter every stage, and skip stages
+## Secrets
+
+### Enter every stage, and skip stages
 
 1. On the title screen press **Right, Up, Up, Down, Down, Right, Left, Up**. A sound plays.
 2. On the map you can now enter every place, open or not. (Hold **B** there to get the normal rules back.)

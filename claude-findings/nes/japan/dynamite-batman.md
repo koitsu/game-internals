@@ -6,7 +6,9 @@ Dynamite Batman (Japan).nes
 - SHA1: f36296500d685d9fddced74318b6797d88da8638
 - SHA256: cc44ef7295a4762258b466f2f2e7d37dc910cb93dd3468e9ba6c091e098cf34d
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen choose START.
 2. Press **Start** while you hold **A**, and keep holding exactly **A + Start**.
@@ -14,7 +16,7 @@ Dynamite Batman (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## A password the game never shows
+### A password the game never shows
 
 1. On the password screen enter **NXRD**.
 2. You start at the same place as with GPZT, the last normal password.

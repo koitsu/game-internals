@@ -6,7 +6,9 @@ Solomon's Key (USA).nes
 - SHA1: 5ef1aa6e8d9a811bf19149df6b23ee3469acb111
 - SHA256: 81308ffe54c55508c143d04d0f5ef5e88e1da4d75483d8c43148011647fd0065
 
-## Continue from the same room
+## Secrets
+
+### Continue from the same room
 
 1. On the Game Over screen hold exactly **Up + A + B** before the screen ends.
 2. You go on in the room you were in, with 3 lives. Your score is cleared.

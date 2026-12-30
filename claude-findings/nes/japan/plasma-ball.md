@@ -6,7 +6,9 @@ Plasma Ball (Japan).nes
 - SHA1: c98468cca47f564fe71ae1a95eaa356fe8fc96ee
 - SHA256: bdf8519aff403fab5bc7d56b1f11d8678fd434eebc9ce41557dd03ef626e22f8
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title menu choose **1 PLAYER**.
 2. Hold **A + B + Left** on **controller 2** and press **Start** on controller 1.

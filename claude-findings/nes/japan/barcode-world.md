@@ -6,7 +6,9 @@ Barcode World (Japan).nes
 - SHA1: 44fbbe7537d75ccef5ef8f91cfdb45a3759e916c
 - SHA256: 405e81783edeb8ddcfe162c11620d6356453b53c400ddbdb10d4560fbb1bb6e5
 
-## Cards without a barcode
+## Secrets
+
+### Cards without a barcode
 
 1. When the game waits for a barcode, press one of these: **Left x4**, **Left, Left, Right, Right**, **Right, Right, Left, Left** or **Right x4**. **B** clears it.
 2. Then scan any barcode. The game takes one of four special cards instead. Which ones is not known.

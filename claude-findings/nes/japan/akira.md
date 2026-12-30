@@ -6,7 +6,9 @@ Akira (Japan).nes
 - SHA1: 2cdc14905a880140c8fa69be9ac5937482b73bc7
 - SHA256: 260be27c2d7a5f1669e46a8c95a6fb01974c82451aef6fdfe2f9a1ba697bc662
 
-## Get a password with controller 2
+## Secrets
+
+### Get a password with controller 2
 
 1. Play until a menu with choices is open, such as はなす (talk) and みる (look).
 2. Press **A** on **controller 2**.
@@ -15,7 +17,7 @@ Akira (Japan).nes
 
 Confirmed in the emulator. This is probably the normal way to stop, and the manual may explain it.
 
-## Other secrets
+### Other secrets
 
 No secret button code was found in the parts of the code that check the buttons.
 

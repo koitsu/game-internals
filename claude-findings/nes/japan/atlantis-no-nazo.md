@@ -6,7 +6,9 @@ Atlantis no Nazo (Japan).nes
 - SHA1: 432da03f6fe599a27a30a8bb438c454d707d1314
 - SHA256: ba91bb87d51e094bc0ee3980d614d31f0ea3a6f08a1dc549fd9854f3f20b0d49
 
-## Skip zones
+## Secrets
+
+### Skip zones
 
 1. On the title screen press **Select 33 times**.
 2. Press **A on controller 2** exactly **22 times**.
@@ -17,7 +19,7 @@ Count well: one press too many and it does not work. Be quick, because after abo
 
 Confirmed: tried in the emulator.
 
-## Lives that never run out
+### Lives that never run out
 
 1. On the title screen press **A on controller 2** exactly **11 times**.
 2. Press **B on controller 1** exactly **22 times**.
@@ -25,7 +27,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Start with the star, so that enemies do not hurt you
+### Start with the star, so that enemies do not hurt you
 
 1. On the title screen press **B on controller 1** exactly **32 times**.
 2. On controller 1 hold **A + B + Select + Up**. This is press number 33 of B.
@@ -36,7 +38,7 @@ You begin with the star, and it stays with you in the next zone.
 
 Confirmed: tried in the emulator.
 
-## A short way to the last zone, with 4,000,000 points
+### A short way to the last zone, with 4,000,000 points
 
 1. Go to the **19th zone**. Three big stone heads stand there, to the right of the start.
 2. Stand in front of the **first** head and throw dynamite. Wait until it explodes. Do this exactly **7** times.

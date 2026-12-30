@@ -6,7 +6,9 @@ Ultimate Air Combat (USA).nes
 - SHA1: dfa348607d7a20067747b60ea7911fea6d54d518
 - SHA256: 21225aad005ebf200e8e5a34dbe7a7b1da856e23f06fe6371ab29eb8b03350c9
 
-## Cheat screen: cannot be hit, choose the mission, sound test
+## Secrets
+
+### Cheat screen: cannot be hit, choose the mission, sound test
 
 1. On the title menu choose **PASSWORD** and enter **S3CR3T**. **Start** ends it.
 2. The ULTIMATE CHEAT SCREEN comes ("Abandon all integrity, ye who enter here"). **Up** and **Down** choose a line. **Right** goes into the line, there **Up** and **Down** change the number, **Left** goes out.

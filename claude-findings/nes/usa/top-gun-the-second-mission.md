@@ -6,14 +6,16 @@ Top Gun - The Second Mission (USA).nes
 - SHA1: 28ec84745e939c7722ded1ff84f72a03af5e5e1b
 - SHA256: 99a4eb6cc3fb2f26de3d1b8b49d2936e76b46e4a8ef5da93f61f657a5188000e
 
-## More bonus planes
+## Secrets
+
+### More bonus planes
 
 1. On the title screen press **Up, Up, Down, Down, Left, Right, Left, Right, B, A** on **controller 2**. A sound plays.
 2. Start the game. The bonus for a high score, which comes once, now gives you 3 extra planes instead of 1.
 
 Confirmed: tried in the emulator. (The score was set there by hand, just below the limit.)
 
-## Leftover
+### Leftover
 
 Two cheats of the makers (your plane cannot be shot down, and a stage select) are still in the game, but they are switched off.
 

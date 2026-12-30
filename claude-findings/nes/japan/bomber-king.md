@@ -6,7 +6,9 @@ Bomber King (Japan).nes
 - SHA1: d4f89c053fbe3fdc6540e02114bb7b0de347f83a
 - SHA256: a6668e1c139ae6d4f79fbd7269f0ce63b8f1ea80fd9a8165ccf52d3d26985f1f
 
-## Cheat mode
+## Secrets
+
+### Cheat mode
 
 Your bombs and items are never used up, you can choose items you do not have, and you can walk through walls. It lasts until Reset. All of these conditions must be true at the same time during a normal stage:
 
@@ -21,7 +23,7 @@ To walk through walls in cheat mode, hold **B + Select** while you move.
 
 Confirmed in the emulator. (The conditions were set there by hand, not reached by playing.)
 
-## Stage select
+### Stage select
 
 1. Switch on the cheat mode first (see above).
 2. During a stage hold exactly **Up + Left + Select** on controller 1.
@@ -29,7 +31,7 @@ Confirmed in the emulator. (The conditions were set there by hand, not reached b
 
 Confirmed in the emulator: the screen opens. Choosing another stage there was not seen.
 
-## Theme song on the title screen
+### Theme song on the title screen
 
 No button code is needed.
 

@@ -6,7 +6,9 @@ Goonies II, The (USA).nes
 - SHA1: d43c1caf8cf7cdf1b878e2a2a3ed7a14f5841dae
 - SHA256: 8fa4f395d20641a13d53770a1217d5696bd484aa85af5aec3452d470c9411c39
 
-## Self-test of the cartridge
+## Secrets
+
+### Self-test of the cartridge
 
 1. Hold **A + B** while you switch the console on or press **Reset**.
 2. After about 5 seconds the screen says GOONIES2 ONE for a moment. Then the game starts normally.
@@ -15,7 +17,7 @@ It is a factory test and changes nothing in the game.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 Another message from the transceiver, for a button code on controller 2, is still in the game, but it cannot be reached.
 

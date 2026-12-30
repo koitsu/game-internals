@@ -6,7 +6,9 @@ Bucky O'Hare (Japan).nes
 - SHA1: c817a5cdbfd385d25ab84035e7756da0f1bb298c
 - SHA256: 14614dbea37ccd84ff0ae859af62f69be50166c183cb0aae8d7d13cfd1751048
 
-## Play in hard mode
+## Secrets
+
+### Play in hard mode
 
 Every hit kills you at once.
 
@@ -18,7 +20,7 @@ This is the same as in the [American version](../usa/bucky-ohare.md).
 
 Confirmed: tried in the emulator.
 
-## Other secrets
+### Other secrets
 
 No secret button code was found in the parts of the code that check the buttons.
 

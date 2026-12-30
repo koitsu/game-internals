@@ -6,7 +6,9 @@ Super Spike V'Ball (USA).nes
 - SHA1: a5e07e0e98d84f867eb17f1b3b0e7588f02ba089
 - SHA256: 0d7c3c71c6ab8dc99bca7f5a104eab94bd735cf43cf6045c624238ec2aa617da
 
-## Hidden choice in the mode menu
+## Secrets
+
+### Hidden choice in the mode menu
 
 1. In the menu GAME MODE put the arrow on **1 PLAYER VS 1 PLAYER**.
 2. Hold exactly **A + B** on controller 2 and press **Up**, **Down** or **Select** on controller 1.
@@ -14,7 +16,7 @@ Super Spike V'Ball (USA).nes
 
 Not confirmed: in our tries the arrow only moved on as usual.
 
-## Track ball entry in the options
+### Track ball entry in the options
 
 By the code a seventh line TRACK BALL appears in the options when **A + B** are held on controller 2.
 

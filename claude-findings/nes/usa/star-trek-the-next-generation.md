@@ -6,7 +6,9 @@ Star Trek - The Next Generation (USA).nes
 - SHA1: 501eeeb0415414253fe160717e675991f53dd52b
 - SHA256: e4cf275b17a25a872b73d80550339c705bd2b62f3d3b6537859c1d65d07ff432
 
-## Cheat mode: password OVERRIDE
+## Secrets
+
+### Cheat mode: password OVERRIDE
 
 1. Choose PASSWORD on the menu and enter **OVERRIDE**. **Up** and **Down** change a letter, **Left** and **Right** move.
 2. Press **A**. A sound plays and the letters stay.
@@ -21,7 +23,7 @@ The Borg mission begins with "Investigate report of an unidentified ship near pl
 
 Confirmed: tried in the emulator. (For the Borg mission, the mission and the rank were set there by hand.)
 
-## Sound test: password WHOOSH
+### Sound test: password WHOOSH
 
 1. Enter the password **WHOOSH** and press **A**.
 2. Stay on this screen and use **controller 2**:
@@ -31,7 +33,7 @@ Confirmed: tried in the emulator. (For the Borg mission, the mission and the ran
 
 Confirmed: tried in the emulator.
 
-## Passwords for the ranks
+### Passwords for the ranks
 
 From the lowest rank to the highest: **LORE, SELA, SAREK, SOONG, VASH**.
 

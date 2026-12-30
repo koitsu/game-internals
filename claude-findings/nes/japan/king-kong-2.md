@@ -6,7 +6,9 @@ King Kong 2 - Ikari no Megaton Punch (Japan).nes
 - SHA1: 76e5f0b3d873c375c7db7a103060befcd5c40d7a
 - SHA256: e530b702071c24ef6d49041badcca2fcbd5505ab61d81b35257af35655c4e6f4
 
-## A message for your playing time
+## Secrets
+
+### A message for your playing time
 
 1. Finish the game and wait for the last screen, which shows PLAY TIME.
 2. Hold exactly **A + B**.
@@ -20,7 +22,7 @@ King Kong 2 - Ikari no Megaton Punch (Japan).nes
 
 Confirmed: tried in the emulator. (The end of the game and the hours were set by hand.)
 
-## Hidden message at the start
+### Hidden message at the start
 
 1. Hold **A + B** while you switch the console on or press **Reset**.
 2. The game tests itself and shows KINGKONG ONE and KONAMI ONE.

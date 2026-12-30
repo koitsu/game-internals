@@ -6,7 +6,9 @@ Reflect World (Japan).fds
 - SHA1: 3fe868c8f17644da61e495ead3fdfa759fdd482c
 - SHA256: b79600b7288abd1a7e069d6fbc43c3cf6a62f1433da3dbb7974af167b9440a39
 
-## Name HIMAMURA: the most money
+## Secrets
+
+### Name HIMAMURA: the most money
 
 1. Save a game with a hero named **HIMAMURA**.
 2. Die in one certain late area of the game (you get there by one of the ways out of a town; it is probably one of the last areas).

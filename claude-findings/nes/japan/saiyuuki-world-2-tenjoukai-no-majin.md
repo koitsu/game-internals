@@ -6,7 +6,9 @@ Saiyuuki World 2 - Tenjoukai no Majin (Japan).nes
 - SHA1: c48437016b20ecc28f7673d82c91441982d685a2
 - SHA256: 0a3719985f89bbc0931f65ee41e0a6770cb2375df6f164e561db4e27da4aa3f1
 
-## All six weapons and a jump to the end
+## Secrets
+
+### All six weapons and a jump to the end
 
 1. In the first stage press **Select** for the status screen.
 2. On **controller 2** press **A, B, Up, Down, Up, Down, A, B, Left, Right, Left, Right, A, B, A, B, A, A, A, A**. A jingle plays: by the code you now have all six weapons. After a wrong button start again from the beginning.
@@ -14,13 +16,13 @@ Saiyuuki World 2 - Tenjoukai no Majin (Japan).nes
 
 Not tried yet: this comes from reading the game's code. Steps 1 and 2 work in the American version, Whomp 'Em.
 
-## More refills of your energy
+### More refills of your energy
 
 On the status screen, some time after a stage has begun, hold **all four directions** at once: two on controller 1 (Up + Left) and the other two on controller 2 (Down + Right). By the code you then get three refills that are used when your energy runs out. It works once per stage.
 
 Not confirmed: in the American version nothing happened in our tries.
 
-## Power-ups from the stage select
+### Power-ups from the stage select
 
 When you confirm a stage with **A** or **Start**, hold a direction on **controller 2**:
 
@@ -30,13 +32,13 @@ When you confirm a stage with **A** or **Start**, hold a direction on **controll
 
 Not tried yet: this comes from reading the game's code.
 
-## Let chance pick the first stage
+### Let chance pick the first stage
 
 On the stage select, before you have beaten a boss, press **A** on **controller 2**: the cursor spins. Press **A** again to stop it.
 
 Not tried yet: this comes from reading the game's code.
 
-## Sound test
+### Sound test
 
 1. On the title hold **A + B** on **controller 2** and press **Start** on controller 1.
 2. Keep holding A + B for about five seconds, until BGM&SE appears. If you let go too early, the game starts again.

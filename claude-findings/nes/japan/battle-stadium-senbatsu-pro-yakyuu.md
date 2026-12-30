@@ -6,7 +6,9 @@ Battle Stadium - Senbatsu Pro Yakyuu (Japan).nes
 - SHA1: 2170162942ca48737f361793434665ab9d28903c
 - SHA256: b128a0da96175885fd6a5dd115fa7b7fb9c41af8de91d63c07a0ca99ca744437
 
-## Debug menu
+## Secrets
+
+### Debug menu
 
 1. On the MODE SELECT screen choose **おやすみ** ("good night", bottom right) with **A**.
 2. The game says goodbye and asks you to hold Reset while you switch off. Do not switch off.

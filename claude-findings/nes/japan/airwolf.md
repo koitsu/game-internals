@@ -6,7 +6,9 @@ Airwolf (Japan) (Kyugo).nes
 - SHA1: 52b63b099a720989ecd31c4535374c9389eebce6
 - SHA256: c39ccb2ce8bac1e8ad2d52e00726ca4ec79a8808d0cee479fd2d08e3cd48ab35
 
-## Mission select
+## Secrets
+
+### Mission select
 
 1. On the title screen press on **controller 2**: **Up, Down, Left, Right, A, B, A, B**.
 2. Press **Start** on controller 1.
@@ -14,7 +16,7 @@ Airwolf (Japan) (Kyugo).nes
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. On the title screen enter the same code on **controller 2**.
 2. Hold exactly **A + B** on controller 1 and press **Start** on it.
@@ -22,7 +24,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Invincible
+### Invincible
 
 1. Start a game and go through the talk of the general with **Start**. Wait for the picture with the helicopter on its landing place.
 2. Hold **A on controller 2** and keep it down.

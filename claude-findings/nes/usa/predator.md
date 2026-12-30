@@ -6,7 +6,9 @@ Predator (USA).nes
 - SHA1: 3a297b593053d6571db576d4c626ce9cc686ff27
 - SHA256: f8f7493465791fe222006eac34c3a9bc997270b896acfa8f4236f838b9d7c3a5
 
-## Give up a life
+## Secrets
+
+### Give up a life
 
 Useful only when you are stuck.
 
@@ -15,7 +17,7 @@ Useful only when you are stuck.
 
 Confirmed: tried in the emulator.
 
-## Skip a normal stage
+### Skip a normal stage
 
 For this and the next secret you must hold opposite directions at the same time. A normal NES controller is made to prevent that. A worn controller, or one with separate direction buttons, can do it.
 
@@ -24,7 +26,7 @@ For this and the next secret you must hold opposite directions at the same time.
 
 Confirmed: tried in the emulator.
 
-## Skip a "big mode" stage
+### Skip a "big mode" stage
 
 1. Hold exactly **Up + Down + A** before the screen that comes before the stage ends.
 2. Keep holding until the stage would start. It counts as won, and the next normal stage begins.

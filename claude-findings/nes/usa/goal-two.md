@@ -6,7 +6,9 @@ Goal! Two (USA).nes
 - SHA1: 1979e2d553ee4a9874eed566b51cdc8f883760f4
 - SHA256: 231da0ed55ab57c3c35e17a65d90f1d5e3b525244d72e4eaace311f88929bbec
 
-## Music test
+## Secrets
+
+### Music test
 
 A screen called MUSIC TEST, where you can play the game's music.
 
@@ -16,7 +18,7 @@ A screen called MUSIC TEST, where you can play the game's music.
 
 Confirmed: tried in the emulator.
 
-## Harder opponents
+### Harder opponents
 
 1. On controller 1, hold **A + B + Select + Start + Up** (all five).
 2. Keep holding and switch the console on, or press **Reset**. Hold until the first picture appears.

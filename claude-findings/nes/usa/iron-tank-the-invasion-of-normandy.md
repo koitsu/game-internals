@@ -6,7 +6,9 @@ Iron Tank - The Invasion of Normandy (USA).nes
 - SHA1: ee6efe22c12f354ba6d99507f4871362204a79bc
 - SHA256: e219538626a929b5b6c570b9b2d9843afba171d3032de0bd3122f38077a71184
 
-## Start anywhere in the game
+## Secrets
+
+### Start anywhere in the game
 
 The game shows a 7-digit code at the end of a game, so that you can go on from the same place. It never checks if you really got there, so you can use any code from this list.
 
@@ -59,7 +61,7 @@ The numbers follow the map, from the start of the game (1) to the last start pla
 
 Confirmed: all 78 codes were tried in the emulator. Each one started the game at the place in the list.
 
-## Other secrets
+### Other secrets
 
 No secret button code and no other special number was found.
 

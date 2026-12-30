@@ -6,7 +6,9 @@ Famista '90 (Japan).nes
 - SHA1: ba6d69cd65b3228a2a3d3005b9949f1a78f878d5
 - SHA256: 8c96643ef7f8cb39c0d01e4cfcaf50fac58365ba856d56d3d28c08fa0f64845a
 
-## Test mode
+## Secrets
+
+### Test mode
 
 A menu left by the makers: TEST MODE, with STADIUM, CHRGEN (pictures), SOUND, TEAM DATA, STAFF and MONITOR.
 

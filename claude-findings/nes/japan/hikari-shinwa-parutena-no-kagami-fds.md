@@ -6,7 +6,9 @@ Hikari Shinwa - Palthena no Kagami (Japan) (Rev 1).fds
 - SHA1: bd9c5b936338be350dd20ba3b6d25730429750c6
 - SHA256: f3e3a7b8e7bd4e9a84d768c6a588d0e66dca71b1d5a4b84360d9b50aea4fc9ff
 
-## Haggle in a shop
+## Secrets
+
+### Haggle in a shop
 
 The prices change once. They go down if you are strong enough for the world you are in, and up if you are not.
 

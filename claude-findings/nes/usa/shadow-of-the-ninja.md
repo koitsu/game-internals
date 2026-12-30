@@ -6,7 +6,9 @@ Shadow of the Ninja (USA).nes
 - SHA1: 065a46396ab9360daaa64bf1f478f1c9de27ebbd
 - SHA256: e3aa0b3fcc09483adb2bb41bfe527fc6f4d09a1cb632f5d3e20a3dcf2fa868c5
 
-## Area select, invincibility and music test
+## Secrets
+
+### Area select, invincibility and music test
 
 1. Get to the title screen that shows **1PLAYER / 2PLAYERS**. The very first title screen does not work: wait for the opening to begin and press **Start**.
 2. On controller 1 press **A, A, A, A, B, B, B, B, A, B, A, B, A, B, A, B**. Let go of each button before the next. A sound plays when it is right. After a mistake start again.

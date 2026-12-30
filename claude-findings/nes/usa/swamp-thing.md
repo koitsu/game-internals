@@ -6,7 +6,9 @@ Swamp Thing (USA).nes
 - SHA1: 6a1eedc2d84c98b5d6b958ead987365851bf99d9
 - SHA256: 2dd114e969770d4dd0581caf1d98037c87f5e6a6fc9eed893dff7dfbf121e962
 
-## Two names in the pause
+## Secrets
+
+### Two names in the pause
 
 They are probably names of people close to the makers. Nothing else was seen to happen.
 

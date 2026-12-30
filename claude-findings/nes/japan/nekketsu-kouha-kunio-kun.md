@@ -6,7 +6,9 @@ Nekketsu Kouha Kunio-kun (Japan).nes
 - SHA1: 4dd1d17de13c53dd5f526d78a9755351488860ad
 - SHA256: 7ef5bc6b6e07650f7e85cb377f4ba14fc1a6e261e0cb8075cff3f590fd108c68
 
-## Start at stage 2, 3 or 4
+## Secrets
+
+### Start at stage 2, 3 or 4
 
 1. Press **Select** on the title. The screen comes where you choose 1 or 2 players and the level.
 2. Hold one direction on **controller 2**, and press six directions on **controller 1**:

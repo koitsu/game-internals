@@ -6,7 +6,9 @@ Maniac Mansion (Japan).nes
 - SHA1: d5e63df09043f4bdd810cfe1eb99bf3b368826bf
 - SHA256: 7cba1e7d265e8c9e7dadfe51f0ee331bb9c2c48e4f50a86a30aa575fbba9ca98
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the screen with the seven children move the cross to **PASSWORD** (top left) and press **A**.
 2. Enter **よいおとききたいなあ** (yo i o to ki ki ta i na a, "I want to hear good sounds") and nothing else. Then choose **おわり** (end).

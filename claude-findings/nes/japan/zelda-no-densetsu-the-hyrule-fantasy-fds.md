@@ -6,19 +6,21 @@ Zelda no Densetsu - The Hyrule Fantasy (Japan).fds
 - SHA1: 135ac9cbdf3983aa77d7581b26d685d02615d36a
 - SHA256: 0bf24b1eed04173a6f4bb3dc6359e67efbc599d16cc1b0a00108dc4a6a19a2b4
 
-## Start with the second quest
+## Secrets
+
+### Start with the second quest
 
 Register a new file with the name **ZELDA**. It begins with the second quest.
 
 Not tried in this version. It works in the later American version, and the code is the same.
 
-## Save without dying
+### Save without dying
 
 On the item screen hold **Up + A** on **controller 2**. The screen with CONTINUE, SAVE and RETRY appears.
 
 Not tried in this version. It works in the later American version, and the code is the same.
 
-## The microphone kills an enemy
+### The microphone kills an enemy
 
 Noise in the microphone of controller 2 kills one kind of enemy: blow or shout for a moment while it is on the screen.
 

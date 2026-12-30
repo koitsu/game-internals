@@ -6,20 +6,22 @@ Zelda no Densetsu - The Hyrule Fantasy (Japan) (Rev 1).fds
 - SHA1: 1429fbe3e62059994b6ff7c5e5e2a330831faf63
 - SHA256: c6afbc7cebff86ba1793524ae633f5f7812f589975bd052807e17d170c52e74b
 
-## Start with the second quest
+## Secrets
+
+### Start with the second quest
 
 1. Give your hero the name **ZELDA**. Only the first five letters count.
 
 Confirmed: tried in the emulator.
 
-## Save without dying
+### Save without dying
 
 1. Open the item screen with **Start**.
 2. Hold **Up + A** on controller 2.
 
 Confirmed: tried in the emulator.
 
-## Kill an enemy with your voice
+### Kill an enemy with your voice
 
 1. In a dungeon look for the hopping enemy with long ears (Pols Voice).
 2. Shout or blow into the microphone of controller 2. After a short time it dies. By the code all enemies of this kind in the room die together.

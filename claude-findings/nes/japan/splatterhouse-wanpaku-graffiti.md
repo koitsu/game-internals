@@ -6,7 +6,9 @@ Splatterhouse - Wanpaku Graffiti (Japan).nes
 - SHA1: 2e1357ac98c78f6cdcd824bc5b4ee5d57c622689
 - SHA256: 07052fa00e45ca267354df8031a9908beac6ec205bb50a6769aa1e156cd9e38b
 
-## Sound and picture test
+## Secrets
+
+### Sound and picture test
 
 1. Hold **A, B and Down** on **controller 2**, all three together, and no other button.
 2. Switch the game on or press Reset, and keep holding until the test screen appears.
@@ -14,7 +16,7 @@ Splatterhouse - Wanpaku Graffiti (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## See the ending
+### See the ending
 
 1. Hold **A, Select and Up** on **controller 1**, all three together, and no other button.
 2. Switch the game on or press Reset, and keep holding until the ending starts. **Start** goes back to the beginning.
@@ -23,7 +25,7 @@ Confirmed: tried in the emulator.
 
 There is also a big test menu of the makers (with stage select), but it is switched off in the finished game.
 
-## Not fully understood
+### Not fully understood
 
 - In a few places of the game, going to the far left and holding **Select and Right** for about a second takes you to another place. Which places these are is not known.
 - At the start of one of the last stages something appears if you do not touch the controller for about 4 seconds. What it is, is not known.

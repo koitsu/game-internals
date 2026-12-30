@@ -12,7 +12,9 @@ Karnov (Japan).nes
 - SHA1: 05f1957ce55766b637bffdc352babd476e988c6e
 - SHA256: 35dc8db31f150aa3beb4aae9b9e8241d0c23aab6826b527ebb2504c4a95a58b5
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the title screen hold exactly **A + B + Select + Right** on controller 1.
 2. Press **A** on controller 2, once for each stage you want to go up (up to 8 times).
@@ -20,7 +22,7 @@ Karnov (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Continue
+### Continue
 
 1. Wait for the game over screen, where an old man speaks to you.
 2. Hold **Select + Start** for about a second.
@@ -30,7 +32,7 @@ It works 2 times in a game. The third time he answers too, but then the game sta
 
 Confirmed: tried in the emulator.
 
-## Lose a life
+### Lose a life
 
 Useful only if you are stuck.
 

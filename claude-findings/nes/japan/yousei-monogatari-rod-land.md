@@ -6,7 +6,9 @@ Yousei Monogatari - Rod Land (Japan).nes
 - SHA1: 5c2977be8206a7abcec0f81ec15cd2d71896502b
 - SHA256: 12f7f325339c67006cf4d6b773f56771a8417fb040d566510996a1668a0e3360
 
-## Choose the round
+## Secrets
+
+### Choose the round
 
 You need both controllers for the names.
 

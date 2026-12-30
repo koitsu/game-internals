@@ -6,7 +6,9 @@ God Slayer - Haruka Tenkuu no Sonata (Japan).nes
 - SHA1: 518a51f79d3df096ff9c705d5c031e66f5df490a
 - SHA256: d060dcfae261bac4b6fb9b603faee2702dd89ca4d508c44538836bdb53ffa531
 
-## All items and level 15
+## Secrets
+
+### All items and level 15
 
 1. Switch the console off long enough for it to forget its memory. Pressing Reset is not enough.
 2. Hold exactly **A + B** on controller 1 while you switch the console on.
@@ -19,7 +21,7 @@ This works only in this Japanese version, not in the American [Crystalis](../usa
 
 Confirmed: tried in the emulator. (Switching on was imitated there.)
 
-## Warp to other places
+### Warp to other places
 
 1. During play hold exactly **A + B** on controller 1.
 2. Press **A** on controller 2. Each press takes you to the next of 16 places.
@@ -28,7 +30,7 @@ This works at any time, without the first secret.
 
 Confirmed: tried in the emulator.
 
-## Freeze the game
+### Freeze the game
 
 1. During play press **B** on controller 2. The game stops.
 2. Press **B** on controller 2 again to go on.

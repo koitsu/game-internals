@@ -6,7 +6,9 @@ Moe Pro! - Saikyou Hen (Japan).nes
 - SHA1: 70941753352506bf0dc654d01ae539ed1e6fb60f
 - SHA256: 64fe3086367723b42a2d35a0923e0da7cc2ff991587b8caaba2300247a189e71
 
-## Sound test
+## Secrets
+
+### Sound test
 
 On the title menu hold **A + B** on **controller 2** and press **Start** on controller 1. By the code a sound test starts: controller 1 **Left / Right** choose an effect and **A** plays it; on controller 2 the same buttons play the music.
 

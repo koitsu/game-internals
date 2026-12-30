@@ -6,7 +6,9 @@ Baseball Star - Mezase Sankanou!! (Japan).nes
 - SHA1: 2742cd8472bd8d96006e16cb1269567108c373d9
 - SHA256: d8ab76042777b2266d05f340e668579dd5135878a8052fd694dea505b3b19fa1
 
-## Create a special team, by a poetry riddle
+## Secrets
+
+### Create a special team, by a poetry riddle
 
 What you get: a new team with special players. By the code the first team gets 6 in all six abilities, far better than a normal new team, as in the American version.
 

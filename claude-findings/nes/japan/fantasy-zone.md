@@ -6,7 +6,9 @@ Fantasy Zone (Japan) (Sunsoft).nes
 - SHA1: 578bc2d91db7c71fabaeb9624b89253ea742c64f
 - SHA256: 0d74632b64868d3d95519da3087fc3307253a18cb50387f7e9de613441947936
 
-## Sound test
+## Secrets
+
+### Sound test
 
 A list of the game's music and sounds, with Opa-Opa on the screen.
 

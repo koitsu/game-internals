@@ -6,14 +6,16 @@ Klax (USA) (Unl).nes
 - SHA1: 852bb8babebb62c27f4045d5e0346c2db8f2cce2
 - SHA256: 631379e23854beacda6bdcbd708b3fb12623e8a4082fe35f70792cc5244e91c6
 
-## Restart the game
+## Secrets
+
+### Restart the game
 
 1. Press exactly **A + B + Select + Start** together, on either controller.
 2. The game restarts, as if you had pressed Reset.
 
 Confirmed: tried in the emulator.
 
-## Play a small ball-and-bat game
+### Play a small ball-and-bat game
 
 No code is needed, but it is easy to miss.
 
@@ -23,14 +25,14 @@ No code is needed, but it is easy to miss.
 
 Confirmed: tried in the emulator.
 
-## Change the music in the pause
+### Change the music in the pause
 
 1. Pause the game.
 2. Press **B** for the next music.
 
 Confirmed: tried in the emulator.
 
-## Hear more sounds
+### Hear more sounds
 
 On the line **DRUM TEST** of the STUFF screen, **A**, **B** and **Select** each play another drum sound. The screen tells you so itself.
 

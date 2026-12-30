@@ -6,7 +6,9 @@ B-Wings (Japan).nes
 - SHA1: 249e145b777fe8a629c8be9fc01ee72462fa9b9e
 - SHA256: 0b53887825a148bd8cb50c3e08117cff10f66616dcc0bebf98493b1bc629d125
 
-## Stage select and 7 wing changes
+## Secrets
+
+### Stage select and 7 wing changes
 
 1. Go to the title screen with the menu 1 PLAYER / 2 PLAYER / CONTINUE. Use controller 1.
 2. Hold **Up** and press **A**.

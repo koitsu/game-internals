@@ -6,7 +6,9 @@ BattleCity (Japan).nes
 - SHA1: 941ad7ca825e3f86407472113aad00520cb45783
 - SHA256: 166ec235b062aa337045832843e2916f96f12dcf08972ad747016dbe77db761c
 
-## Message from the programmer
+## Secrets
+
+### Message from the programmer
 
 1. On the title screen choose CONSTRUCTION and press **Start**. Press **Start** again to come back. Do this **7 times**.
 2. Back on the title screen, hold **Down** on controller 1 and press **A 8 times** on controller 2.

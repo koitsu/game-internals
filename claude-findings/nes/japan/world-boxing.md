@@ -6,7 +6,9 @@ World Boxing (Japan).nes
 - SHA1: 64ea1aa5bcb09cf4f917755d34603ecc4deea67e
 - SHA256: 495fbb8255b8958e3ab47b1ed8353a01824015d3fa0a9c3bc03d91af1aeb7e68
 
-## Debug menu with sound test
+## Secrets
+
+### Debug menu with sound test
 
 1. Hold **A + B** on both controllers while the title appears.
 2. On the title menu hold **A + B** on controller 1 and press **Start**.

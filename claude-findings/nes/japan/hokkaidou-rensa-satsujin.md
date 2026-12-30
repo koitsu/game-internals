@@ -6,7 +6,9 @@ Hokkaidou Rensa Satsujin - Okhotsk ni Kiyu (Japan).nes
 - SHA1: f00c662c4fec9768db5ca52721d3720e39dd44cd
 - SHA256: be710e1fbcc74defe874f97aee55451d04eeedf649e0ea157b15b0b64be0047a
 
-## Bet 15 chips at once
+## Secrets
+
+### Bet 15 chips at once
 
 In the blackjack game against Shun you can bet 15 chips, although he says that 5 is the most.
 
@@ -19,7 +21,7 @@ One round can now end the game.
 
 Confirmed: tried in the emulator. (The card game was started there by hand.)
 
-## Go on playing after you stop
+### Go on playing after you stop
 
 1. Stop the investigation and get your password. You now see the snowy coast with the game's title and つづく ("to be continued"). This screen comes only when you are past the first places of the story; before that you go back to the title.
 2. Press **A + Select** on controller 1 and **Up** on controller 2, all in the same moment.

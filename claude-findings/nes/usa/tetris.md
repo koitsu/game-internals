@@ -6,14 +6,16 @@ Tetris (USA).nes
 - SHA1: 3026d28b63d94c921fe58364f8b0659d10b5a0ac
 - SHA256: ddb876c302cfd4ee19fabff8e3ede0b6801ded70c49980d1682a32d352953082
 
-## Start at level 10 to 19
+## Secrets
+
+### Start at level 10 to 19
 
 1. On the level screen choose a level from 0 to 9.
 2. Hold **A** and press **Start**. You start 10 levels higher. For example, 0 becomes level 10.
 
 Confirmed: tried in the emulator.
 
-## Back to the first screen without Reset
+### Back to the first screen without Reset
 
 1. During a game hold **A + B + Select + Start**, and nothing else.
 

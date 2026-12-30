@@ -6,14 +6,16 @@ Hydlide (USA).nes
 - SHA1: f9767c7b90b2909fa1e90ade58153bcb911c107f
 - SHA256: 80dfcd552a5ac3a2ce4576f1ba2004e18d7b8419eafc9c451dff725f8bd3072c
 
-## Start with full strength
+## Secrets
+
+### Start with full strength
 
 1. Enter the password **K9JGH7G3D2LJD9K6**.
 2. The game starts with the LIFE, STR and MAGIC bars full. You have no items.
 
 Confirmed: tried in the emulator.
 
-## You cannot die
+### You cannot die
 
 When your HP reach 0, they fill up again. It lasts until you are back at the title screen. The numbers below must match exactly. If you go over one, switch off or press Reset and begin again.
 
@@ -25,7 +27,7 @@ When your HP reach 0, they fill up again. It lasts until you are back at the tit
 
 Confirmed: tried in the emulator. (To see the HP fill up, some values were set there by hand.)
 
-## The strong start with a hidden phrase
+### The strong start with a hidden phrase
 
 This gives the same as the first password, so it is only for the fun of it.
 

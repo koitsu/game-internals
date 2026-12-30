@@ -6,7 +6,9 @@ Jurassic Park (USA).nes
 - SHA1: 0d60520494d1a8451167ef37d528460cf0e8b053
 - SHA256: af8d1864e5f1101cc29c2222e3d6d0b69183df3686402b843e150d604d5ff3d2
 
-## Skip levels
+## Secrets
+
+### Skip levels
 
 1. On the title screen press **Down, Right, Left** four times in a row on controller 1: **Down, Right, Left, Down, Right, Left, Down, Right, Left, Down, Right, Left**. A sound plays.
 2. Start the game.

@@ -6,7 +6,9 @@ Side Pocket (USA).nes
 - SHA1: 8e76b30b7ba9d15203b49b77ba2ea97995441a57
 - SHA256: 1238f26c688362494a4411db6dd7d1f77efa67fd0c9cda46422795028e157445
 
-## 255 shots
+## Secrets
+
+### 255 shots
 
 This works only in a game for one player.
 

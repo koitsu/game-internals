@@ -6,7 +6,9 @@ Ghoul School (USA).nes
 - SHA1: c11fa872b37552546d58c8cce2202750ecf76336
 - SHA256: f0dc00ab6561997026cc21566bea27eed464f5d8372dd5c8f7d50a74bc9b8c17
 
-## List of the makers
+## Secrets
+
+### List of the makers
 
 1. Wait until the title words GHOUL SCHOOL are on the picture.
 2. Press **B, Up, B, B, Left, Select**.

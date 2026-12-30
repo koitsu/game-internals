@@ -10,14 +10,14 @@ Gun.Smoke (USA).nes
 
 There are two codes for the title screen. After a wrong button start the code again. **Start** is the last button of both codes and also begins the game.
 
-## Machine gun with 300 shots
+### Machine gun with 300 shots
 
 1. On the title screen press **A, A, A, A, Select, Select, Select, Select, Right, Right, Start**.
 2. In the first stage press **Select**. The machine gun with 300 shots is in your list.
 
 Confirmed: tried in the emulator.
 
-## Aim with the D-pad
+### Aim with the D-pad
 
 Normally B, A or both together choose the direction of your shots. With this code either button shoots, and the D-pad aims.
 
@@ -35,7 +35,7 @@ It stays on until Reset.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 A stage select of the developers is still in the game, but it cannot be opened.
 

@@ -6,7 +6,9 @@
 - SHA1: d8cbf86a8921eb9050ce4c8acb3335291866b8fc
 - SHA256: 13ccc64b677f9f32cf01ea79f514426b2b85b78a65561a6ee5605f02d757a969
 
-## Play at double speed
+## Secrets
+
+### Play at double speed
 
 1. Wait for the title screen, or press **Start** once to end the opening.
 2. On the title screen press **B** exactly four times.
@@ -16,7 +18,7 @@ The things on the track should then move twice as far in every step.
 
 Confirmed: tried in the emulator.
 
-## Continue
+### Continue
 
 After a game over, hold **A** on the title screen and press **Start**. You start in the world that you reached last. Without A you start in world 1.
 

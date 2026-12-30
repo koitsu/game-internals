@@ -6,7 +6,9 @@ Final Fantasy III (Japan).nes
 - SHA1: 31a8397a4c33833aa8eeaa0e150e8f6f562ffd16
 - SHA256: 262a98737975df25fff80ad91090c3da039d2828035c6253140d2c5f3b176ea2
 
-## Hidden picture when you switch on
+## Secrets
+
+### Hidden picture when you switch on
 
 1. Hold exactly **Select + Start + Up + Left**.
 2. Switch the console on while you hold them. It does not work with Reset.

@@ -6,7 +6,9 @@ Bomberman (USA).nes
 - SHA1: 1a38860f7583e4619dacd293e80d80e7bd4ee021
 - SHA256: c36cba4fd0cb894bc3202f995d00bb62993d6ec92ca0e038512f542bd2c90157
 
-## See where the exit and the power-up are
+## Secrets
+
+### See where the exit and the power-up are
 
 The brick that hides the exit and the brick that hides the power-up look cracked and have another colour. It stays that way in later stages, and in the passwords the game then gives you.
 
@@ -21,7 +23,7 @@ The brick that hides the exit and the brick that hides the power-up look cracked
 
 Confirmed: the first and the third password were tried in the emulator. The second was only checked with a copy of the game's password check.
 
-## Other secrets
+### Other secrets
 
 No secret button code was found.
 

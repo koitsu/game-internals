@@ -6,7 +6,9 @@ Saiyuuki World (Japan).nes
 - SHA1: a54a1526a7fde2d61958b1dd45e076716718a94b
 - SHA256: 4b05f6accedb28405a9bd713a806ed9954b2bad97ff29849afe085f9c9c35ccd
 
-## Rich start and flying
+## Secrets
+
+### Rich start and flying
 
 1. On the title screen press **Up, Down, Up, Down, A**.
 2. Press **Start**. You begin with much more than usual, probably equipment and money or lives.

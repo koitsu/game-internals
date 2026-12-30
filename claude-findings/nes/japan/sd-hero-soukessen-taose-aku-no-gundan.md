@@ -6,7 +6,9 @@ SD Hero Soukessen - Taose! Aku no Gundan (Japan).nes
 - SHA1: 0ef1e7d61b850fce637246e122f031005c5a4e91
 - SHA256: b0c3f438767200dfef3203a320619f4a89da69c5743c981bb7c216410ca4b3a4
 
-## Change the hero at any time
+## Secrets
+
+### Change the hero at any time
 
 1. In a stage press **Start** to pause.
 2. Press **Up, Right, Down, Left, B, B, A, A**. A wrong button does no harm; just go on with the right one.

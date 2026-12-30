@@ -6,14 +6,16 @@ Stinger (USA).nes
 - SHA1: 6358a6f38cf6b63adc077037b5c62f24e818ec93
 - SHA256: 0cb8c7d8e98a3ecad734008d2922f33542c3ceafcd08be217e696d16602b6b4b
 
-## Skip the ending
+## Secrets
+
+### Skip the ending
 
 1. During the ending, after the last stage, press **A** and **B** at exactly the same moment.
 2. The next round of the game starts at once.
 
 Confirmed: tried in the emulator. (The ending was started there by hand.)
 
-## Leftover
+### Leftover
 
 A game for three players is still in the cartridge, but it cannot be chosen.
 

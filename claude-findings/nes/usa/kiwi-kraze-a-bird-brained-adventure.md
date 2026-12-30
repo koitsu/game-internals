@@ -6,7 +6,9 @@ Kiwi Kraze - A Bird-Brained Adventure! (USA).nes
 - SHA1: 21c458b9a7192e0ca7b99778ab398cc02cd88a75
 - SHA256: 8cfec9fe408039b68ac8a598197d4670ca74deecd09f70be892989102e429cf0
 
-## Skip the first page
+## Secrets
+
+### Skip the first page
 
 Not really a secret: when you switch on, the game shows a page with the names of the companies (KIWI KRAZE BY TAITO, PROGRAM, SOUND AND GRAPHICS BY SOFTWARE CREATIONS). After a **Reset** that page is left out.
 

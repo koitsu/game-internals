@@ -6,7 +6,9 @@ Nantettatte!! Baseball + Nantettatte!! Baseball - Ko-Game Cassette - '91 Kaimaku
 - SHA1: f70853fe7f5cc2b16b28e070774cf092460aba48
 - SHA256: 280ef7ef79eb30ce9c259e91c441c43244daf5f76d42d24669ac5c8937d67b91
 
-## Names of the makers
+## Secrets
+
+### Names of the makers
 
 1. On the title screen press **Up, Down, Left, Right, Up, Down, Left, Right, B, B, B, A**.
 2. A page headed STAFF appears. After it the game starts again.

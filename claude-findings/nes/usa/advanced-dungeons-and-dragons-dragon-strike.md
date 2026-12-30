@@ -6,7 +6,9 @@ Advanced Dungeons & Dragons - DragonStrike (USA).nes
 - SHA1: 3080e471a96dd362ebd30778e438086284776706
 - SHA256: 4a8c02762289dc35275e6922f7c7825ea4e748676503b9915af736fb0a6adb4d
 
-## Play the game in Japanese
+## Secrets
+
+### Play the game in Japanese
 
 The whole Japanese game is on this American cartridge.
 
@@ -18,7 +20,7 @@ Enter the code again to go back to English. After a wrong button simply start th
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. Switch the console on.
 2. On the **first** screen (the DRAGONSTRIKE logo with two dragons) press **Up, Down, Left, Right**.

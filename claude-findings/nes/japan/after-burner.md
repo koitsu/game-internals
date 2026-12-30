@@ -6,9 +6,11 @@ After Burner (Japan).nes
 - SHA1: 2ab2e4adc4c039be1189d20efcff1971778a412a
 - SHA256: 39ebf799007a0aee2c73c664026c711dc7f78c17f108962b9aef834dd69e0f50
 
+## Secrets
+
 This game reads A and B of controller 1 the other way round. The codes below are already corrected for that.
 
-## Continue
+### Continue
 
 1. Wait until the opening is over and the title picture stands still.
 2. Press **B** 7 times, **A** 7 times and **Up** 7 times. A sound tells you that it was right.
@@ -18,7 +20,7 @@ Press nothing else on the title before the code, and do not wait longer than abo
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. Wait until the title picture stands still.
 2. Hold **A** (and no other button) and press **Start**.
@@ -26,7 +28,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## The makers' list
+### The makers' list
 
 1. Let the title and the demo run through 6 times without pressing anything.
 2. When the title picture stands still again, press **A** 4 times, **B** once, **Up** 2 times, **Down** 6 times, then **Start**.
@@ -34,13 +36,13 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Up and down swapped
+### Up and down swapped
 
 Hold **B on controller 2** and press **Start** on the title. Keep B held until the stage begins. Up and down are swapped for flying.
 
 Confirmed: tried in the emulator.
 
-## Another set of stages
+### Another set of stages
 
 On the title hold **A + Left** on controller 2. Then press **A + B + Select + Start + Right** on controller 1, all five in the same moment. You get another list of stages and speeds, probably the hardest.
 

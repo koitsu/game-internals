@@ -6,7 +6,9 @@ Flintstones, The - The Rescue of Dino & Hoppy (Japan).nes
 - SHA1: 5557c682846c90a6dea327d347c6112be250615e
 - SHA256: d247db8fab4dc4841e62e3f6c716fba49434e6be1750e5e46536850e9757992d
 
-## Debug mode (no damage, choose the stage)
+## Secrets
+
+### Debug mode (no damage, choose the stage)
 
 1. On the title screen press **Select** once. This clears what you pressed before.
 2. Press **A, A, B, B, Right**, then **Down** 7 times, then **Left**, then **Start**. DEBUG MODE opens.
@@ -15,7 +17,7 @@ Flintstones, The - The Rescue of Dino & Hoppy (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Test mode (choose the stage)
+### Test mode (choose the stage)
 
 1. On the title screen press **Select** once.
 2. Press **A, B, A, B, Up, Right, Right, Right, Down, Down, Down, Down, Left, Left**, then **Start**. The screen with the number opens, as above.

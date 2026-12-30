@@ -6,7 +6,9 @@ Gargoyle's Quest II (USA).nes
 - SHA1: d8c3c56dd45fd9c6b944b079b6ae366e4b6fc4bc
 - SHA256: f03681ec846e861daf6420aca513bcbeeda69f90c135273e775e2bf1bbc80210
 
-## Master password
+## Secrets
+
+### Master password
 
 You start at the beginning of the game with 9 lives in reserve instead of 2 and with all five powers (FIRE, BUSTER, TORNADO, CLAW and DARKFIRE).
 

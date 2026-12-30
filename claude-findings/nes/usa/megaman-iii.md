@@ -6,7 +6,9 @@ Mega Man 3 (USA).nes
 - SHA1: 89bef00ad1c7beb94c072be644d715a233cb3a30
 - SHA256: d50c957bd76c6af2c2684983e3f8d1a3904c38811cd8424a7dd1480f1d21caaa
 
-## High jumps and safe pits with controller 2
+## Secrets
+
+### High jumps and safe pits with controller 2
 
 These were test buttons of the developers. Hold them on **controller 2** during play:
 

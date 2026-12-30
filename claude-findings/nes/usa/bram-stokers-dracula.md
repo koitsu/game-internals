@@ -6,7 +6,9 @@ Bram Stoker's Dracula (USA).nes
 - SHA1: c95ecd5672d94f2c04ed22325782540813bdbb7c
 - SHA256: 463b53f701bf0d85abe8329f80469b38640bb62db68512e40583f5bab5013539
 
-## No damage, and stage select
+## Secrets
+
+### No damage, and stage select
 
 These cheats are on the options screen, but whether they work is a matter of luck. The code that should unlock them was taken out of the game. They work only if the console's memory happens to hold the right value when you switch it on. If they do not work, switch the console off and on and try again; pressing Reset does not help. In an emulator you can set the memory at power-on to "all ones" or "random"; with "all zeros" the cheats never work.
 
@@ -27,7 +29,7 @@ For example, with sound 05 the game starts at NIGHTTIME SCENE 3.
 
 Confirmed in the emulator: with "all ones" and "random" memory the no-damage cheat was accepted. What the two cheats do was seen with the unlock set by hand.
 
-## Leftover
+### Leftover
 
 The code that once unlocked them (**Select, Up, Start, Right, Left**) is still in the game, but it does nothing.
 

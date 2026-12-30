@@ -6,7 +6,9 @@ Zelda II - The Adventure of Link (USA).nes
 - SHA1: 08fa60f23e477752fdd850b1fd4171c6ca025127
 - SHA256: 9fca03064a5113e6a92f550d9f42bac9ac1ae248a84df1f653d7cd7f76a1803d
 
-## Save without dying
+## Secrets
+
+### Save without dying
 
 1. Press **Start** to pause.
 2. Hold **Up + A** on **controller 2**, and nothing else.

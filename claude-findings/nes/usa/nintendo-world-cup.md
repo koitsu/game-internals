@@ -12,7 +12,9 @@ Nintendo World Cup (USA).nes
 - SHA1: 02cfc05afa18ac5c45d974a7610c11247f6001b6
 - SHA256: 758e948a969da77ea6cc9fc7b9a696eea07adeba9c6ac33bc01a3db0b9a04699
 
-## Choose the length of a match
+## Secrets
+
+### Choose the length of a match
 
 1. On the first screen (the title with the modes) hold **Select** on controller 1.
 2. Press **A** 1 to 9 times: that is the number of minutes.

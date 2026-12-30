@@ -10,7 +10,7 @@ Rainbow Islands (USA).nes
 
 There are three codes, all on controller 1. A sound plays when a code is right. Press one button at a time and let go before the next. Two buttons down together spoil the code.
 
-## Island select
+### Island select
 
 1. On the title screen press **Left, B, Right, Up, Down, Left, Right, B**. WORLD and a number appear.
 2. Press **A** to change the island (1 to 7).
@@ -20,7 +20,7 @@ After island 7 you can then choose an island again instead of seeing the ending,
 
 Confirmed: tried in the emulator. (The end of island 7 was forced there by hand. The exception with the diamonds comes from reading the game's code.)
 
-## All three power-ups
+### All three power-ups
 
 You walk faster, your rainbows are longer and they come out faster.
 
@@ -31,7 +31,7 @@ It works once. After a continue or in a new game you can use it again.
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. On the title screen press **Up, Left, Right, Down, A, B, A, Up**. The screen SOUND SELECT opens.
 2. **A** goes up and **B** goes down (0 to 40), **Start** plays the sound.

@@ -6,7 +6,9 @@ Kage no Densetsu (Japan).nes
 - SHA1: bae8cf567e22998960b14f985e10e9582e8953b1
 - SHA256: 9744c58d24fed60bb6faad4fa7104ed5b99e24d413a339f5cfadb01d704c3d80
 
-## 10 lives
+## Secrets
+
+### 10 lives
 
 You need two controllers.
 

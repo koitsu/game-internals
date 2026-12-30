@@ -6,7 +6,9 @@ Gun.Smoke (Japan).fds
 - SHA1: 90ce1f4d0b5cd3c21fad79c87fa81e260b49919f
 - SHA256: 6e388be9169b6400d0f3c6dcdacea6da7a46ae1bdbed1817cc32942b5ad8c283
 
-## Another name in the staff roll
+## Secrets
+
+### Another name in the staff roll
 
 1. Finish the game.
 2. Just before the names of the staff begin, hold **A + B + Select + Start + Right** on controller 1, until the names move.

@@ -6,7 +6,9 @@ Ninja Jajamaru-kun (Japan).nes
 - SHA1: 8cc58c63f19c6f213bfb2bcd5900104f6106fe35
 - SHA256: c923fd57992d8d21df07315344f7ac025bb56229786519aab9ea35f89bcaa4de
 
-## Win the bonus stage with Select
+## Secrets
+
+### Win the bonus stage with Select
 
 1. Collect 3 of the items that bring you to the BONUS STAGE and finish the stage.
 2. In the BONUS STAGE press **Select**.

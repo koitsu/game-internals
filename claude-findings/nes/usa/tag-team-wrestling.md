@@ -6,7 +6,9 @@ Tag Team Wrestling (USA).nes
 - SHA1: ad8a6c044f2998d2cb1fc587daf0cfc05baee1ba
 - SHA256: 88335a87531411408883b9e91217507902d7d59199101ceddd2f2b7059c0ebcc
 
-## Start at a later match
+## Secrets
+
+### Start at a later match
 
 1. On the title screen press **Up, Right, Down, Left, Down, Right, Up, Left, A, B**. These must be the first ten buttons you press there.
 2. A mark appears. Press **A** to raise a number, up to 99.

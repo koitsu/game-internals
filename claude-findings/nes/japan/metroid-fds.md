@@ -18,7 +18,9 @@ Metroid (Japan) (Rev 3).fds
 - SHA1: 147161cf4acbe9fa9e24867bd482dfc0a0abfe66
 - SHA256: b5fe3ad72c415d8186dc3d5121685fdd1ee16c5ea6268d75a739aa608e2765ae
 
-## Save and stop without dying
+## Secrets
+
+### Save and stop without dying
 
 1. Press **Start** on controller 1 to pause.
 2. Hold **A + Up on controller 2**.

@@ -6,7 +6,9 @@ Thunderbirds (Japan).nes
 - SHA1: c0253d05858c80c0acc92931b8287c39d3d15824
 - SHA256: 5a4703dc92f0eb9fa8e22dfdba4aef2547638e34471646284338d6d3b00736f5
 
-## Stage skip
+## Secrets
+
+### Stage skip
 
 1. In a stage pause the game.
 2. Hold **A + B + Select + Up + Left**.

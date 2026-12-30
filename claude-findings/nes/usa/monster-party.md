@@ -6,7 +6,9 @@ Monster Party (USA).nes
 - SHA1: f01328b8f142e0db2579691b5ef0f5fda5b5376c
 - SHA256: 19bdf783d014315cc97efae714e1eb177b301bab0091d011647b58da883f3ce3
 
-## Start at any round
+## Secrets
+
+### Start at any round
 
 1. On the password screen enter **0, 5, 5**.
 2. Choose the field SPACE in the bottom row (the third of five). This leaves the fourth place empty.

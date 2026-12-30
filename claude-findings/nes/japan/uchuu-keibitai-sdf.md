@@ -6,7 +6,9 @@ Uchuu Keibitai SDF (Japan).nes
 - SHA1: 0566f5b86f89a2e9b9c8ac383c4d06c5b9fc60b6
 - SHA256: 67251a1817619896580f4da517dd3d7fee08c0788570f1b3d45cf368a2dedec1
 
-## Settings and sound test
+## Secrets
+
+### Settings and sound test
 
 1. On the title screen hold **A + B** and press **Start** or **Select**.
 2. A menu opens. **Up** and **Down** choose the line, **Left** and **Right** change the value:

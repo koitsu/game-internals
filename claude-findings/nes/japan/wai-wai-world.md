@@ -6,7 +6,9 @@ Konami Wai Wai World (Japan).nes
 - SHA1: 094ce8f5849fb2890df04cbe586c40f28bc17a15
 - SHA256: 245383464f16b0d674489863c77401b38b1a5a24bc0204c5cffd463d3d45760a
 
-## Give up the current character
+## Secrets
+
+### Give up the current character
 
 1. During play hold **Up + A + B** and press **Select**. You lose the current character at once, and another one takes over.
 
@@ -14,7 +16,7 @@ With two players, player 2 holds the three buttons, but Select must be pressed o
 
 Confirmed: tried in the emulator.
 
-## Sound test after the ending
+### Sound test after the ending
 
 No code is needed.
 

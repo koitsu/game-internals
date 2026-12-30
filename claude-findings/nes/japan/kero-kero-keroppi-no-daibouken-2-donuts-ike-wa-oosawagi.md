@@ -6,7 +6,9 @@ Kero Kero Keroppi no Daibouken 2 - Donuts Ike wa Oosawagi!! (Japan).nes
 - SHA1: 8dde1fd2fab8f0efceda36f3e18db5488ac6521c
 - SHA256: 715e3291c37de231ce752617e36ef4600f3f95270cc69d07a97d9daa7f2456e0
 
-## Choose the stage
+## Secrets
+
+### Choose the stage
 
 1. On the title screen hold **Select** and press **Up, Up, Down, Right** on controller 1. A sound plays.
 2. Start the game and begin a stage.

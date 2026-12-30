@@ -10,14 +10,14 @@ Ice Hockey (USA).nes
 
 Both secrets need **two controllers**. You can use both in the same game.
 
-## No goalkeepers
+### No goalkeepers
 
 1. On the title screen hold **A + B** on both controllers.
 2. Press **Start** on controller 1. Both goals are now empty.
 
 Confirmed: tried in the emulator.
 
-## The puck hardly slows down
+### The puck hardly slows down
 
 1. On the menu after the title screen (the choice of teams) hold **A + B** on both controllers.
 2. Press **Start** on controller 1.

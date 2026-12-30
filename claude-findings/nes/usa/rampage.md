@@ -6,7 +6,9 @@ Rampage (USA).nes
 - SHA1: f4bcdb31b2280469b4761067d4a30c0ddbb031f0
 - SHA256: dd318f8fa4240994358a4c9795991f512bd823a4c0c39470641e3cd861126fbb
 
-## Choose the day
+## Secrets
+
+### Choose the day
 
 You need two controllers and good timing.
 

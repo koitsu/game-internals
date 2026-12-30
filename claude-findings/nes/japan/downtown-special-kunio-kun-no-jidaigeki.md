@@ -6,15 +6,17 @@ Downtown Special - Kunio-kun no Jidaigeki Da yo Zenin Shuugou! (Japan).nes
 - SHA1: 1969d1ade58dae232d3778f2be048ea7a06924d4
 - SHA256: 350ea6727980842ca98afcb2dfc0cb19dc435e276c035cee1e2d20caf5e89456
 
+## Secrets
+
 All three are chosen on the screen げーむ もーど (game mode). Put the cursor on the third row, the one with the two heroes.
 
-## The computer plays both heroes
+### The computer plays both heroes
 
 Hold **B + Down** and press **Start**. The computer plays a hero whenever you do not touch the buttons for a short time.
 
 Confirmed: tried in the emulator.
 
-## Up to four players
+### Up to four players
 
 1. Hold **B + Left** or **B + Right** and press **Start**. A game for two players starts.
 2. When enemies come into view, **controllers 3 and 4** play them. The computer no longer moves these two.

@@ -10,7 +10,7 @@ Koneko Monogatari - The Adventures of Chatran (Japan).fds
 
 The title codes work on the **second** screen: the one with the cat and PUSH START, which comes after you turn the disk to side B. In all codes except the first, let go of each button before you press the next one. **Start** ends the code.
 
-## 99 lives
+### 99 lives
 
 1. On the title screen hold **B**.
 2. Press **Select** and keep it held.
@@ -22,7 +22,7 @@ Normally you start with 5 lives.
 
 Confirmed: tried in the emulator.
 
-## Start further on
+### Start further on
 
 1. On the title screen press **A five times**.
 2. Press a direction:
@@ -33,7 +33,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Save and load your place
+### Save and load your place
 
 Side B of the disk must be in the drive. The part and the scene are saved, but not your lives.
 
@@ -44,7 +44,7 @@ After saving, the emulator stopped at a picture with flowers and had to be start
 
 Confirmed: tried in the emulator.
 
-## Continue
+### Continue
 
 1. On the Game Over screen press **B, A, Start**. You go on from the same place with 5 lives.
 

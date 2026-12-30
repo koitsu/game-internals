@@ -6,7 +6,9 @@ Metroid (USA).nes
 - SHA1: 2080059bea4563ffff7535e6c0a0f3bc2f34b194
 - SHA256: 88ad02b0b53012712f3c773a62073847551cec191aeda5d3ec19b22b594640eb
 
-## The strongest start
+## Secrets
+
+### The strongest start
 
 Your energy fills up at once, you have every item and every beam, and the missiles never run out.
 
@@ -18,7 +20,7 @@ Your energy fills up at once, you have every item and every beam, and the missil
 
 Confirmed in the emulator: the password works and the energy is refilled. The items and missiles come from reading the game's code.
 
-## Give up and get your password
+### Give up and get your password
 
 1. Press **Start** to pause.
 2. Hold **Up + A** on **controller 2**.

@@ -6,7 +6,9 @@ Pachio-kun 2 (Japan).nes
 - SHA1: f603edbf6c6eebbb51c97522af1140e73b614bfa
 - SHA256: 3f7c5dbc1e58d09543b87a591a1659c75c279565f466966022754c556c20610c
 
-## Buttons for the makers
+## Secrets
+
+### Buttons for the makers
 
 These need **Up and Down at the same time**. A normal controller cannot do that. Nothing has to be switched on first.
 

@@ -6,7 +6,9 @@ Gekitou Pro Wrestling!! - Toukon Densetsu (Japan).nes
 - SHA1: 4199794da39ad4a894212c4668fe529c777ce008
 - SHA256: be0cc999e47b7f6cff3be49dee8978634f52ec6b40accf9f2fef9825e328be0f
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen (1 PLAY GONG, 2 PLAY GONG, PASSWORD) hold **A + B + Select + Up + Left** on controller 1. Press them all at nearly the same time.
 2. SOUND 00 appears. **Up** and **Down** change the number, **B** plays, **A** stops.

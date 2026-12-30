@@ -6,7 +6,9 @@ Youkai Douchuuki (Japan).nes
 - SHA1: b694f6039fe31f3096751044e2b7c955e39fc9bf
 - SHA256: 23458a9f3389b0b79bc8023103795f126e478302ce445f89b9694e01e8c15951
 
-## Test menu
+## Secrets
+
+### Test menu
 
 1. Hold **A, B and Up** together on **controller 2**, and no other button there.
 2. Switch the game on or press Reset, and keep holding until TEST MODE appears.

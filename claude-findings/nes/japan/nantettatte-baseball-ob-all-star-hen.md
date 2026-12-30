@@ -6,7 +6,9 @@ Nantettatte!! Baseball + Nantettatte!! Baseball - Ko-Game Cassette - OB All Star
 - SHA1: 81eb1f8bb76e4060d2bb803b35bccd18f7370269
 - SHA256: afbf83ba8d57dab24c47bbac639e70062b3d5ac391b7ceb812838b2f5d3a356b
 
-## Names of the makers
+## Secrets
+
+### Names of the makers
 
 1. On the title screen press **Up, Down, Left, Right, Up, Down, Left, Right, B, B, B, A**.
 2. A page headed STAFF appears. After it the game starts again.

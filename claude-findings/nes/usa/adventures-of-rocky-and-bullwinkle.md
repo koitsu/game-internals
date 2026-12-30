@@ -6,7 +6,9 @@ Adventures of Rocky and Bullwinkle and Friends, The (USA).nes
 - SHA1: e663d58a89d57f360e97afd5b8544078a842c387
 - SHA256: 972b6ecad458fa729d87faaf67961e5e56367db4b2921ed016bd585b82675c62
 
-## Fly, never run out, and skip levels
+## Secrets
+
+### Fly, never run out, and skip levels
 
 1. During play stand still.
 2. On **controller 2** press **B, A, A, Start, A, B, B, A**. Let go of each button before the next one.

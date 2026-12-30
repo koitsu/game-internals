@@ -6,7 +6,9 @@ Air Fortress (Japan).nes
 - SHA1: b7defa0e48d4890d088e248d3ae8a2b834b2c548
 - SHA256: 3411f8e6f170c734b0bfe8517d73512d3d9a762aae39efafc1cb3ebee771b6a0
 
-## Start in the second quest
+## Secrets
+
+### Start in the second quest
 
 Three secret passwords, one after the other, open the harder second quest at once. You need not finish the game.
 
@@ -21,7 +23,7 @@ A wrong password in between means that you start again with GYUW.
 
 Confirmed: tried in the emulator.
 
-## Other secrets
+### Other secrets
 
 No secret button code was found in the parts of the code that check the buttons. See also the [American version](../usa/air-fortress.md).
 

@@ -6,7 +6,9 @@ Dig Dug II (Japan).nes
 - SHA1: 50d5486880a21776b332ba933df4f0c03aa91b2e
 - SHA256: 75f2f1033c3bfc24ea21c4525d2562ac6ab8b7210620fb9ebb20a1d47038e019
 
-## Choose any round
+## Secrets
+
+### Choose any round
 
 1. Press **Start** on the title screen, so that the menu 1 PLAYER / 2 PLAYERS is active.
 2. Press **A + Select + Start** together, all in exactly the same moment. Holding A first does not work.
@@ -15,7 +17,7 @@ Dig Dug II (Japan).nes
 
 Confirmed: tried in the emulator. (Round 4 was chosen.)
 
-## Lives never run out
+### Lives never run out
 
 1. Start at **round 15** with the code above.
 2. Score exactly **200** points with player 1.

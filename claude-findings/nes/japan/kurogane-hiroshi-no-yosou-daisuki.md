@@ -6,14 +6,16 @@ Kurogane Hiroshi no Yosou Daisuki! - Kachiuma Densetsu (Japan).nes
 - SHA1: 7103666a2b0fa2ea6b76a40fb7d6ea0c8ff82dca
 - SHA256: 9fe14b8f955e5c2ea31140033692d3172841297e468182fea1b6543bc8df9126
 
-## A message from Hiroshi Kurogane
+## Secrets
+
+### A message from Hiroshi Kurogane
 
 1. In the first menu hold **Select + Start** and press **A**.
 2. Kurogane greets you, thanks you for buying the game and presents the people who made it. He ends with "use this cassette for a long time, and everybody make a lot of money".
 
 Confirmed: tried in the emulator.
 
-## Erase the saved data
+### Erase the saved data
 
 Careful: your saved data is gone afterwards.
 

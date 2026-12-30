@@ -6,7 +6,9 @@ Ginga Denshou - Galaxy Odyssey (Japan).fds
 - SHA1: a69c12b4ea58eea91088ccc88517e651d4bdc4b9
 - SHA256: 454a16e8671f433f5fec86dba067666fead7976122b6890605db4e315e11b513
 
-## Use two items at once
+## Secrets
+
+### Use two items at once
 
 1. In the menu in the ship choose the second line, the items. You need at least two different kinds.
 2. Put the cursor on the first item, hold **Up** and then press **A**. A second cursor appears. (If you press A first, that item is used alone.)

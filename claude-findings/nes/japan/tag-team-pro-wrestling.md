@@ -6,7 +6,9 @@ Tag Team Pro-Wrestling (Japan).nes
 - SHA1: 5fd48cde590453d96eafd06771d776b2c7dfa8e3
 - SHA256: 03c7c9d54c25c26e9696f028747ae4cf2f6d4b2773e5ea992e2e534d408347f8
 
-## Start at a later match
+## Secrets
+
+### Start at a later match
 
 1. On the title screen press **Up, Right, Down, Left, Down, Right, Up, Left, A, B**. These must be the first ten buttons you press. A mark appears on the screen.
 2. Each press of **A** now raises a number, up to 99.

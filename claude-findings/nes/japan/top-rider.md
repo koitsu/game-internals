@@ -6,7 +6,9 @@ Top Rider (Japan).nes
 - SHA1: 487f4c3691e685c1918fbb796edf5b806511998e
 - SHA256: e8a7c73223f73aa254ca076c6835749a9c8aa426692c7fe09adfc2833342af73
 
-## Five secret names
+## Secrets
+
+### Five secret names
 
 1. On the title choose GRANDPRIX with **Select** and press **Start**.
 2. PLEASE INPUT YOUR NAME comes. **Left** and **Right** go through the letters, **A** takes one, **Start** ends the name.

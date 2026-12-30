@@ -6,14 +6,16 @@ Paris-Dakar Rally Special (Japan).nes
 - SHA1: 32f73f4190029684b966f97a24f79a11f98adb0f
 - SHA256: 7c379b8074325e0395bf37839af044e31b016282432fea8545d7e3cd060206be
 
-## 99 instead of 3
+## Secrets
+
+### 99 instead of 3
 
 1. On the title screen press **Up, Up, Down, B, Right, Left, Left**. (A starts the code again.)
 2. Start the game. You have 99 cars or lives instead of 3.
 
 Confirmed: tried in the emulator.
 
-## Skip a stage
+### Skip a stage
 
 1. Enter the code above.
 2. In a driving stage hold **Select + Start** together.

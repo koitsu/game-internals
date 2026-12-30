@@ -6,7 +6,9 @@ Golgo 13 - Dainishou - Icarus no Nazo (Japan).nes
 - SHA1: d49aded258d2ec4a5da2686d875aa34e0b1092ef
 - SHA256: fd46fcc2995e66a480dfebe55318a3cfcd92a02c127a82e895a3f804e6baa2a0
 
-## Stage select
+## Secrets
+
+### Stage select
 
 Start in any part of the game.
 

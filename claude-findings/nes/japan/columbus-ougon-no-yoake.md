@@ -6,7 +6,9 @@ Columbus - Ougon no Yoake (Japan).nes
 - SHA1: 5ae9ea6ff2aa76423579ca4fa5af56dee3a7178c
 - SHA256: 892f2e676a16b1c696d11f8f7a259b9cdbc89a9228500cd8981f3d3fb89b19a9
 
-## End every fight with Start
+## Secrets
+
+### End every fight with Start
 
 1. Press **Start** at the title picture. The first menu appears.
 2. Hold **B + Up** on controller 2 and **B + Select** on controller 1.

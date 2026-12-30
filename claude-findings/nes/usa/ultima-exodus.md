@@ -6,7 +6,9 @@ Ultima - Exodus (USA).nes
 - SHA1: 397b85b51bd4681b255020c3ea4586c7b8c6ef65
 - SHA256: 48db4deca86150d01de896f313b2754db6ac3babe373f9278cb85afc231e3744
 
-## Skip the opening
+## Secrets
+
+### Skip the opening
 
 1. Hold **B** while you switch the console on or press **Reset**. Hold it until the menu appears.
 

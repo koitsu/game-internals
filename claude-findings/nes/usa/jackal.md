@@ -6,7 +6,9 @@ Jackal (USA).nes
 - SHA1: c0067eb00e9f1f82561e9a96a5c2b7e22cee806c
 - SHA256: cef0fe040f4149f2aeddc5706b5d032e5769a55e27cf3fa696e808ff3496598e
 
-## Take a life from the other player
+## Secrets
+
+### Take a life from the other player
 
 1. In a game for two players, when you have no lives left, hold exactly **A + B**.
 2. You come back next to the other player with one of their lives.

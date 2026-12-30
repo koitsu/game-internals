@@ -6,7 +6,9 @@ STED - Iseki Wakusei no Yabou (Japan).nes
 - SHA1: 221586bd1270da6e1b6b9cbd9b8c66af1999abbb
 - SHA256: 380b3fd55af800cc2b5332f4dc0dc774f054afdac91068e6c633542886427ca3
 
-## Erase the saved data
+## Secrets
+
+### Erase the saved data
 
 **Warning: this destroys the saved data on the cartridge.**
 

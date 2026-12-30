@@ -6,16 +6,18 @@ Dragon Fighter (USA).nes
 - SHA1: c0210e83e9b58b5700495e9d20c2dc376beb3e11
 - SHA256: ad061c85d18932abaff6ef4320a6ae150a36e5bc7ee17a45887b46883fbc6666
 
+## Secrets
+
 The title does not take codes at once. First wait for **PUSH START** and press any button one time, then wait about two seconds. The steps below include this.
 
-## Sound test
+### Sound test
 
 1. When the title shows PUSH START, press **A** and wait about two seconds.
 2. Hold **A + B** and press **Start**. The SOUND TEST MODE opens.
 
 Confirmed: tried in the emulator.
 
-## Stage select
+### Stage select
 
 1. When the title appears, hold **A + B** on controller 1. Keep holding for about 35 seconds, until you hear a sound. Then let go.
 2. Hold the button for the stage on controller 2:
@@ -33,7 +35,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator with stages 3, 4 and 6.
 
-## Harder game
+### Harder game
 
 1. When the title shows PUSH START, press **A** and wait about two seconds.
 2. Press **A, A, A, A, B, B, B, B, A, B, A, B, A, B, A, B** on controller 1. The small text at the bottom turns from blue to red when the code is right.

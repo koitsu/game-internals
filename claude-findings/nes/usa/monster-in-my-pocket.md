@@ -6,7 +6,9 @@ Monster in My Pocket (USA).nes
 - SHA1: 98da066e6fcaa22b5f71c99d862c5ff91a32367f
 - SHA256: cc9e9e91985e48c20645fe19220241766cce761e4532dcb7707f49a24af8971a
 
-## Stage select (switched off)
+## Secrets
+
+### Stage select (switched off)
 
 A stage select with a code is still in the game: **Right, Left, Down, Up, A, B** on the screen where you choose the character.
 

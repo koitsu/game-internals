@@ -6,7 +6,9 @@ Gegege no Kitarou - Youkai Daimakyou (Japan).nes
 - SHA1: c26a3c8bf3756ada0c79dc38fba39e1c6ee45bb0
 - SHA256: 08a61df8a6e81e51605d3359029e09e37662d39b9a82921199ccf89d78b19778
 
-## Endless lives
+## Secrets
+
+### Endless lives
 
 You still get hurt and die, but you never lose a life, so there is no game over.
 

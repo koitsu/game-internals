@@ -6,7 +6,9 @@ Guevara (Japan).nes
 - SHA1: b5718649395dfe04c3a5da353bcd2d55fead41c6
 - SHA256: 21451ff3f30766cb09b41519172efd1298dcba96eb8ebd9cd9af968d84fe2e1a
 
-## Choose the area
+## Secrets
+
+### Choose the area
 
 1. Press **Start** until the menu ONE PLAYER MODE / TWO PLAYERS MODE is there.
 2. Hold **A** or **B** and press **Start**. A screen named CONSTRUCTION opens.
@@ -15,7 +17,7 @@ Guevara (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Come back into the game
+### Come back into the game
 
 1. Start a game in the normal way, not with the area choice.
 2. When you are out of the game and the other player is still fighting, hold **A + B** on your own controller, and nothing else.

@@ -6,7 +6,9 @@ Freedom Force (USA).nes
 - SHA1: 72a9c4280f6fb9b934cada8ee1b622a5027e2ea0
 - SHA256: a9a2a98226380a291f86dd988f9b34c36e588b3e21dbf01d45f4de0eef53a444
 
-## Sound test
+## Secrets
+
+### Sound test
 
 You need controllers in both sockets. The light gun is not needed for this.
 
@@ -17,7 +19,7 @@ In the sound test use controller 2: **Up** and **Down** change the number, **A**
 
 Confirmed: tried in the emulator.
 
-## Choose the game without the light gun
+### Choose the game without the light gun
 
 On the screen AIM AND FIRE TO SELECT GAME, hold these buttons on controller 1:
 

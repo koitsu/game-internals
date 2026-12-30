@@ -6,7 +6,9 @@ Tiger-Heli (USA).nes
 - SHA1: f28cbc01faac6af383eecca72e8d759628386bd6
 - SHA256: 9d8f8976f71e9d2250192117a19da4f828d948be9306511776274808ae8d370b
 
-## Continue
+## Secrets
+
+### Continue
 
 1. When the game is over, hold **A + B** on controller 1 until the game over screen ends.
 2. The next game starts at once, at the stage you had reached. The score and the lives start over.

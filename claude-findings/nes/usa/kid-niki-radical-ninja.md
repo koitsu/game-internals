@@ -12,9 +12,11 @@ Kid Niki - Radical Ninja (USA).nes
 - SHA1: ea9549bf7fdee0b7a9d8c1d590d58d0aaf2518e8
 - SHA256: 07677045fdbe4107633151326772c1e69bcbafbb24bc76d7f4a8b528a5fe50a1
 
+## Secrets
+
 There are no button codes, but rounds 1 to 7 have hidden places. Most of them are **shortcuts**: you go through a small room and come out several screens further on. Each works once per player.
 
-## Hidden places
+### Hidden places
 
 Screens are counted from 1, as at the bottom of the screen ("ROUND 1-9"). X and Y are the spot on that screen, counted from the top left corner, from 0 to 255. Touch the spot and do what the table says.
 

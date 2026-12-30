@@ -6,7 +6,9 @@ Who Framed Roger Rabbit (USA).nes
 - SHA1: 8bca7360574b95d19406359f3ccc9819361d41c9
 - SHA256: a9fa1cb65f769fdd7ec78d99c6a411d8709512409615fc526e2447a94070cdeb
 
-## Secret password: some of every item
+## Secrets
+
+### Secret password: some of every item
 
 1. On the title choose **ENTER CODE** with **Select** and press **Start**.
 2. Enter **ROGERTHE RABBIT ANDEDDIE**. **Right** and **Left** go through the letters, **A** takes one, **B** goes back. The gaps are skipped by themselves.
@@ -15,7 +17,7 @@ You begin the game with some of every item.
 
 Confirmed: tried in the emulator.
 
-## 6 lives with a password
+### 6 lives with a password
 
 1. Enter a right password, but do not take the last letter yet. It works with your own passwords and with the secret one above.
 2. When the last letter is shown, hold **Select + Down** and press **A**.

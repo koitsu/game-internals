@@ -14,7 +14,7 @@ All three secrets are in the **ending**, on a hidden page. How to open the page:
 2. The picture empties and a small figure walks through it. While it walks, hold exactly **A + B + Up** on controller 2.
 3. A page with the prophecy of the god Narume opens. Enter the codes below there, on controller 1.
 
-## The hidden love message
+### The hidden love message
 
 1. On the page press **A 3 times**, **B 9 times**, **A 6 times**, **B 9 times**.
 2. Hold **A + Select**.
@@ -29,7 +29,7 @@ All three secrets are in the **ending**, on a hidden page. How to open the page:
 
 Confirmed in the emulator. The ending was reached there by changing the game's memory, not by playing to the end.
 
-## A hint about it
+### A hint about it
 
 1. On the page hold exactly **A + B + Select**.
 2. Two lines appear: "あいことばは ・・・・ / ひみつが あるかも" ("The password is .... / There may be a secret").
@@ -37,7 +37,7 @@ Confirmed in the emulator. The ending was reached there by changing the game's m
 
 Confirmed: tried in the emulator.
 
-## A second end scene
+### A second end scene
 
 1. On the page hold exactly **A + B + Down**.
 2. Three small figures carry a chest across the page and drop it. THE END appears again.

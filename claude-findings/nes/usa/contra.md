@@ -6,7 +6,9 @@ Contra (USA).nes
 - SHA1: 4b9fad65727042595c5820ca03bc32bfd72de5e7
 - SHA256: 1f4a9b3f04e2f828688512c0b83611a87c3fc1bd4f85ed91da1b19abc5816d73
 
-## 30 lives
+## Secrets
+
+### 30 lives
 
 1. On the title screen press **Up, Up, Down, Down, Left, Right, Left, Right, B, A**. You can start while the title is still moving.
 2. Press **Start**. The screen shows REST 30 instead of REST 3.
@@ -17,7 +19,7 @@ Contra (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Take a life from your partner
+### Take a life from your partner
 
 1. In a game for two players, when you have no lives left, press **A**. You come back with one of your partner's lives.
 

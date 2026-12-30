@@ -10,7 +10,7 @@ Cosmic Epsilon (Japan) (Famicom 3D System).nes
 
 There are five codes, and a continue after Game Over (at the end of the list). Enter the codes on the title screen, then press **Start**. You can enter more than one. A sound confirms each code, and most also show a text at the bottom of the screen.
 
-## Invincible
+### Invincible
 
 Enemies and shots no longer hit you.
 
@@ -18,7 +18,7 @@ Enemies and shots no longer hit you.
 
 Confirmed: tried in the emulator.
 
-## Stage select
+### Stage select
 
 1. On the title screen press **A, B, Right, Left, Right, Left, Down, Down, Up, Up**.
 2. STAGE SELECT and a number appear. Change it with **Up** and **Down** (1 to 8).
@@ -26,21 +26,21 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Hard mode in other colours
+### Hard mode in other colours
 
 1. On the title screen press **Up, Down, Left, Right, A, Down, Up, Left, Right, B**.
 2. The title shows ANOTHER WORLD! and all colours change.
 
 Confirmed in the emulator: the text and the colours. From the code only: enemies shoot more often, and shots hit you from further away.
 
-## Two texts for fun
+### Two texts for fun
 
 - Press **Up, Up, Down, Down, Left, Right, Left, Right, B, A**: the title says "I AM NOT KONAMI".
 - Enter the code for invincibility first, then press **Select, Up, B, Left, A, Down, B, Right, A, Up**: the title says "(C)1989 HOME DATA".
 
 Confirmed: tried in the emulator.
 
-## Continue after Game Over
+### Continue after Game Over
 
 1. After Game Over, when the picture stands still, hold **Select** and press **Start**.
 2. The title comes back. Press **Start**: the new game begins at the stage where you died.

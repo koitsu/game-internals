@@ -6,7 +6,9 @@ Alien Syndrome (Japan).nes
 - SHA1: ab10dbdd482341bd8545168f24560cb7e4f1c97c
 - SHA256: 14f391b5dbc8a0858efa1f13929d81923350aea0253232f055d8d7166a05fec3
 
-## Round select
+## Secrets
+
+### Round select
 
 1. On the title screen hold **Right on controller 2**.
 2. Press **Start + Down on controller 1** together.

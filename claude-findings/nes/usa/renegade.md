@@ -6,7 +6,9 @@ Renegade (USA).nes
 - SHA1: 8ecba145b7130443b21eb1f509386e6fb15caf78
 - SHA256: 184daa53eebb86eb7c61f347217ef3718f67747ed1ce6ba50f56653da0b2a7d2
 
-## Choose where the game starts
+## Secrets
+
+### Choose where the game starts
 
 You need two controllers.
 

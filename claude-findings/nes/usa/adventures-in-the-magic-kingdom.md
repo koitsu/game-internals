@@ -6,7 +6,9 @@ Adventures in the Magic Kingdom (USA).nes
 - SHA1: abea0f4ed7cf6a6d120d8fcf780a47a890d90ec1
 - SHA256: 8822c757f5e11c6af4bcfcf836585d5ba3371e87367609cb9627a000d56f6978
 
-## Restart from the ending
+## Secrets
+
+### Restart from the ending
 
 1. Wait for the last picture of the ending, with the word "End".
 2. Press **A + B + Select + Start** together, all in exactly the same moment. It may take a few tries.
@@ -14,7 +16,7 @@ Adventures in the Magic Kingdom (USA).nes
 
 Confirmed: tried in the emulator. (The ending was started there by hand.)
 
-## Leftover
+### Leftover
 
 Two test screens of the developers are still in the game, but they cannot be opened.
 

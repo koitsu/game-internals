@@ -6,9 +6,11 @@ Captain America and the Avengers (USA).nes
 - SHA1: f09cd3f40248f97f7f3a71b2ee0d5f8fabd30a50
 - SHA256: e406404b5c75d7de2b56a911eae6396901f05234b908b984bd0c27f1a76fbd9a
 
+## Secrets
+
 Both secrets are entered with **controller 2** on the map screen, and both need the right number of crystals.
 
-## Full power for both heroes
+### Full power for both heroes
 
 1. Collect crystals with **Captain America** until he has exactly **77**.
 2. In a stage press **Start**. The screen with CHANGE and RETURN comes. There hold **Up** on controller 2 and tap **A** 15 times.
@@ -17,7 +19,7 @@ Both secrets are entered with **controller 2** on the map screen, and both need 
 
 Confirmed: tried in the emulator.
 
-## Invincible
+### Invincible
 
 1. Do the code above first.
 2. Let **Hawkeye** have exactly **7** crystals, and Captain America still 77.

@@ -6,9 +6,11 @@ Great Tank (Japan).nes
 - SHA1: 7fc8fbf49f4126fa0639ecbcd7330b0f69830715
 - SHA256: 95515681917e94d3950a1abe8c9fb3598372314b06bf6768bf9c6e3f3ba49097
 
-## Start at another place
+## Secrets
 
-The codes of the American version, [Iron Tank](../usa/iron-tank.md), work here too: the list of codes and the part of the game that reads them are the same. Example: **2655337** is the start of the game.
+### Start at another place
+
+The codes of the American version, [Iron Tank](../usa/iron-tank-the-invasion-of-normandy.md), work here too: the list of codes and the part of the game that reads them are the same. Example: **2655337** is the start of the game.
 
 Not tried yet in this version: this comes from comparing the two ROMs.
 

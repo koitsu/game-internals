@@ -6,7 +6,9 @@ Little Nemo - The Dream Master (USA).nes
 - SHA1: 01456a52e6f8b217a3975ba970404bf04bf51fcb
 - SHA256: 308e30112311ce46acf8ce040780af8140aae80500b29a30edfc81e72fe81437
 
-## Dream select
+## Secrets
+
+### Dream select
 
 1. On the title screen after switching on or Reset, press **Up, Select, Left, Right, A, A, B**. It does not work on the title screen with the continue choice.
 2. The words DREAM SELECT appear.

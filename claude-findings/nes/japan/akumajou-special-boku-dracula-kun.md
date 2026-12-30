@@ -6,7 +6,9 @@ Akumajou Special - Boku Dracula-kun (Japan).nes
 - SHA1: 8c25c42c514cf3a0d034239418815e234fb23ba4
 - SHA256: 69e077fe6d830d3deefc8e0ab2b732d3f1a0550bc6f65555ac640d0c5f6b2efc
 
-## A joke for people who try the Konami code
+## Secrets
+
+### A joke for people who try the Konami code
 
 1. Wait for the title screen at the end of the opening. (Start skips the opening.)
 2. Press **Up, Up, Down, Down, Left, Right, Left, Right, B, A**. A sound plays.

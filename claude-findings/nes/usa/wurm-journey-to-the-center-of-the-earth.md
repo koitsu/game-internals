@@ -6,7 +6,9 @@ Wurm - Journey to the Center of the Earth! (USA).nes
 - SHA1: a5e46acf32bb280684147d7bb40c019491eed062
 - SHA256: 296d49f9fba88f3abf721ac98f7879050ab3134c3786a35ce175ec2492209d35
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Wait for the title screen.
 2. Hold **A, B and Up** together on **controller 2**. SOUND TEST opens.
@@ -14,7 +16,7 @@ Wurm - Journey to the Center of the Earth! (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Stage select and no damage
+### Stage select and no damage
 
 1. Wait for the title screen.
 2. Hold **A, B and Up** on controller 1 and **A, B and Down** on controller 2, all at the same time. STAGE SELECT opens.

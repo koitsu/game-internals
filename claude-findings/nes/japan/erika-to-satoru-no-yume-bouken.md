@@ -6,7 +6,9 @@ Erika to Satoru no Yume Bouken (Japan).nes
 - SHA1: 8f328525b38888fd50901bdb68f21379448a78ec
 - SHA256: 87e2a2dbfcfda520f433d8dc4fd7d56e0dd2f380bd2f7e9f0e4771b89682d370
 
-## Four passwords with hidden messages from the makers
+## Secrets
+
+### Four passwords with hidden messages from the makers
 
 Each of these passwords shows a private message before the story begins. After that the game starts normally.
 

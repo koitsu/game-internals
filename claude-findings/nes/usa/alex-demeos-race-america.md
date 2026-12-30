@@ -6,7 +6,9 @@ Alex DeMeo's Race America (USA).nes
 - SHA1: 7a439c3a35e9d546d223bf8df993447a5151bcb9
 - SHA256: c5c1e4fe4e8f058ee01e62d00752b74437fb28e1e8cf3d6f145a2486f5533a74
 
-## Skip the name and the choice of the car
+## Secrets
+
+### Skip the name and the choice of the car
 
 1. Start a game and choose the number of racers and the opponent.
 2. On the page where you type your name, or on a page that shows a car, press **B + Select** together.

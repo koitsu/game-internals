@@ -12,7 +12,9 @@ Doraemon (Japan).nes
 - SHA1: 2b6e2231a9d5e0fad2459d855d6c2a159c53ad58
 - SHA256: b8680e8e6e99bdbbad92ee6e40b667fddc5a42fc39a1a75742472610071b4ac9
 
-## Walk through the map of the third world
+## Secrets
+
+### Walk through the map of the third world
 
 1. Before the **third world** begins (or its demo), hold **A + B + Select + Start + Up + Left** on controller 1 and **A + B + Down + Right** on controller 2.
 2. Keep everything held until the world starts.

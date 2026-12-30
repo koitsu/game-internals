@@ -6,7 +6,9 @@ Nekketsu Koukou Dodgeball-bu - Soccer Hen (Japan).nes
 - SHA1: 60f23fcdb674b758252aa4d8204335648f0a357e
 - SHA256: b08691c144688f16c517681852e5f022ab517d0d228d6356ada48369f267fa10
 
-## Choose the length of a match
+## Secrets
+
+### Choose the length of a match
 
 1. On the first screen (the title) hold **Select** on controller 1.
 2. Press **A** 1 to 9 times: that is the number of minutes.

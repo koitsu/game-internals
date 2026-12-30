@@ -6,7 +6,9 @@ Fester's Quest (USA).nes
 - SHA1: d19d1ddef6a778444daa1a30601dbe723687669f
 - SHA256: 0f06f047e6e7cf88d2f4963eee2df574c08e91b20ef019980268d9ba761ac889
 
-## Keep your Continue after pressing Reset
+## Secrets
+
+### Keep your Continue after pressing Reset
 
 You can press Reset after a game over without losing your equipment.
 
@@ -18,7 +20,7 @@ If you choose START instead, a new game begins.
 
 Confirmed: tried in the emulator.
 
-## Other secrets
+### Other secrets
 
 No secret button code was found in the parts of the code that check the buttons.
 

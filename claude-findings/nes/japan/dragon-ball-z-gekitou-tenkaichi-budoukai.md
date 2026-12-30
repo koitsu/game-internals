@@ -6,7 +6,9 @@ Dragon Ball Z - Gekitou Tenkaichi Budoukai (Japan) (Datach).nes
 - SHA1: bdba4eab75ce9dae3e9b5d6573187bfa59f7966b
 - SHA256: 17fec54a27a7783c6e36739c00cc7ad1c9447d7788e6458486b169354e9a36fa
 
-## Test of the cartridge
+## Secrets
+
+### Test of the cartridge
 
 Hold exactly **Select** on controller 1 and **Select + Start** on controller 2 while you switch on. The game checks itself first. With a good cartridge you only notice a short wait.
 

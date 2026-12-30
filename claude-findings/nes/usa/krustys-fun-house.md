@@ -6,14 +6,16 @@ Krusty's Fun House (USA).nes
 - SHA1: cb8926a1dbab3a773ce23469119ebe176da2b4a6
 - SHA256: 8ab14fdc8988c6c031e4a685317fb4c9e45b247767de440ac03d534b0672ce4b
 
-## Cheat password
+## Secrets
+
+### Cheat password
 
 1. On the password screen enter **FLAVE** and leave the last three places empty.
 2. By the code your items are filled up, and during play you can finish or leave a level: hold **B** and press **Select**.
 
 Not tried yet: this comes from reading the game's code.
 
-## Have the password filled in for you
+### Have the password filled in for you
 
 Hold exactly **B + Select + Up** on controller 1 and exactly **Start** on controller 2 while you press **Reset**. By the code FLAVE is then already on the password screen.
 

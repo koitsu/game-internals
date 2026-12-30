@@ -6,7 +6,9 @@ RoboCop (Japan).nes
 - SHA1: 9eb325ddcfc6ce77704760afd7b52c2b6f5f96d9
 - SHA256: e32a8512c5dbe5d7008af2c19b68db867f2f202ef6df30a1466d58ef86ab2e1d
 
-## Continue without continues
+## Secrets
+
+### Continue without continues
 
 On the **GAME OVER** screen hold **A + B + Select + Start** together. By the code you go on at the stage you reached, even when no continues are left.
 

@@ -6,7 +6,9 @@ Gradius (USA).nes
 - SHA1: 92645fe142861c3d3fda209bb906ad2b0e353988
 - SHA256: 38c44e0e6f531a2779271f10cd4daa08ee2616c59c49d476b6f4e9dc482bf5f3
 
-## Power-ups
+## Secrets
+
+### Power-ups
 
 1. During play press **Start** to pause.
 2. Press **Up, Up, Down, Down, Left, Right, Left, Right, B, A**.
@@ -18,7 +20,7 @@ Gradius (USA).nes
 
 Confirmed: tried in the emulator. (For the second use, the big ship was called up and destroyed there by hand.)
 
-## Continue
+### Continue
 
 1. While GAME OVER is on the screen (only 2 seconds), press **Down, Up, B, A, B, A, B, A, B, A**.
 2. The game goes on with three lives and a score of 0.
@@ -27,7 +29,7 @@ With two players, use the controller of the player whose game is over.
 
 Confirmed: tried in the emulator.
 
-## Self-test of the cartridge
+### Self-test of the cartridge
 
 1. Hold **A + B** while you switch the console on or press **Reset**.
 2. The screen says KONAMI ONE and GRADIUS ONE. Then the game starts normally.

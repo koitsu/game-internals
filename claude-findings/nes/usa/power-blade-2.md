@@ -6,7 +6,9 @@ Power Blade 2 (USA).nes
 - SHA1: d94b0457397eeaf75c6b4a1ec7e08f7270f614b4
 - SHA256: 731dc63066b905ac6dd0ebb10a6cb63e63069ee22bd8a7510831d8f6c5cb0a1c
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen hold **A + B + Left** on **controller 2**.
 2. Press **Start** on controller 1. The screen SOUND MODE opens.

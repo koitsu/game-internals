@@ -6,7 +6,9 @@ Nekketsu Koukou Dodgeball-bu (Japan).nes
 - SHA1: a18badb09635b1d90ec574defc2742fb1d9ca7d3
 - SHA256: ab78baadfdd5e590e5bd5b96ee26694be1cab9247826734d6f4bb1802f09efce
 
-## The players hear you
+## Secrets
+
+### The players hear you
 
 On the game mode menu and on the menu after it, make a noise into the **microphone** of controller 2. A player standing there looks at you, another falls down from the top of the screen or turns round. It is only for fun and changes nothing in the game.
 

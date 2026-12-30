@@ -6,7 +6,9 @@ Hudson Hawk (Japan).nes
 - SHA1: daae74f6aee3db9e58fc625d17cada34ef0bde8f
 - SHA256: ebc57ff6cd7a4455ef15ed8f8197a8a77e1d37b743b1c37776f492003670e8f9
 
-## Endless lives
+## Secrets
+
+### Endless lives
 
 1. On the title screen press **Up, Up, Left, Left, Right, Left, Down, Select**. A sound plays.
 2. Start the game. You no longer lose lives.

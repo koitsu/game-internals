@@ -6,7 +6,9 @@ Nuts & Milk (Japan).nes
 - SHA1: 12655b634f79f387404a7ab319124ba2ffce8829
 - SHA256: 28cacb1ba7c28f510f5e30fb96013dafdf48b11af90e2e39a7bd23f72dfe05d2
 
-## The makers' hidden message
+## Secrets
+
+### The makers' hidden message
 
 1. In play press **Start** to pause.
 2. Hold **A + B + Select + Left on controller 1** and **B + Right on controller 2**.

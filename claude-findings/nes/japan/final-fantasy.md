@@ -12,7 +12,9 @@ Final Fantasy (Japan).nes
 - SHA1: d32d1a93902115ff8261496c943caebff0ef046b
 - SHA256: e65972d957da55514419e2e54a1edb14c9ed680ffa56bd0d5d34e40940e0b2bf
 
-## Sliding puzzle on the ship
+## Secrets
+
+### Sliding puzzle on the ship
 
 1. Board the ship and stop it.
 2. Hold **A** and press **B 55 times**.
@@ -23,7 +25,7 @@ If you lose count, open and close the menu and begin again.
 
 Not tried yet in this version: the same code is in the game, and it works in the American version.
 
-## Map of the whole world
+### Map of the whole world
 
 1. On the world map hold **B** and press **Select**.
 2. **A** or **B** closes the map.

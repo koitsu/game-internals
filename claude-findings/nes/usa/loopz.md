@@ -6,7 +6,9 @@ Loopz (USA).nes
 - SHA1: a5da0da41b361296f4e07d5694874ead1342ec4b
 - SHA256: f390a6cbd8b8f03a9fd7de4a8b83245e01a5b4e7f5d2195e11f011aefcad423a
 
-## Level passwords
+## Secrets
+
+### Level passwords
 
 | No. | Password |
 |---|---|
@@ -28,7 +30,7 @@ Each password starts further on in game type C. These are the game's normal pass
 
 Confirmed: tried in the emulator. All nine were tried.
 
-## Back to the title screen
+### Back to the title screen
 
 1. During a game hold **A + B + Select**, and nothing else.
 2. The game ends, the scores are cleared and the title comes back.

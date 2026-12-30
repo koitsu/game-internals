@@ -6,7 +6,9 @@ Might and Magic - Book One - Secret of the Inner Sanctum (Japan).nes
 - SHA1: d7efd7d8d52d9197e8e7f6d583df5dad244f1ed6
 - SHA256: fd6e62d044ce9f5e7e789ffac3e89bdc92c3e21f0acb991e4bdfa6d3ab360458
 
-## Erase the saved game
+## Secrets
+
+### Erase the saved game
 
 **Warning: this destroys the saved game on the cartridge.**
 

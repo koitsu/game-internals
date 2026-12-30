@@ -6,7 +6,9 @@ Pachinko Grand Prix (Japan).fds
 - SHA1: 8a97d3423a50388b2727e78666e9ba9d701ba094
 - SHA256: 2230b11f28b554aa4d547cccc906b0eb71366e7a8705c7027238681e11a63642
 
-## The shot keeps its strength
+## Secrets
+
+### The shot keeps its strength
 
 1. Switch on and wait for the words DATA EAST CORP. PRESENTS. They come before the title picture. Hold **B + Select** there.
 2. Press **A** and keep all three held. Do **not** use Start.

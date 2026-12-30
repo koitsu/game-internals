@@ -6,7 +6,9 @@ Fire 'n Ice (USA).nes
 - SHA1: d10ac3ad454ea9298c86008efd62d2bea148ac04
 - SHA256: ae888cb8086316a131fc0a8b4e33e134eb3bba3d2687b701649281efc35bfcf6
 
-## 50 extra levels and a sound test
+## Secrets
+
+### 50 extra levels and a sound test
 
 These levels are not part of the normal game. This menu is the only way to them.
 

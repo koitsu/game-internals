@@ -6,9 +6,11 @@ Senjou no Ookami (Japan).nes
 - SHA1: 219cfc1ddc931f03e5289bf704fed7c6a3af6a92
 - SHA256: 4444380fe449b1f2c5b2ea98356ff6ec470a45e22fa9bc717e64a9c394faff84
 
+## Secrets
+
 All codes are for **controller 2** on the title screen, while controller 1 is not touched. Every press and every release counts, so press one button at a time.
 
-## Stage select
+### Stage select
 
 1. Play one game first and lose it. Only then can 1P CONT be chosen.
 2. On the title press on controller 2: **Left, Right, A, B, A, Down, Up**. Be quick, the title stays for only about 6 seconds.
@@ -20,7 +22,7 @@ With 1 PLAYER the game always begins at 1-1. Stage 2-1 looks like 1-1.
 
 Confirmed: tried in the emulator.
 
-## Freeze the enemies
+### Freeze the enemies
 
 1. On the title press on controller 2: **B, Down, Up, A, Left, Left, Right**. Be quick, the title stays for only about 6 seconds.
 2. Hold **Start** for half a second to begin.
@@ -29,7 +31,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## All hidden entrances are open
+### All hidden entrances are open
 
 Normally you must throw a grenade near an underground entrance to find it.
 
@@ -38,7 +40,7 @@ Normally you must throw a grenade near an underground entrance to find it.
 
 Confirmed: tried in the emulator.
 
-## Codes for all four directions at once
+### Codes for all four directions at once
 
 Two more codes allow **A + Start** and **A + B + Start** at the start of a game. They need all four directions pressed at the same time, which a normal controller cannot do. We saw no use for a player in them: with the first one, A + Start only keeps the game from starting; with the second one, the game began like a normal one.
 

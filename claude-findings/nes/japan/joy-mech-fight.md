@@ -6,7 +6,9 @@ Joy Mech Fight (Japan).nes
 - SHA1: 0dc0ab410b7cc0ab39bd46ad493ac77af3c6b8d7
 - SHA256: 66883eae2f606865c4e4f665a407343900b3b48e6b8dfb081efec2dc9a0954e4
 
-## Hidden settings menu
+## Secrets
+
+### Hidden settings menu
 
 1. On the title screen hold **B + Select**.
 2. The menu コンフィグ (config) opens. It has these lines:
@@ -19,7 +21,7 @@ Joy Mech Fight (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Other credits after the ending
+### Other credits after the ending
 
 1. Finish the game at the hardest of the three levels.
 2. After the ending there is a scene with a stage comedy. Hold **A + B + Select + Start** when it ends.
@@ -27,7 +29,7 @@ Confirmed: tried in the emulator.
 
 Confirmed in the emulator. (The ending and the level were set there by hand.)
 
-## An extra move of ボコボコ (Bokoboko)
+### An extra move of ボコボコ (Bokoboko)
 
 1. Play the robot ボコボコ.
 2. Start its rush: hold the direction towards the other robot and press **B**.

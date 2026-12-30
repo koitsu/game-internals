@@ -6,7 +6,9 @@ Hiryuu no Ken III - 5 Nin no Dragon (Japan).nes
 - SHA1: cd30fcc912a1ef12379cd0464418f6dc529824db
 - SHA256: d151c36729cc36be4c0cd43736c3147344a6967d7592917df7c15ba200fb5df8
 
-## Everything at maximum
+## Secrets
+
+### Everything at maximum
 
 All energy goes to the maximum and no longer goes down, and all items and skills seem to be filled.
 

@@ -6,13 +6,15 @@ Super Mario Bros. + Duck Hunt (USA).nes
 - SHA1: 34cc76e21cc631b38b17acdf5266fed5c7f506df
 - SHA256: ded208cee37d9a0b48fd7bf41930c6d115e13bead5b07aa1a0a2ec02f7d430ca
 
-## Continue in the world you died in
+## Secrets
+
+### Continue in the world you died in
 
 Super Mario Bros.: after a game over hold **A** on the title and press **Start**. You begin at the first level of the world you died in.
 
 Confirmed in the emulator: the world was set by hand.
 
-## Choose the world after finishing the game
+### Choose the world after finishing the game
 
 Super Mario Bros.: after the ending in world 8 press **B**. On the title each press of **B** now changes the world.
 

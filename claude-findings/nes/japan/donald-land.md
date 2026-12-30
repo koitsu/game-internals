@@ -6,7 +6,9 @@ Donald Land (Japan).nes
 - SHA1: 3de2c5aee8a11dc9ea40605f6dc7a64f82a4788e
 - SHA256: 6e86203f84df4fc924d4c3128a96fb095050661368ab51f00c73bf5a7db61278
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. Soon after the title screen has appeared, before Donald starts to walk, press **A, B, Right, Left**.
 2. You now have about four seconds. Hold the buttons for the stage:

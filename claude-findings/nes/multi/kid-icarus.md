@@ -12,7 +12,9 @@ Kid Icarus (USA, Europe) (Rev 1).nes
 - SHA1: 80403d335eee9636959b9ae2efa3e27014c7a779
 - SHA256: 335d09f48e5ebb1d7123d1599c5867b9e52b5b4393b7ad92c39cf6a064424233
 
-## Haggle in a shop
+## Secrets
+
+### Haggle in a shop
 
 The shopkeeper changes his prices, once per visit. They go down if you are strong enough for the world you are in, and up if you are not.
 

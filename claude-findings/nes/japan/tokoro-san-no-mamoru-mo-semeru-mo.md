@@ -6,7 +6,9 @@ Tokoro-san no Mamoru mo Semeru mo (Japan).nes
 - SHA1: e451dd97977dc3d8644883d90dc8f7f70537c9c1
 - SHA256: 4994d4be777dc60f131ed2c74e302485eb955af260055d2925fd999ca8f56dd0
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the title screen press **Up, Down, Down, B, Right, A, Left**. Be quick: the title goes on by itself after a while.
 2. Hold **B** and press **A**. Each press goes to the next of 14 starting places. Nothing on the screen shows the number, so count your presses.

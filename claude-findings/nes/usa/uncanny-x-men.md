@@ -6,7 +6,9 @@ Uncanny X-Men, The (USA).nes
 - SHA1: a699f61ef9b7fdb64bda091d77d68060663549d3
 - SHA256: da923479d2ceb29536e5926a2723902d77ce621aae2198ebce2645ef36523be4
 
-## The last level
+## Secrets
+
+### The last level
 
 1. Finish the other four levels.
 2. On the screen where you choose the level hold **B + Select + Up**, on controller 1 or with Up on controller 2.

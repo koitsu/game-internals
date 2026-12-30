@@ -12,7 +12,9 @@ Home Alone (USA).nes
 - SHA1: eb77a23e36325a4d7b6ec9757cb167e356c15c9e
 - SHA256: 5476222d6a212df231809c01de7d549537de1696d0f44ad1427eedec804557bc
 
-## Hidden thank-you page
+## Secrets
+
+### Hidden thank-you page
 
 A message with nine names, probably families of the programmers, "AND OF COURSE CRICKET". It changes nothing in the game.
 

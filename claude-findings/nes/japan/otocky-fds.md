@@ -6,7 +6,9 @@ Otocky (Japan).fds
 - SHA1: 049a440e692caadf8fe25668bb17e55a105b1093
 - SHA256: eb0e8ce695ab96b6e8e73038494fd6203682378f5fb85a065865f46585a8bc9e
 
-## Another screen from the title
+## Secrets
+
+### Another screen from the title
 
 Choose the third line on the title, hold **A** and press **Start**. By the code another screen opens, probably the one for making music. It may be described in the manual.
 

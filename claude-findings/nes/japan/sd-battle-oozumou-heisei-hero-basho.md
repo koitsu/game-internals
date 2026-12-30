@@ -6,7 +6,9 @@ SD Battle Oozumou - Heisei Hero Basho (Japan).nes
 - SHA1: 624727a9d94bfca50257d9543a28052a1bb937ab
 - SHA256: e2916275b43d2301c64ab35bf6694aac35402bb8570e7386b32537c2f1d1739f
 
-## Throw things at the opponent at any time
+## Secrets
+
+### Throw things at the opponent at any time
 
 1. Wait until the logo is gone and the title is there. You have about 10 seconds.
 2. Press **Up, Left, Down, Right, B, A, A, B** as the first eight buttons, then **Start**. Select is not counted.

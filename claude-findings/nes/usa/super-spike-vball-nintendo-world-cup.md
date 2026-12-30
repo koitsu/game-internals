@@ -6,7 +6,9 @@ Super Spike V'Ball + Nintendo World Cup (USA).nes
 - SHA1: ef1f365b3325037c6f040fb7bcbaa81f95eba105
 - SHA256: fb40baf3ea41b0ed2b65268f367d0a1ceb475a26397a94f9caabf1525e95b109
 
-## Choose the length of a match
+## Secrets
+
+### Choose the length of a match
 
 1. On the first screen (the title with the modes of Nintendo World Cup) hold **Select** on controller 1.
 2. Press **A** 1 to 9 times: that is the number of minutes.
@@ -14,7 +16,7 @@ Super Spike V'Ball + Nintendo World Cup (USA).nes
 
 Not tried yet: this comes from reading the game's code. It works in the single cartridge.
 
-## Hidden choice in the mode menu
+### Hidden choice in the mode menu
 
 1. In the menu GAME MODE put the arrow on **1 PLAYER VS 1 PLAYER**.
 2. Hold exactly **A + B** on controller 2 and press **Up**, **Down** or **Select** on controller 1.
@@ -22,7 +24,7 @@ Not tried yet: this comes from reading the game's code. It works in the single c
 
 Not confirmed: in the single cartridge nothing happened in our tries.
 
-## Track ball entry in the options
+### Track ball entry in the options
 
 By the code a seventh line TRACK BALL appears in the options when **A + B** are held on controller 2.
 

@@ -12,7 +12,9 @@ Platoon (USA).nes
 - SHA1: 87aa1f26ef9ef534a9a655964c9f3297908e26a8
 - SHA256: fe1acf418dc864a56f22e2ba9cd2394bc63717a5b396a64906022388e9f084f4
 
-## Special names
+## Secrets
+
+### Special names
 
 1. Score enough points to enter your name.
 2. Enter one of these and finish with the end mark. **Left** and **Right** change the letter, **B** enters it.
@@ -29,7 +31,7 @@ It is the same in both versions of the game.
 
 Confirmed: tried in the emulator with one version. (The high score was set there by hand.) The other version has the same names in its code.
 
-## Leftover
+### Leftover
 
 A viewer for figures of the developers is still in the game, but it cannot be reached.
 

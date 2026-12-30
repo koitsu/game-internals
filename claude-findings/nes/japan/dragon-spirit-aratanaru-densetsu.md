@@ -6,7 +6,9 @@ Dragon Spirit - Aratanaru Densetsu (Japan).nes
 - SHA1: 7eba1eef2a342f72f435b9a0d923e1389a516b02
 - SHA256: 9df890deed926182791305b131e76e55d22611e431b0c5469a2aa3a1f446d0d5
 
-## Sound test
+## Secrets
+
+### Sound test
 
 A list of the game's music and sounds that you can play (SOUND TEST).
 
@@ -19,7 +21,7 @@ In the sound test, use controller 1: **Right** and **Left** change the number, *
 
 Confirmed: tried in the emulator.
 
-## Stage select
+### Stage select
 
 Start in any of the 9 areas. It is hidden inside the sound test.
 
@@ -30,7 +32,7 @@ Start in any of the 9 areas. It is hidden inside the sound test.
 
 Confirmed: tried in the emulator.
 
-## 20 lives
+### 20 lives
 
 1. Start a new game and play the opening stage. It does not matter if you win or die.
 2. The story text and one more screen follow. On controller 2, hold **A + B** (no other button).

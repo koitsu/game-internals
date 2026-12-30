@@ -6,7 +6,9 @@ Goal!! (Japan).nes
 - SHA1: 058ae40cf9fdca8f013ad4dd1a2a7aec64da4f8c
 - SHA256: d2e11912c7141f3c7e700143143f0e53a3d3fdbafbcfafbbe37bd37c103f4c34
 
-## Music test
+## Secrets
+
+### Music test
 
 A screen with the title MUSIC TEST, where you can play the game's music.
 
@@ -17,7 +19,7 @@ In the music test use controller 1: **Up** and **Down** choose the piece, **A** 
 
 Confirmed: tried in the emulator.
 
-## Harder opponents
+### Harder opponents
 
 1. On controller 1, hold **A + B + Select + Start + Up** (all five).
 2. Keep holding and switch the console on, or press **Reset**. Hold until the first picture appears.

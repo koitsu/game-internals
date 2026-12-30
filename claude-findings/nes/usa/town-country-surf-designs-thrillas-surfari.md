@@ -6,7 +6,9 @@ Town & Country Surf Designs - Thrilla's Surfari (USA).nes
 - SHA1: 109a918df6b44a4aaf022dacef3b2ab5dad64fac
 - SHA256: a1f07446494b040bc907fc28b7611b0331134e3f94a54ed3df8fdbf45f7f05ac
 
-## Skip levels
+## Secrets
+
+### Skip levels
 
 1. On the title screen press **Left, Up, Right, Up, Right, Down, A**. A sound plays.
 2. Start the game.

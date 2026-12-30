@@ -6,7 +6,9 @@ IronSword - Wizards & Warriors II (USA).nes
 - SHA1: dc31ef962d9f727b9c60e97efe92717c7304ae97
 - SHA256: f5f90c7cab4011ca55bf60fef436691bc1d8707be6eff84d64b2661c636afe8f
 
-## 255 lives
+## Secrets
+
+### 255 lives
 
 You need two controllers.
 
@@ -17,7 +19,7 @@ The bar at the bottom of the screen shows no number for so many lives.
 
 Confirmed: tried in the emulator.
 
-## Always win the bonus game in the shop
+### Always win the bonus game in the shop
 
 1. On the title screen hold **Up + Select + B** on controller 1.
 2. Press **Start**.

@@ -6,7 +6,9 @@ DuckTales (USA).nes
 - SHA1: e2004d265e44e851f3c6053314af62a05fc4a595
 - SHA256: 23f395b26644e9fce38b02973f16d8de2a69c358fd7934ec63404acafa1cfeb3
 
-## Come back in from the top when you fall
+## Secrets
+
+### Come back in from the top when you fall
 
 This is probably a leftover of the developers.
 

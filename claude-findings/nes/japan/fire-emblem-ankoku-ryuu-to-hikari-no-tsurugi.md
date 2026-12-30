@@ -6,7 +6,9 @@ Fire Emblem - Ankoku Ryuu to Hikari no Tsurugi (Japan).nes
 - SHA1: dbb7c47ae41fb1a2ad1c7188946233027dc9e29f
 - SHA256: 2a58a10be334f9cc0be0c678b6c1082b0a936de20dc39f528c46d32f3a6a3376
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Finish a chapter and save. The game then asks a question (probably if you want to go on playing). Choose the **second answer**.
 2. The game shows its last message and then waits for you to switch off. Do not switch off.
@@ -20,7 +22,7 @@ Two more things are hidden on this page:
 
 Confirmed: the code, the page, the fights and the ending were seen in the emulator. (The step where the game waits was started by hand. That you get there with the second answer after saving is from the code only.)
 
-## Leftovers that cannot be used
+### Leftovers that cannot be used
 
 The program still has a page to choose any of the 25 chapters, and another code (Up, Down, Right, Left, Left, Right, Select, Up) for a page that deletes the saves. Nothing in the finished game leads to them.
 

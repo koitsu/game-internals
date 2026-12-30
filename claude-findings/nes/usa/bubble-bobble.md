@@ -6,7 +6,9 @@ Bubble Bobble (USA).nes
 - SHA1: b220cb06a7e23c55a982fd75b32554d0bf511b7b
 - SHA256: e34901acf6917495890ef79ddb33e4641ea309a803d777a27a198e8802c9b4a0
 
-## Bring in player 2, or share a life
+## Secrets
+
+### Bring in player 2, or share a life
 
 If one player has no lives and the other has at least 2, a life moves from one to the other. So you can bring player 2 into a game for one player, at the cost of one life.
 
@@ -16,14 +18,14 @@ If one player has no lives and the other has at least 2, a life moves from one t
 
 Confirmed: tried in the emulator.
 
-## Super mode
+### Super mode
 
 1. On the password screen enter **BBAJI**.
 2. The menu says SUPER BUBBLE BOBBLE. The rounds and the ending are different.
 
 Confirmed: tried in the emulator.
 
-## Go to round 112 or any other round
+### Go to round 112 or any other round
 
 1. On the password screen enter **EECFG** and press **Start**. You are in super mode.
 2. Choose 1P CONTINUE or 2P CONTINUE and press **Start**. The number B2 appears; this is round 112.
@@ -33,7 +35,7 @@ The game writes rounds from 100 on with a letter: A0 is 100, B0 is 110.
 
 Confirmed: tried in the emulator. Rounds 1, 50 and 112 were tried with 1P CONTINUE.
 
-## Sound test after the super ending
+### Sound test after the super ending
 
 1. Enter the password **EECFG** and choose 2P CONTINUE (round 112).
 2. Finish the round and beat the boss while **both players still have lives**.

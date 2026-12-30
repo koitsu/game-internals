@@ -6,14 +6,16 @@ Pachio-kun 5 (Japan).nes
 - SHA1: c298f5d3846d47394e274fe66dde497c847b17f5
 - SHA256: 165117767371a68bdea81cd5070783795c40655002d3627a0daf3613a093d8dd
 
-## Switch on the makers' mode
+## Secrets
+
+### Switch on the makers' mode
 
 1. Hold **A on both controllers** and switch the game on. Keep A held for about two seconds. Press nothing else.
 2. On the next screen hold **B + Start on controller 1** and **B on controller 2**, until you leave the screen. A sound plays.
 
 Confirmed: tried in the emulator.
 
-## Win a machine at once (makers' mode)
+### Win a machine at once (makers' mode)
 
 1. Sit down at a machine in a shop and press **A**. The game asks あそびますか? (do you want to play?).
 2. Hold **A + Select + Start** together, and keep them held until the picture changes (about 4 seconds).
@@ -24,7 +26,7 @@ In the small rooms behind some doors of the shops the machines are won without a
 
 Confirmed: tried in the emulator.
 
-## Machine test (makers' mode)
+### Machine test (makers' mode)
 
 1. Sit down at a machine and press **A**. At the question press **A** for はい (yes), let go of A, and at once hold exactly **Select + Down + Left** for about two seconds.
 2. A black page with the name of a machine comes. Choose one of 17 machines with **Up** and **Down**. **Left** and **Right** change a number that belongs to the machine.
@@ -32,7 +34,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## The other customers stand still (makers' mode)
+### The other customers stand still (makers' mode)
 
 1. With the makers' mode on, start a game. After the first scene hold **Select** or **Start** (or both) until you can walk or choose something.
 

@@ -6,7 +6,9 @@ Ikari Warriors II - Victory Road (USA).nes
 - SHA1: 8a4784068b0fff1b27f6b71f7a7902e6032dbdde
 - SHA256: 89e90543ecefb313d43d795c5b46a89158ba613986b82ea8db1199069e4cd4f8
 
-## Continue, or join in
+## Secrets
+
+### Continue, or join in
 
 1. When you are dead, wait until the death scene is over.
 2. Press **A, B, B, A** on your own controller. Let go of each button before the next.

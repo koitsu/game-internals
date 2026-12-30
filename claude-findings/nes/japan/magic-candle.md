@@ -6,7 +6,9 @@ Magic Candle, The (Japan).nes
 - SHA1: c390bf49a18dfb5e4667f2e5a63b849be311f1ec
 - SHA256: 3616c71c80294e911998b9b6e86c69b718e8642563917f12e7e9783b06a5cb55
 
-## Sound test
+## Secrets
+
+### Sound test
 
 You need two controllers, and it helps to have a friend.
 
@@ -17,7 +19,7 @@ You need two controllers, and it helps to have a friend.
 
 Confirmed: tried in the emulator.
 
-## Start in a later part of the game
+### Start in a later part of the game
 
 1. Open and leave the sound test as above. Controller 2 now works as a test controller.
 2. On the title choose START and enter a name.
@@ -34,7 +36,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## 1,000 gold for each press
+### 1,000 gold for each press
 
 1. Open and leave the sound test as above, then start or continue a game.
 2. While you walk around, press **A** on controller 2. You get 1,000 gold.

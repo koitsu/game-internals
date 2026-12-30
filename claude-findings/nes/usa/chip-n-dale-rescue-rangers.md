@@ -6,7 +6,9 @@ Chip 'n Dale - Rescue Rangers (USA).nes
 - SHA1: 8f99e72354ed75469290d3f997cff6c9e393a781
 - SHA256: 8d5e3d9ce20fa0a61b23e93dbc975606803f2d5e7a264514b02b96f832a63181
 
-## Give up a life
+## Secrets
+
+### Give up a life
 
 Useful only when you are stuck.
 

@@ -6,7 +6,9 @@ Ghostbusters II (USA).nes
 - SHA1: 3921d412d5ab7e9f03db6d0279b0d1c7f3334de2
 - SHA256: bea3e8e3843181a79e951cf83dd909ba1f819b2c8b2742743d2ce1eb4e978748
 
-## A leftover without effect
+## Secrets
+
+### A leftover without effect
 
 The program still counts up a number when you hold **Select + Right** and press **A**. The game never uses this number, so nothing happens.
 

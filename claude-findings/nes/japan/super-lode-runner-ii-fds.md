@@ -6,7 +6,9 @@ Super Lode Runner II (Japan) (Disk Writer).fds
 - SHA1: f91495bf76b7e1a6d4ab29c9c1816009d9608f4e
 - SHA256: d7c7e77bdb71dd7795a1cf144748be2a40b50b28617178ae42bbce7d7cdaef78
 
-## Another way to leave the title
+## Secrets
+
+### Another way to leave the title
 
 1. On the title screen, with no other button held, hold **Select + Up + Right**.
 

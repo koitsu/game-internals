@@ -6,7 +6,9 @@ Chitei Tairiku Ordola (Japan).fds
 - SHA1: b0215f6ece2ece69c56cb149ee3946bc4d30d96b
 - SHA256: b0c5dce4fef89a619b2b207da4cbbff201d896575d250f015bc25b8824113959
 
-## Nothing can hit you
+## Secrets
+
+### Nothing can hit you
 
 1. During the game press **Start** for the pause.
 2. Hold **A + B + Select** on controller 1.

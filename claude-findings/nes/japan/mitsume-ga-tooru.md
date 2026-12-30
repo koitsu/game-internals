@@ -6,7 +6,9 @@ Mitsume ga Tooru (Japan).nes
 - SHA1: 935a8f0c6af755f2f06382f94cb2fd02247b2287
 - SHA256: c44e133f212da80394be904533cbaa143ba9af5593c832fa7c428efc90bcf744
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the title screen (EASY / NORMAL) hold **A + B on controller 2** and keep them held.
 2. On controller 1 press **A, A, A, A, B, B, B, B, A, B, A, B, A, B, A, B**.
@@ -14,7 +16,7 @@ Mitsume ga Tooru (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Leftover: a second code
+### Leftover: a second code
 
 There is a second code (controller 2 **A + B** held, controller 1 **A** eight times), probably for the test screens. Nothing in the game reads it, so it cannot be used.
 

@@ -6,7 +6,9 @@ Milon's Secret Castle (USA).nes
 - SHA1: 7eaed2c7971ee529a9f02a1de17e03fc40486a2b
 - SHA256: 3b0d27b90dd9f5015cb1d379a158c26bcab2c61630ecee875db0cbae906c50e6
 
-## Continue
+## Secrets
+
+### Continue
 
 1. After a game over, on the title screen, hold **Left** and press **Start**. Do it before the demo starts.
 2. The game goes on with the items and doors you had.

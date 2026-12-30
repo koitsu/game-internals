@@ -6,7 +6,9 @@ Cobra Command (USA).nes
 - SHA1: 5975f04d8dce0455e458c0e9317e00a4a3e6d692
 - SHA256: 968a5c389ef142ee3862a892112f72eb79d6048c5216be3188c2e93399784956
 
-## 254 continues instead of 3
+## Secrets
+
+### 254 continues instead of 3
 
 1. During the opening, while the helicopter flies in, hold **A + B + Left** on controller 2, and nothing else. Once is enough.
 2. When the title screen comes, press **Start** on controller 1 and play.

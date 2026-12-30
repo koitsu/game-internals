@@ -6,7 +6,9 @@ Silver Surfer (USA).nes
 - SHA1: cb8d631b0e795381351e36a668d608e36165926a
 - SHA256: 381326a9f70f9de6ce050df99ec4f48fb5f5899192207c000b20163c8f652647
 
-## How to enter a password
+## Secrets
+
+### How to enter a password
 
 The password screen is hidden.
 
@@ -15,7 +17,7 @@ The password screen is hidden.
 
 Confirmed: tried in the emulator.
 
-## Cheat passwords
+### Cheat passwords
 
 After a cheat password you are back on the password screen. So you can enter several, one after another. They stay on until Reset.
 
@@ -31,7 +33,7 @@ After a cheat password you are back on the password screen. So you can enter sev
 
 Confirmed in the emulator: all seven are accepted, and the continues and the orb work. Invincibility and the harder games were not played; they come from reading the game's code.
 
-## Stage passwords
+### Stage passwords
 
 The game has six enemies with three parts each. The face of the enemy is at the bottom right of the screen. After the password, press **Start** at ONE PLAYER GAME.
 

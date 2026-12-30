@@ -6,7 +6,9 @@ Jesus - Kyoufu no Bio Monster (Japan).nes
 - SHA1: c1271ddcc6b6b2bae990f2b79ad94ea337456bb4
 - SHA256: f05148c0cc53c0bf9538ec4350007378b51fa6d661b40f39a0efebe300dcce59
 
-## A joke on the password page
+## Secrets
+
+### A joke on the password page
 
 What you get: the password page asks its question in other words. Normally it says あなたの パスワードを おしえてください ("Please tell me your password"). With the trick it says おぬしの かいみょうを かきしるすこと ("Thou shalt write down thy kaimyou"). A kaimyou is the name that a Buddhist gets after death.
 
@@ -17,7 +19,7 @@ Only the words of the question are known to change. Whether passwords work diffe
 
 Confirmed in the emulator.
 
-## Other secrets
+### Other secrets
 
 No other secret button code was found in the parts of the game's code that check the buttons.
 

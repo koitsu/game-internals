@@ -16,7 +16,7 @@ All codes are entered in the menu of a pachinko machine. Sit down at any machine
 
 You must press exactly as often as the text says.
 
-## Balls without holding A
+### Balls without holding A
 
 A 100 coin is stuck in the ball lever, so the balls are shot by themselves.
 
@@ -25,7 +25,7 @@ A 100 coin is stuck in the ball lever, so the balls are shot by themselves.
 
 Confirmed: tried in the emulator.
 
-## Message and jackpot
+### Message and jackpot
 
 1. Go to line 3 and press **Select 12 times**.
 2. Go to line 2 and press **Start 7 times**.
@@ -37,7 +37,7 @@ What the jackpot does depends on the machine: the three reels show 7, 7, 7; or t
 
 Confirmed: the code and the jackpot were tried in the emulator, on one of the three kinds of machine (number 030 in the first parlour).
 
-## Name of the programmer
+### Name of the programmer
 
 1. Go to line 3 and press **Select 12 times**.
 2. Go to line 2 and press **Start 12 times**.

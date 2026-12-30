@@ -6,7 +6,9 @@ Code Name - Viper (USA).nes
 - SHA1: 4c86ae577454b6de9a3fe48acbb7f095c8b82d3b
 - SHA256: 0076f27f059d4de346728ec9df3ee4a0f81d79b3a2e5d71d8ecb62f59ddeeeaf
 
-## Passwords for every level, and a harder game
+## Secrets
+
+### Passwords for every level, and a harder game
 
 The game has 54 passwords, but it shows you only six of them. Difficulty 1 to 3 is the order on the difficulty menu.
 

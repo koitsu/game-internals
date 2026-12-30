@@ -6,7 +6,9 @@ Derby Stallion - Zenkoku Ban (Japan).nes
 - SHA1: 270fffc6fc99a34a93a9ca9c4311d54106fdc591
 - SHA256: 750b4c525c02e84dcfe73520b286f3bfe375f9f6bc01a017990ba58b21a72a6b
 
-## Hidden values of a horse
+## Secrets
+
+### Hidden values of a horse
 
 1. On the ranch screen choose a **young horse** with **A**, so that its page opens. It does not work with mares for breeding or in the training stable.
 2. Press **Select, Left, Up, Left, Up, Right, Up, Start** on controller 1.
@@ -14,7 +16,7 @@ Derby Stallion - Zenkoku Ban (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## A lot of money
+### A lot of money
 
 1. On the ranch screen press **B**. In the menu that opens go **Up** once to the last line (終了, end) and press **A**.
 2. The game says goodbye with a picture of a horse. When the text is complete, press **Select**. The menu TURBO FILE with three lines comes. You do not need a Turbo File.
@@ -24,7 +26,7 @@ You have a very large amount of money, about 330 times as much as at the start. 
 
 Confirmed: tried in the emulator.
 
-## Picture viewer
+### Picture viewer
 
 1. On the title with CONTINUE and NEW GAME hold **B + Right** on controller 2.
 2. Press **A** on controller 1. A page full of small pieces of the game's pictures opens.
@@ -32,7 +34,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## See the ending
+### See the ending
 
 1. On the title screen do nothing and wait for the demo.
 2. Hold **B + Up** on controller 2 when the demo starts. The ending is shown instead.

@@ -6,7 +6,9 @@ Guardian Legend, The (USA).nes
 - SHA1: 9b763c36f0fcfb983083ca7b2fad4550dacd8dcb
 - SHA256: 8f8bde52d3a8f7f7cc66fc33143d291114c17ca5be54e96bc8992a7d36252d61
 
-## Only the shooting stages
+## Secrets
+
+### Only the shooting stages
 
 A special game without the walking parts.
 
@@ -15,7 +17,7 @@ A special game without the walking parts.
 
 Confirmed by the user.
 
-## Sound test
+### Sound test
 
 1. Hold exactly **A + B** when the title screen appears.
 2. The SOUND TEST screen opens:

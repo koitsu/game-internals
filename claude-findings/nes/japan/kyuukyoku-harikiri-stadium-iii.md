@@ -6,7 +6,9 @@ Kyuukyoku Harikiri Stadium III (Japan).nes
 - SHA1: dd1833dd9a2fec664d23a64694723c352aa0213b
 - SHA256: 85b16b31524236eaddcc5c844cd2bec6f0a74c3bdf3bca9ebaa3bdf2379b7eb4
 
-## More money for your own team
+## Secrets
+
+### More money for your own team
 
 When you begin a **new** team of your own, hold **Start + Right** and choose it with **A**. By the code the team starts with about 80,000 instead of 30,000 to spend.
 

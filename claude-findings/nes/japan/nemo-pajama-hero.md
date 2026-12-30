@@ -6,7 +6,9 @@ Pajama Hero - Nemo (Japan).nes
 - SHA1: 15e8b87eca22e9fedd998e7079cdef471061beb3
 - SHA256: fded9ab6e8a83a8a0cf7bebe853b53f7756d0e42bca124a5925ea511a3e052bb
 
-## Dream select
+## Secrets
+
+### Dream select
 
 1. Switch the console on and wait for the first title screen.
 2. Press **Up, Select, Left, Right, A, A, B**. The words DREAM SELECT appear.

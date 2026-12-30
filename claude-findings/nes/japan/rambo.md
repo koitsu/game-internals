@@ -6,14 +6,16 @@ Rambo (Japan).nes
 - SHA1: a9be23bbbdb8d282ecca22d7cb2bfee9c6755b18
 - SHA256: 7b24026b087d6da3989110e17c4e9700449e6b8cd1fcfcd22b2fcfcbb5c5af1e
 
-## Free experience
+## Secrets
+
+### Free experience
 
 1. While you play (not in the pause), press **Down** 100 times. Press nothing else in between.
 2. You hear a sound and get 15 experience points. You can do it again.
 
 Confirmed: tried in the emulator.
 
-## Free medicine
+### Free medicine
 
 1. While you play, roll the **d-pad** around through all four directions, again and again. Do not press A, B, Select or Start.
 2. After 32 full turns (it may need a few more) you hear a sound and get one medicine. You can carry 9 at most. You can do it again.

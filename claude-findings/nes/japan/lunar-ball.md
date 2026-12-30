@@ -6,7 +6,9 @@ Lunar Ball (Japan).nes
 - SHA1: 311d08f220925ca039302c86d47535e78dc2d92a
 - SHA256: 5f65bee3d2c56410987ebf250842f8927b89f6d0091f649fce6bc14a89abf831
 
-## Another song at "game over"
+## Secrets
+
+### Another song at "game over"
 
 1. Switch the console on.
 2. Press **Reset** exactly **10 times**. Do not switch off.

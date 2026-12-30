@@ -6,7 +6,9 @@ Batman Returns (USA).nes
 - SHA1: 76c681a8f09b44337229e3aa66848e4bfa913865
 - SHA256: dc3fe07519d83de4d1a08d798d4493b1cfdbe3648af6cf5109ef20c7b87a74a3
 
-## Cheat passwords
+## Secrets
+
+### Cheat passwords
 
 **\*** stands for the star symbol on the password screen. Do not type the spaces.
 
@@ -31,7 +33,7 @@ These passwords have everything: both cheats, full energy and 3 spare energy bar
 
 Confirmed in the emulator: the first two passwords, `933Z 91 *1*1 21` and the stage select. That enemies really do no damage comes from reading the game's code. The other passwords were only checked with a copy of the game's password check.
 
-## 9 batarangs
+### 9 batarangs
 
 A new game gives you 5; 9 is the most you can have.
 
@@ -41,7 +43,7 @@ A new game gives you 5; 9 is the most you can have.
 
 Confirmed: tried in the emulator with one of the three scenes.
 
-## Watch the ending again
+### Watch the ending again
 
 1. On the last screen of the ending, THE END, hold **A + B + Left** on controller 2. The ending starts again.
 

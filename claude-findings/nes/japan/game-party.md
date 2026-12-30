@@ -6,7 +6,9 @@ Game Party (Japan).nes
 - SHA1: 792ca77433314439795086413dcc311dad794c85
 - SHA256: fab3a7869831c036cc45e9870dc76c176e97ec0c26761a3cb553f8c8ae42525a
 
-## Look around freely
+## Secrets
+
+### Look around freely
 
 You need two controllers.
 

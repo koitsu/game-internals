@@ -6,7 +6,9 @@ Mindseeker (Japan).nes
 - SHA1: 9701830b9827b7fccaa7888452c27fdea43b38ed
 - SHA256: 877719708a73026ecc4c801be740e1464c3dd9202af8aa0186fbb1ceb219202b
 
-## Extra scenes near the end
+## Secrets
+
+### Extra scenes near the end
 
 1. While the title comes in, hold **Select** and tap **Up**, so that the game counts exactly ten presses. It looks only about every fifth picture, so press slowly.
 2. By the code you then see extra pictures with music late in the game. What they show is not known.

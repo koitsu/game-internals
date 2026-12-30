@@ -6,7 +6,9 @@ TwinBee (Japan) (Disk Writer).fds
 - SHA1: ddf7170d3ae63613801ead7c1ce2ed877a55b280
 - SHA256: 074438e1809c92ef78181167704ea63defe99128be67857bd261cff5961aaff3
 
-## Ten lives (one player)
+## Secrets
+
+### Ten lives (one player)
 
 1. On the title choose **1 PLAYER** and press **Start**.
 2. At once hold **A + Up + Right** on controller 1 (and nothing on Down or Left) until the game begins.
@@ -14,7 +16,7 @@ TwinBee (Japan) (Disk Writer).fds
 
 Not tried yet: this comes from reading the game's code. It works in the cartridge version.
 
-## Five lives each (two players)
+### Five lives each (two players)
 
 1. On the title choose **2 PLAYERS** and press **Start**.
 2. While the screen before the first stage is shown, player 2 holds **B** and presses **Up, Right, Down and Left** one after the other, in any order.

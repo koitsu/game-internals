@@ -10,7 +10,7 @@ Bubble Bobble Part 2 (USA).nes
 
 Both codes are for the ball-game bonus stages, which come after rounds 20, 40 and 60. Use controller 1.
 
-## Let a friend play the opponent
+### Let a friend play the opponent
 
 Normally the computer plays the other side.
 
@@ -22,7 +22,7 @@ Do the same again to switch it off. It ends with the bonus stage, so repeat it i
 
 Confirmed: tried in the emulator in the bonus stage after round 20.
 
-## Many balls at once
+### Many balls at once
 
 This works only in the bonus stage after round 60.
 

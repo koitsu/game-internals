@@ -6,13 +6,15 @@ Shin 4 Nin Uchi Mahjong - Yakuman Tengoku (Japan).nes
 - SHA1: 343124037a09358a094fec0c29467d5f855e90dd
 - SHA256: d239c541e4109535de6de33dd1bf1d87bc118e67776c0239cb396bba28b671a5
 
-## The computer plays for you
+## Secrets
+
+### The computer plays for you
 
 Where you choose the opponents, before you have chosen the first, hold exactly **B + Select** or exactly **B + Start**. By the code you now choose a character for your own seat too, and the computer plays it.
 
 Not tried yet: this comes from reading the game's code.
 
-## Clear the records
+### Clear the records
 
 On the screen with your results hold exactly **A + B + Select + Start + Down**. By the code the records are erased.
 

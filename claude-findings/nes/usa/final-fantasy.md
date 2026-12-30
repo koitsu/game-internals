@@ -6,7 +6,9 @@ Final Fantasy (USA).nes
 - SHA1: e8f34d93576048528be4cb736f292edb431083e0
 - SHA256: 2f5d5ff2e22fb31c64d92dc783af443f94340b365595cd6b8d77e8c9b3a54820
 
-## Sliding puzzle on the ship
+## Secrets
+
+### Sliding puzzle on the ship
 
 1. Board the ship and stop it.
 2. Hold **A** and press **B 55 times**.
@@ -17,7 +19,7 @@ If you lose count, open and close the menu and begin again.
 
 Confirmed in the emulator: the puzzle appears. Nobody has solved it there, so the prize comes from reading the game's code.
 
-## Map of the whole world
+### Map of the whole world
 
 1. On the world map hold **B** and press **Select**.
 2. **A** or **B** closes the map.

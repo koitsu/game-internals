@@ -6,7 +6,9 @@ Star Luster (Japan).nes
 - SHA1: bab50a33472f3c7b3f18341a790787e0d559209e
 - SHA256: 481ce7b0a3d3c4ed4cf99e34b5868c57933686897c7a5799515479ab9add3951
 
-## Hidden colour test
+## Secrets
+
+### Hidden colour test
 
 1. Wait until the title has stopped moving.
 2. Press **Select, B, A, Right, Left, Up, Select, B, Down, Right**. A wrong button starts it again.

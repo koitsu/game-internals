@@ -6,7 +6,9 @@ Takahashi Meijin no Bouken-jima (Japan).nes
 - SHA1: 305e90eb8d051ed28677d95d8970c88b7ada5234
 - SHA256: 4bbf30ea40dec2f2cd89ae37140bd6f6475c41ce1ad0bef977744163d35cf6c8
 
-## Continue after game over
+## Secrets
+
+### Continue after game over
 
 1. Go to the end of **area 1, round 1**. There is an invisible egg on the ground, a few steps to the right of the last green moving platform.
 2. **Jump up** at that spot and walk on. If you hit the right place, the egg appears.

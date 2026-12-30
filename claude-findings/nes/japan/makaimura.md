@@ -6,7 +6,9 @@ Makaimura (Japan).nes
 - SHA1: f803298e3a8e8d4abe40aa00985bef0969537e65
 - SHA256: b1ca53bc69a291b52e8c8f38415e118c3b10ac0ebbfb1cd72a408caadcc108e0
 
-## Stage select
+## Secrets
+
+### Stage select
 
 Do this on the title screen:
 
@@ -21,7 +23,7 @@ In step 1 the A button works too.
 
 Confirmed: tried in the emulator.
 
-## Names of the makers after the ending
+### Names of the makers after the ending
 
 1. On the last page of the ending press **A, B, Up, Down, A, B, Left, Right** within about 5 seconds.
 2. An extra page with the names of the makers appears.

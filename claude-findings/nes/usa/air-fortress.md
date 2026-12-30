@@ -6,7 +6,9 @@ Air Fortress (USA).nes
 - SHA1: 9c98e6f75912a65f8cb4dd4fa1c2659184baf08d
 - SHA256: 3bfb11d415aa711798b818530222d6d10dc7d79d149f3be0909a5b1f04fd376b
 
-## Passwords for every fortress and the second quest
+## Secrets
+
+### Passwords for every fortress and the second quest
 
 Choose CONTINUE on the title screen and enter one of these. With **ABE4** you can play the harder second quest without finishing the first.
 
@@ -23,7 +25,7 @@ Choose CONTINUE on the title screen and enter one of these. With **ABE4** you ca
 
 Confirmed: all 15 were tried in the emulator.
 
-## Other secrets
+### Other secrets
 
 No button code was found.
 

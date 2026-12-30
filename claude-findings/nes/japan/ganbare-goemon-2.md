@@ -6,7 +6,9 @@ Ganbare Goemon 2 (Japan).nes
 - SHA1: bd8f39753b0982ae190a77842dfad59f83d1f02b
 - SHA256: 5e241ba9e4472877aadb5a242a92034e0bf682584a506ba264710fcc80020ecc
 
-## A warp that cannot be used
+## Secrets
+
+### A warp that cannot be used
 
 The program has a hidden way through certain doors with **A + B + Up**, but only in the first stage. The doors of this kind are the entrances of the mazes, and there are none in the first stage. So there is no place in the game where the buttons do anything.
 

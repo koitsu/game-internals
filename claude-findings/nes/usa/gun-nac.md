@@ -6,7 +6,9 @@ Gun Nac (USA).nes
 - SHA1: 8f96a9473da779049c5424dc473fed812f58ef8f
 - SHA256: 16fb92ac135f5762d3242004cf0c12cbd55d2034c86bbaa92a28d356f916ef3e
 
-## Control room
+## Secrets
+
+### Control room
 
 1. Hold **A + B** while you switch on or press Reset, until the menu GUN-NAC CONTROL ROOM appears.
 2. **Up** and **Down** choose a line, **Left** and **Right** change it, **Start** begins the game.
@@ -15,13 +17,13 @@ You can choose the difficulty, ricochet of bullets, and whether sprites or speed
 
 Confirmed: tried in the emulator.
 
-## Choose the area
+### Choose the area
 
 In the control room set SOUND TEST to **5**. Now the line AREA can be changed, up to 8.
 
 Confirmed: tried in the emulator.
 
-## Cannot die (NON DEATH)
+### Cannot die (NON DEATH)
 
 1. Watch the opening story without pressing Start.
 2. Hold **A + B** and nothing else before the last page, "RUMOR HAS IT ...", ends (about 65 seconds after switching on). The page "DEATH & NON-DEATH FREE SELECT MODE OK!" follows.
@@ -30,13 +32,13 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Money in the first shop
+### Money in the first shop
 
 In the very first shop hold **Select + Left** while you close the last page of the welcome text with **A** or **B**. You have 10 dollars, even if the shop still shows 0.
 
 Confirmed: tried in the emulator.
 
-## Money turns into bombs
+### Money turns into bombs
 
 In a shop put the cursor on **4.END**, hold **Right** and press **Start**. From now on every 10 dollars you collect become a bomb.
 

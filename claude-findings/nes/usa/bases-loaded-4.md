@@ -6,7 +6,9 @@ Bases Loaded 4 (USA).nes
 - SHA1: fc7149a5350be337a29e0c414b4a15b0e8c4eb6e
 - SHA256: 81063cff8fdeae82e6b20747ea676cf1a5c901c1fc7c54c6e03c6a7042f1f92a
 
-## Music test
+## Secrets
+
+### Music test
 
 1. On the title screen choose PLAY and press **Start**. The menu REGULAR SEASON / EXHIBITION comes.
 2. Hold **A + B** on controller 2 and press **Start** on controller 1. MUSIC TEST opens.

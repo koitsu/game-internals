@@ -6,7 +6,9 @@ Backgammon (Japan).fds
 - SHA1: 00f0eff173d1ba63232e2f1236c69872f5b2a7b9
 - SHA256: bbb3b42bbb159141e2cdb05b28f2a8564f617914b84a2ed1cb87d2f7ae7973ab
 
-## Test mode
+## Secrets
+
+### Test mode
 
 You need two controllers.
 
@@ -22,7 +24,7 @@ Now these work:
 
 Not tried yet: this comes from reading the game's code.
 
-## Names of the makers
+### Names of the makers
 
 In the last part of the ending hold exactly **A + Select + Down + Left** on controller 1 and **A + B + Right** on controller 2.
 

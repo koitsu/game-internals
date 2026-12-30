@@ -6,9 +6,11 @@ Batsu & Terry - Makyou no Tetsujin Race (Japan).nes
 - SHA1: febce83a1561df1ce8e697a5955a826b9b8ff881
 - SHA256: 50044769e392cd59b446ed65118dbc8c2b54b030ce1c010817f2d3b90593aabe
 
+## Secrets
+
 All codes are entered with **controller 2** on the title screen, before you press **Start** on controller 1. Enter them soon after the title appears, because it does not stay for ever. A wrong button means that you have to start that code again. Only one code works at a time: do not press anything else on controller 2 after it.
 
-## Stage select
+### Stage select
 
 1. On controller 2 press **Up, Down, Left, Right, Up, Down, Left, Right**.
 2. Press **A** on controller 2 as many times as the number of stages that you want to skip: once for stage 2, twice for stage 3, up to 7 times.
@@ -18,37 +20,37 @@ More presses go further: 16 to 23 times for the last stages. With 8 to 15 times 
 
 Confirmed: tried in the emulator.
 
-## 99 lives
+### 99 lives
 
 On controller 2: **A, A, B, A, B, B, A, B, B, B, B, B**, then **A + B** together 4 times. Then Start on controller 1.
 
 Confirmed: tried in the emulator.
 
-## More hit points
+### More hit points
 
 On controller 2: **Left** 4 times, **Right** 4 times, **Left** 4 times, **Right** 4 times. Both heroes get 5 hit points instead of 1.
 
 Confirmed: tried in the emulator.
 
-## More power
+### More power
 
 On controller 2: **A, Up, B, Up, A, Down, B, Down, A, Left, B, Left, A, Right, B, Right**. Both heroes start with power 2 instead of 0.
 
 Confirmed: tried in the emulator.
 
-## 99 items
+### 99 items
 
 On controller 2: **Up** 4 times, **Right** 4 times, **Left** 4 times, **Down** 4 times. You have 99 of the item that gives a life at 100.
 
 Confirmed: tried in the emulator.
 
-## 30 seconds more
+### 30 seconds more
 
 On controller 2: **A, Up, Left, Left, B, A, Right, Down, Right, Left, Right, Up, A, Down, A, Up**. You have about 30 seconds more time for each life.
 
 Confirmed: tried in the emulator.
 
-## Go on from the last world
+### Go on from the last world
 
 After a game over hold **A** on controller 1 and press **Start** on the title. You start at the first stage of the world where you were.
 

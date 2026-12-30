@@ -12,7 +12,9 @@ Rambo (USA).nes
 - SHA1: 317182cb853e8599a443f3fed840e99cfa275e73
 - SHA256: 05496335bf125221d0107203eb902bdd53c5cacefb2f56d871baa9dec5049f4b
 
-## 15 experience points
+## Secrets
+
+### 15 experience points
 
 1. During play **tap Down 100 times**. Press nothing else in between.
 2. A sound plays and you get 15 points. Repeat it as often as you like.
@@ -21,7 +23,7 @@ After any other button you must count again from the beginning.
 
 Confirmed: tried in the emulator.
 
-## A medicine bottle
+### A medicine bottle
 
 1. During play press **Up, Right, Down, Left**, one after another, again and again. Tap each one only briefly.
 2. After 16 complete rounds, or more if some did not count, a sound plays and you get one more medicine bottle. You can have up to 9.

@@ -6,7 +6,9 @@ American Football - Touchdown Fever (Japan).nes
 - SHA1: 8b685f821dcdf4951493891f9ca077b78c0e336e
 - SHA256: a258f7d8a90cd655b7c645f9343b6157d194b1a376ff6beb3472535feedd3463
 
-## Sound test after the ending
+## Secrets
+
+### Sound test after the ending
 
 1. Win the championship and watch the whole ending: CONGRATULATIONS, YOU ARE THE CHAMP, the players and the names of the makers.
 2. When the last page has come and nothing moves any more, press on controller 1: **Up, Down, A, B, Left, Right, B, A, Select, Start**.

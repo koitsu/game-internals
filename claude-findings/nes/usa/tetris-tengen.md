@@ -10,7 +10,7 @@ Tetris (USA) (Tengen) (Unl).nes
 
 Press **Start** to pause, enter a code, then press **Start** again. Each player uses their own controller. Press one button at a time. After a wrong button start the code again.
 
-## Go up one level
+### Go up one level
 
 1. In the pause press **Up, Down, Up, Down, Left, Right, B, B, A**.
 
@@ -18,7 +18,7 @@ You can repeat it. The level stops at 17.
 
 Confirmed: tried in the emulator.
 
-## Get a long bar
+### Get a long bar
 
 1. In the pause press **Down, Down, Left, Right, Left, Right, B, A**. The piece that is falling becomes a long bar.
 
@@ -26,7 +26,7 @@ It works once in each level.
 
 Confirmed: tried in the emulator.
 
-## Take back the last piece
+### Take back the last piece
 
 1. In the pause press **Left, Down, Right, Up, Left, Down, Right, B, A**. The piece that landed last comes back at the top.
 

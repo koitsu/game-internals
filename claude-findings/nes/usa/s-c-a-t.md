@@ -6,7 +6,9 @@ S.C.A.T. - Special Cybernetic Attack Team (USA).nes
 - SHA1: 61db0ab351aa8d56f144ae638cade35753d78ce1
 - SHA256: 5676d068aac20f5cd64739bb3ce925e15e5f765d834b40433f659daefb1fc915
 
-## Level select, second character and double energy
+## Secrets
+
+### Level select, second character and double energy
 
 You need two controllers.
 

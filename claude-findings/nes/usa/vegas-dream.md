@@ -6,7 +6,9 @@ Vegas Dream (USA).nes
 - SHA1: 4a0362c56711b6b78cb10ed2a149dbe13cc891eb
 - SHA256: 867a9862dbcc3529c023554a491b392e7efb67fee1ea7d72eb93f3b4e6453e26
 
-## Test screens
+## Secrets
+
+### Test screens
 
 1. Begin a game and go on until the casino screen **GAME SELECT** with the four cards Black Jack, Roulette, Slot machine and Keno.
 2. There press **Up, Down, Right, Left, Up, Down, Right, Left, A, B, A, B, B**. These must be the first buttons you press on this screen. A sound tells you that it worked.

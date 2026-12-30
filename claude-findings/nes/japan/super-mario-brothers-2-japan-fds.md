@@ -6,7 +6,9 @@ Super Mario Bros. 2 (Japan) (En).fds
 - SHA1: 20e50128742162ee47561db9e82b2836399c880c
 - SHA256: ff8afb9ae6b705b4e51dbcb193dcebadf4c049800a71003d3a45052648e52eda
 
-## Worlds A to D
+## Secrets
+
+### Worlds A to D
 
 1. Finish the game 8 times or more. The title shows one star for each time.
 2. When there are 8 stars or more, hold **A** and press **Start** on the title screen.

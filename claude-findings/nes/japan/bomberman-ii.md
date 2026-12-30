@@ -6,7 +6,9 @@ Bomberman II (Japan).nes
 - SHA1: 6e102a48b790130cc6822ce9d8a0f7ad8b85dd72
 - SHA256: 9bc9051b174ec4743df78a3086df6577c55258d705c9c9c451be63152c9badf1
 
-## Special passwords
+## Secrets
+
+### Special passwords
 
 Choose CONTINUE and enter one of these. They are words here; the American version uses other letters for the same passwords.
 

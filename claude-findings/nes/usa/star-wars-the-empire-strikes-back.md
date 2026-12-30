@@ -6,7 +6,9 @@ Star Wars - The Empire Strikes Back (USA).nes
 - SHA1: 3b672a315488d60a9ab44a314668f553e54f436f
 - SHA256: 8ea5cbb22d3d948725dbee2b385026eeb1fc1ec8b8287ec121a4e15b204ade0c
 
-## All powers, and stage skip
+## Secrets
+
+### All powers, and stage skip
 
 1. Press **Start** to pause, then press **Select**.
 2. Within about a second hold **A + B + Select + Start + Right** together.

@@ -6,7 +6,9 @@ Super Lode Runner (Japan).fds
 - SHA1: 780f55a28b47477d3d9cd5b33244089ffce16e37
 - SHA256: 7b6c62bb25677fb9f30822be0899080cd070065b6951c2c2599df568dd337f1c
 
-## Another way to leave the title
+## Secrets
+
+### Another way to leave the title
 
 1. On the title screen, with no other button held, hold **Select + Up + Right**.
 

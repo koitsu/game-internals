@@ -6,7 +6,9 @@ Lost Word of Jenny - Ushinawareta Message (Japan).nes
 - SHA1: d34b1cea8356258e92763dc813508d157199be1c
 - SHA256: 2d4e217ebb4487c470645645f75e82fdad09e3570eb73573fcd7f7f461f2461c
 
-## Start with every item
+## Secrets
+
+### Start with every item
 
 You probably also get all letters of the hidden words.
 

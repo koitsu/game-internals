@@ -6,7 +6,9 @@ Metal Flame - Psy Buster (Japan).nes
 - SHA1: a5966b534821d9f930477f22a791d8b48b6589db
 - SHA256: 091eacff60deda68461345d3d6aefafee6af077cfa59fcf60a2ee4ed560fd437
 
-## Finish the stage at once
+## Secrets
+
+### Finish the stage at once
 
 1. While you sit in the machine, press **Start** for the pause menu.
 2. Choose the third line with **A** or **B**.

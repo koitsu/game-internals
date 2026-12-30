@@ -6,7 +6,9 @@ Legacy of the Wizard (USA).nes
 - SHA1: 2c24924cb03ba86ae891dda4318d1dde0ca90cd9
 - SHA256: 079f648d669966357fe4414a986573eacd7ecadf5c4f289c288427b8c5f491f1
 
-## Help mode
+## Secrets
+
+### Help mode
 
 Your life is filled up again when you die, up to three times. You need two controllers.
 
@@ -16,13 +18,13 @@ Your life is filled up again when you die, up to three times. You need two contr
 
 Confirmed in the emulator: the code starts the help mode, and the three rescues work (they were switched on there by hand). Step 2 comes from reading the game's code.
 
-### More in the help mode
+#### More in the help mode
 
 - **Music:** in the family's house, put the hand on the lower right part of the small picture on the wall and press **A**. Each press plays the next of 16 pieces. Confirmed in the emulator.
 - **Items, gold and keys:** while the rescues are ready, put the hand on the same spot and press **A + B + Left + Right** together, again shared between two controllers. You get 16 of each of 14 items, and as much gold and as many keys as you can carry. Confirmed in the emulator. (The rescues were switched on there by hand.)
 - **Shop:** if you cannot pay for the round crystal, you get one suit of armor instead. Not tried yet: this comes from reading the game's code.
 
-## Leftover
+### Leftover
 
 A code that shows the ending is still in the game, but it cannot be entered with normal NES controllers.
 

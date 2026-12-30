@@ -6,7 +6,9 @@ Ice Hockey (Japan).fds
 - SHA1: 4a72cf239932fc31df56f915cd062c94fa477af1
 - SHA256: 1abc7bb36d86e61efc5f20f7ac68a059da9fabfb3ca4bcfbab629d38cb85d5b5
 
-## No goalkeepers
+## Secrets
+
+### No goalkeepers
 
 You need two controllers. You can use both secrets in the same game.
 
@@ -15,7 +17,7 @@ You need two controllers. You can use both secrets in the same game.
 
 Confirmed in the emulator: the game accepts the code. What it does comes from the American version, which has the same code.
 
-## The puck hardly slows down
+### The puck hardly slows down
 
 1. On the menu after the title screen (the choice of teams) hold **A + B** on both controllers.
 2. Press **Start** on controller 1.

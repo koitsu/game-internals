@@ -12,7 +12,9 @@ Kinnikuman - Muscle Tag Match (Japan).nes
 - SHA1: 9288de5bbef4feff57b92e4828b6e47f283c3b74
 - SHA256: 45485ef750d68f3498c02d2c317e36d80d1e2bde7bc32fbf545cb6d24cbbd0f3
 
-## Choose the round
+## Secrets
+
+### Choose the round
 
 1. On the title screen choose the game for one player (**Select** changes it) and press **Start**.
 2. On the screen where you choose your wrestlers, before you have chosen the last one, hold **B** on controller 1 and **A + B** on controller 2.

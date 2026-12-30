@@ -6,7 +6,9 @@ Gambler Jiko Chuushinha (Japan).nes
 - SHA1: 72c32b36e0a96692bf9a80981e2d9b048ab510a2
 - SHA256: 2b1e0b8b8268e2edfde9c94eb2572f55c9d7c4170d540cda5bb717fc64296571
 
-## Code when choosing the opponents
+## Secrets
+
+### Code when choosing the opponents
 
 1. On the screen where you choose the opponents (first mode) press on **controller 2**: **Up + B, Up, Right + B, Down, Right, Up, A + B, Left**. The two buttons of a pair must go down at the same moment.
 2. A sound tells you that it worked. One of the characters can then probably be chosen again and again.

@@ -6,7 +6,9 @@ Adventures of Lolo (Japan).nes
 - SHA1: 1f375158543ef16b651b177ba606081faccf2b4d
 - SHA256: 200080cd9879ad4accb2ebaaf35851b46ee64e2d0d772c3323af97e021d8e091
 
-## Change the buttons
+## Secrets
+
+### Change the buttons
 
 1. On the password screen enter **CSTM**.
 2. The screen CUSTOMIZE KEY ASSIGNMENT opens.
@@ -15,7 +17,7 @@ Adventures of Lolo (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Four extra rooms
+### Four extra rooms
 
 These rooms are not part of the normal game.
 

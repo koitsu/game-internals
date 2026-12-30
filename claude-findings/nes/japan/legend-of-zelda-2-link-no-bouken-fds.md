@@ -6,7 +6,9 @@ Link no Bouken - The Legend of Zelda 2 (Japan) (Rev 1).fds
 - SHA1: dd9d64c6d1f65572c74737b7bec34138b57f2444
 - SHA256: 7def19fa9ecff2a8de5d59767f4ed93f61d45a6d98418530bab2aa0fa083419e
 
-## Save without dying
+## Secrets
+
+### Save without dying
 
 1. Press **Start** for the pause screen.
 2. Hold exactly **Up + A** on controller 2.

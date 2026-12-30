@@ -6,7 +6,9 @@ Black Bass II, The (Japan).nes
 - SHA1: 7b06b14d6401014f9499a49c9c2e651acbba6a56
 - SHA256: 41987dc4b4cd950c4a423802e889a0058f4cd07d7c0b495de3eb24d4401e19a8
 
-## Secret name MIRUN
+## Secrets
+
+### Secret name MIRUN
 
 1. Enter **MIRUN** as the name of the player. **Down** goes through the letters, **Right** goes to the next letter, **A** ends the name.
 
@@ -14,14 +16,14 @@ The name is accepted.
 
 Confirmed: tried in the emulator.
 
-## Full power throw with Start
+### Full power throw with Start
 
 1. Play with the name MIRUN.
 2. When you throw the line, the power bar goes up and down. Normally you press **A** at the right moment. Press **Start** instead: the throw has full power at once.
 
 Confirmed: tried in the emulator.
 
-## See how close the line is to breaking
+### See how close the line is to breaking
 
 1. Play with the name MIRUN and hook a fish.
 2. The number on the screen now shows the strain on the line, from 0.0 to 12.7. At **10.0** comes the warning sound; above 12.7 the line breaks. Holding **A** (pull in) raises it. Give line with **B**, or let go, before that.
@@ -31,7 +33,7 @@ Before a fish bites, the number shows how attractive you move the lure (0.0 to 1
 
 Confirmed: tried in the emulator. The warning and the number before the bite come from reading the game's code.
 
-## Only black bass in open water
+### Only black bass in open water
 
 1. Play with the name MIRUN and throw your line in open water, away from the special spots.
 

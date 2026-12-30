@@ -6,7 +6,9 @@ FC Genjin - Freakthoropus Computerus (Japan).nes
 - SHA1: 5adf44b56654c7557574170a7ac1d12972de5c38
 - SHA256: 8bca105727c46896a52659009f254c1789c28b8985c923c31f1f2e6a79a472f6
 
-## Stage select and sound test
+## Secrets
+
+### Stage select and sound test
 
 1. Wait until the title screen says PUSH START BUTTON.
 2. Hold **A + B + Select + Down + Left** and press **Start**. A screen with ROUND opens.

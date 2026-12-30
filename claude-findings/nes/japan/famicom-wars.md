@@ -6,7 +6,9 @@ Famicom Wars (Japan).nes
 - SHA1: 38d05f876e6873f0d1aeaa8a1d5e211dc99a4de7
 - SHA256: 4d7f0449361fd8a0f3337a2e70de76445a75326316e2702126de89927bdef3e6
 
-## Erase the saved game
+## Secrets
+
+### Erase the saved game
 
 Careful: your saved game is gone afterwards.
 

@@ -6,14 +6,16 @@ Wacky Races (USA).nes
 - SHA1: b784f3f000574172ea78ed0ca5bcf18490cd7e3b
 - SHA256: dd1315c9f21f8c25ff46e7a1d6ad00ad097a35d46eacd6f144847044c7faabc9
 
-## Start at the boss
+## Secrets
+
+### Start at the boss
 
 1. On the title screen press **A, B, Right, Left, Right, Left, Down, Down, Up**.
 2. Start the game. Instead of the stage you chose, you are in a cave, right at a boss.
 
 Confirmed: tried in the emulator with A (HIP HOP) and B (SPLISH SPLASH). Both begin in the same cave. C (GO GO AMERICA) was not seen.
 
-## Second jump in the air
+### Second jump in the air
 
 1. During play press **Start** to pause.
 2. Press **Up, A, B, Right, Down, Left**.

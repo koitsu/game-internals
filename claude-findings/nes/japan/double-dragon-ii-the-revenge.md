@@ -6,7 +6,9 @@ Double Dragon II - The Revenge (Japan).nes
 - SHA1: ee6ff5ce0a261bcc6d270e45454c4bd3392c94ff
 - SHA256: d3013965310369b12181a2b824fd32b9cdab4fba2aefe31ad870be6681075219
 
-## Continue after Game Over
+## Secrets
+
+### Continue after Game Over
 
 You need no code in this version.
 

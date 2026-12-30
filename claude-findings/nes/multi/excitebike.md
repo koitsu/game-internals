@@ -10,13 +10,13 @@ Excitebike (Japan, USA) (En).nes
 
 No secret button code was found. The parts of the game's code that check the buttons were read, but the game was not run to look for more.
 
-## Keep your own track and the best times
+### Keep your own track and the best times
 
 Pressing **Reset** does not lose the track you designed or the best times. Switching the power off does.
 
 Confirmed in the emulator, with test values that were set by hand.
 
-## Save and load a track
+### Save and load a track
 
 SAVE and LOAD in the menu of the design mode really work, but they need the cassette recorder of the Famicom.
 

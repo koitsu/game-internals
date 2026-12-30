@@ -6,7 +6,9 @@ Final Mission (Japan).nes
 - SHA1: 48dbedecd54a57c1b4d067181da972b49b5b799e
 - SHA256: 02cc8158e038a8d5740d4e829177f289e64261f7a239f2d51ba24c991f74fb81
 
-## Start at a later level, at the ending, or with more life
+## Secrets
+
+### Start at a later level, at the ending, or with more life
 
 1. When a game starts, hold **A + B** on controller 2.
 2. At the same time hold exactly one of these on controller 1:

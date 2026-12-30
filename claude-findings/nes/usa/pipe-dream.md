@@ -6,7 +6,9 @@ Pipe Dream (USA).nes
 - SHA1: d021411612b1c3dbd59a7e02416fc5d519a89674
 - SHA256: ceabbfe6bec2db032d376bdf081c9daa176181fefa7ca8f3fdd1820e1be79f2c
 
-## Pass every level, and stop the flooz
+## Secrets
+
+### Pass every level, and stop the flooz
 
 1. During play press **Start** to pause, and **keep holding Start**.
 2. Still holding it, press **A, B, B, A**.
@@ -22,7 +24,7 @@ It stays on for the next levels, and even after Reset, until you switch off. If 
 
 Confirmed: tried in the emulator. (The exception for the third game type comes from reading the game's code.)
 
-## Give up the game
+### Give up the game
 
 1. Press **A + B + Select** together.
 

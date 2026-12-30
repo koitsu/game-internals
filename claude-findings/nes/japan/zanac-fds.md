@@ -6,7 +6,9 @@ Zanac (Japan).fds
 - SHA1: 4409175d876a28bcb8afa857d7e97453df20a8b4
 - SHA256: 585c3220e2b0b3d6bf78ae56eab8b78698a2340806f0c4b9d130d569985ddb47
 
-## Continue
+## Secrets
+
+### Continue
 
 1. On the title hold **Select** and press **Start**. Keep both held for a moment.
 2. You begin in the area where you lost the last game, up to area 10.
@@ -16,7 +18,7 @@ At GAME OVER you can also do this at once, without the title: hold **Select** an
 
 Confirmed: tried in the emulator.
 
-## Extra line in the ending
+### Extra line in the ending
 
 1. Finish the game and wait until the names of the makers are over. It takes almost three minutes from the start of the ending. The little star then leaves its place and flies around the screen.
 2. Hold **A + B on both controllers** until the star has written one more line: SEE YOU AGAIN, IN GUARDIC.

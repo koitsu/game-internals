@@ -6,7 +6,9 @@ Ikari III (Japan).nes
 - SHA1: fe5c6e7a554d201b4ea35720437927123078c62e
 - SHA256: 76aa4a5d88d8adefb25ff95684890865fc89d85d2b1e1b73c17085defed22c43
 
-## Join a one-player game, or come back after your last life
+## Secrets
+
+### Join a one-player game, or come back after your last life
 
 1. One player must be playing.
 2. The other player holds **A + Up + Right** on their own controller, and nothing else.

@@ -6,7 +6,9 @@ Journey to Silius (USA).nes
 - SHA1: 90b34471e1cf8547060e926ed6e56a704769c23f
 - SHA256: 12f5c5e413a2aa5bff75b5077e4477497d7e49aa432560c2e8c3fd3cc71910cc
 
-## Sound test and up to 9 continues
+## Secrets
+
+### Sound test and up to 9 continues
 
 1. When the title picture is complete, press **B exactly 33 times**.
 2. Press **Start**. A hidden menu opens. **Select** goes to the next line:

@@ -6,7 +6,9 @@ Dragon Quest II - Akuryou no Kamigami (Japan).nes
 - SHA1: aed5ea59ceb93d0bc7ef6acdaa0a223145e3f81f
 - SHA256: e646a9e682468f4fd5a33979a917fd7f60864f7b5cc6ad2f4e751b1127f35254
 
-## Choose the names of your two companions
+## Secrets
+
+### Choose the names of your two companions
 
 Normally the game chooses the names of the prince of Samaltoria and the princess of Moonbrooke. With this trick you can type them yourself.
 

@@ -6,7 +6,9 @@ Mega Man 2 (USA).nes
 - SHA1: 54d53b46b961ba8b80ef57309bb0d78995d740a2
 - SHA256: 9f5fa21062933e89c4f923d7755b6df185b054e84d9b5a6ef54216ac4dd67070
 
-## Birds instead of stars
+## Secrets
+
+### Birds instead of stars
 
 This changes only the picture.
 

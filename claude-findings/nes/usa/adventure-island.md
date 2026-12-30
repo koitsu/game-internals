@@ -6,7 +6,9 @@ Adventure Island (USA).nes
 - SHA1: ac34732d64566947891cd1ece23216db32a06eae
 - SHA256: f4083971fb7341ba6560fdd8ef588bd6e2ad450a8694a563cec099a5d306d42e
 
-## Continue after Game Over
+## Secrets
+
+### Continue after Game Over
 
 You first have to find a hidden egg. After that you can continue as often as you like, until you press Reset or switch off.
 

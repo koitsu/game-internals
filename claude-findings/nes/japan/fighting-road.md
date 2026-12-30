@@ -6,7 +6,9 @@ Fighting Road (Japan).nes
 - SHA1: eb799a1c0451f2030c0229cbe919505e46c6cbaf
 - SHA256: 50aeb2a28992d5dceb83aa72f922875773f678fd82cc32964437b3ef2c2396c5
 
-## Test mode
+## Secrets
+
+### Test mode
 
 A screen of the makers: FIGHTING ROAD TEST MODE BY SADAMOTO. You can play the music and look at the figures of the players and enemies.
 

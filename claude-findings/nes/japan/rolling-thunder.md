@@ -6,14 +6,16 @@ Rolling Thunder (Japan).nes
 - SHA1: d1b8e05ee531c501fc747cfaac1d109812c530f5
 - SHA256: 092becd2fb490dcda4406b9c65446623ba581fac37d141e2449ef30d4182886c
 
-## 5 continues instead of 3
+## Secrets
+
+### 5 continues instead of 3
 
 1. On the title screen hold **Up + B** on controller 1 and **Up + A** on controller 2.
 2. Press **Start**.
 
 Confirmed: tried in the emulator.
 
-## Stage passwords
+### Stage passwords
 
 The 20 passwords are the same as in the Tengen version. You find them in [rolling-thunder-tengen.md](../usa/rolling-thunder-tengen.md).
 

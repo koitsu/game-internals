@@ -10,7 +10,7 @@ Aa Yakyuu Jinsei Icchokusen (Japan).nes
 
 No secret button code was found. The parts of the game's code that check the buttons were read, but the game was not run to look for more.
 
-## See the next demo scene
+### See the next demo scene
 
 This is only a small oddity of how the game starts, not a real secret.
 

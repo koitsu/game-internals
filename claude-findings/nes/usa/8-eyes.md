@@ -6,7 +6,9 @@
 - SHA1: 5ebc28b21fd57f54bf3f663aaa2b6f170a790184
 - SHA256: 758258b780b75ee9bc69baa4aaaf7e8b468c5f248075eaf2c38361465e57d93c
 
-## Play a harder game
+## Secrets
+
+### Play a harder game
 
 Enter one of these words on the password screen. Both start a new game:
 
@@ -19,7 +21,7 @@ These are the second and the third round of the game, which you normally reach b
 
 Confirmed in the emulator: the passwords and the texts. How hard the enemies are comes from reading the game's code.
 
-## Stay in the harder game after Reset
+### Stay in the harder game after Reset
 
 1. After one of these passwords (or after finishing the game) press **Reset** once.
 2. The menu still says "Special stage." or "Final stage.", and START begins a new game there.
@@ -28,7 +30,7 @@ To go back to the normal game, switch the console off or enter a normal password
 
 Confirmed: tried in the emulator.
 
-## Good to know
+### Good to know
 
 - **Up + B** sends out the falcon, **Down + B** calls it back. With two players, player 2 does this on controller 2.
 - On the password screen hold **A** and press **Up** or **Down** to change the letters faster.

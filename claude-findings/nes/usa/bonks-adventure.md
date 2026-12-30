@@ -6,7 +6,9 @@ Bonk's Adventure (USA).nes
 - SHA1: 53fc27361a7994b2abde7382f38297d04318cabc
 - SHA256: 2f10f75ac5ea2a660e95ce24f5a0de50acc652794ded9623204589edbf04af1f
 
-## Stage select and sound test
+## Secrets
+
+### Stage select and sound test
 
 1. Wait on the title screen until its animation has finished.
 2. Hold **A + B + Select + Down + Left** on controller 1.

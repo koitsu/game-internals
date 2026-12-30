@@ -6,7 +6,9 @@ Morita Shougi (Japan).nes
 - SHA1: 9cba3f9e5077c5216cefb57ac0915058683d0fd7
 - SHA256: 364b687c0e7c82758b959680d0820fb8da61f0331c4f079d9d3ac82194754f3a
 
-## Erase the saved game
+## Secrets
+
+### Erase the saved game
 
 Careful: this deletes a saved game.
 

@@ -6,7 +6,9 @@ Taiyou no Shinden (Japan).nes
 - SHA1: 19a3d849a54f3ef3844832ede7b639f86159106f
 - SHA256: 75777ae2d8a47465be209d2675d0a253d51a30fe5a0742b449b3360a76427112
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Hold **A** and **B** together, and no other button.
 2. Switch the game on or press Reset, and keep holding until SOUND TEST appears.
@@ -14,7 +16,7 @@ Taiyou no Shinden (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Play with the last picture
+### Play with the last picture
 
 After the ending the picture of a man and a woman with green hair stays on the screen, with a KEY WORD under it. **Left, Up, Down, Right** and **Select** each change their eyes or mouths.
 

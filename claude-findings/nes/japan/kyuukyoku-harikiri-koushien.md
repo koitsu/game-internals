@@ -6,7 +6,9 @@ Kyuukyoku Harikiri Koushien (Japan).nes
 - SHA1: 67b735dd222da2286671d4d418dee2c6e0933ab7
 - SHA256: 4b044adb00d0a0635d1fd26ff9d0374d9e323b1eee417734ef21e8a20242b9f3
 
-## Second settings page
+## Secrets
+
+### Second settings page
 
 The settings screen has a second page with SOUND SELECT, STADIUM WATCH, CURSOR SELECT and DIRECTOR.
 

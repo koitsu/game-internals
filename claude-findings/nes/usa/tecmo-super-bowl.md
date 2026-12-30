@@ -6,14 +6,16 @@ Tecmo Super Bowl (USA).nes
 - SHA1: 0f0284970cffc719c9993a9303e72077c0f8513a
 - SHA256: ddb5fb280e0887bf57744ac76bae60d44ce6b7ce381b18a183a751bbeca84036
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen hold **B** and **Left** together, and no other button. SOUND MODE opens.
 2. **Up** and **Down** change the number, **A** plays, **B** stops, **Start** goes back.
 
 Confirmed: tried in the emulator.
 
-## Freeze and slow motion
+### Freeze and slow motion
 
 1. On the very first screen after you switch on (TECMO PRESENTS), wait until the picture is there and then press **Down** exactly 7 times.
 2. Then press **A, B, Select** or **Start** to go on.

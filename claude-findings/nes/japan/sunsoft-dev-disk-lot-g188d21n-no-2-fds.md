@@ -6,7 +6,9 @@ Sunsoft Dev Disk Lot - 'G188D21N' no. 2 (Japan).fds
 - SHA1: bd3f6b7176f0378cca0c6905b58aff3b831a4db0
 - SHA256: f7a60b98ad790a95dcc399349592a916046d74efb2710d7da95653a89c23c4d7
 
-## Start again
+## Secrets
+
+### Start again
 
 **Select + Right** starts the program on the disk again, like Reset.
 

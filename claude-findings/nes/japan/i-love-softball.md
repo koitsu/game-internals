@@ -6,7 +6,9 @@ I Love Softball (Japan).nes
 - SHA1: 6a3f54e6ec1355675516bc105a828c5f94d463db
 - SHA256: 4818cac4b73b037b8ba9058a1b1ae2759d621e17dbb10c664cec7e993b0b4062
 
-## Other pictures of the players
+## Secrets
+
+### Other pictures of the players
 
 You need two controllers.
 

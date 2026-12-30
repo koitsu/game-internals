@@ -6,7 +6,9 @@
 - SHA1: a6e7be3bff296d0028597cba0510ef9690b3cab6
 - SHA256: 1dafe2652523b8fcd37905da701dcf05f7bc36f466b33da1a2e13bff958d87d9
 
-## Sound test on the pause screen
+## Secrets
+
+### Sound test on the pause screen
 
 1. Play a stage and press **Start**. The pause screen with your weapons and the word PAUSE! comes.
 2. Press **Right** or **Left** on **controller 2**. The number in front of PAUSE! changes (0 to 31).

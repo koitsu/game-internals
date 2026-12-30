@@ -6,7 +6,9 @@ Nobunaga's Ambition II (USA).nes
 - SHA1: 3164269421337a28b7713aa33fe31f8664948e24
 - SHA256: 1497c5f4524964d2a068ce71718b89bc181b0ffc6e05aa8c9187c6b08eef6651
 
-## Music test
+## Secrets
+
+### Music test
 
 1. Let the opening run without pressing anything, until the daimyo are introduced one after the other.
 2. Press **Select**. PUSH START BUTTON appears.

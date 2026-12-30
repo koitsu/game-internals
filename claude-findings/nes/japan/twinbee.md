@@ -6,7 +6,9 @@ TwinBee (Japan).nes
 - SHA1: 632b2fcc7d4d0d0373c5a15b2cb26c8144945a17
 - SHA256: 5d4c77ed8525b4c9005d7dde8ed346c8fa664c42b503da4a06867744237f275e
 
-## Ten lives (one player)
+## Secrets
+
+### Ten lives (one player)
 
 1. On the title choose **1 PLAYER** and press **Start**.
 2. At once hold **A + Up + Right** on controller 1 (and nothing on Down or Left) until the game begins.
@@ -14,7 +16,7 @@ TwinBee (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Five lives each (two players)
+### Five lives each (two players)
 
 1. On the title choose **2 PLAYERS** and press **Start**.
 2. While the screen before the first stage is shown, player 2 holds **B** and presses **Up, Right, Down and Left** one after the other, in any order.

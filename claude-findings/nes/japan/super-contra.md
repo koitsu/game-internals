@@ -6,7 +6,9 @@ Super Contra (Japan).nes
 - SHA1: 92fbbb836cc34ce16b80641b78d3a1254561cc48
 - SHA256: ac29ca3a5d5d7347f79e774813834df3e9826fd5b4fd0cbf4bfee6ca17493757
 
-## 30 lives
+## Secrets
+
+### 30 lives
 
 1. On the title screen press **Right, Left, Down, Up, A, B**.
 2. Press **Start**.

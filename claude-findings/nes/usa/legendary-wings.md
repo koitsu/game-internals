@@ -6,14 +6,16 @@ Legendary Wings (USA).nes
 - SHA1: a87cc03208de69a69d67c59a8b1926e03b3fd598
 - SHA256: 417576acd75aa2768e3a3bf45e9c6afefeda8ac3d4060b4a7e911e84bfab811b
 
-## Pause without the status screen
+## Secrets
+
+### Pause without the status screen
 
 1. During play hold **Select** and press **Start**.
 2. The game pauses, but the picture stays. With Start alone another screen covers it.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 Endless lives and a stage select of the developers are still in the game, but they do not work any more. Tried in the emulator: A + B + Up on controller 2 with Start on the title screen has no effect.
 

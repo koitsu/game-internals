@@ -6,7 +6,9 @@ Trojan (USA).nes
 - SHA1: 365c47b2b057691ce341c3d3259a4426980e1e2f
 - SHA256: 5c5bafb93051609c0ad56c5903c60c139c51e227517b8117ffdf68787004327a
 
-## Continue
+## Secrets
+
+### Continue
 
 1. After a game over, on the title screen, hold **Up** and press **Start**.
 2. The game begins at the stage where you died. Score and lives start over.

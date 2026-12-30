@@ -6,7 +6,9 @@ Dig Dug II - Trouble in Paradise (USA).nes
 - SHA1: 496ac44c6e58965f83583b748ee65783b3918915
 - SHA256: dcd720295e5b597204b3913171d5df6a0f0243c8faf199dd57228f4e71879b54
 
-## Choose any round
+## Secrets
+
+### Choose any round
 
 1. Go to the menu 1 PLAYER / 2 PLAYERS.
 2. Press **A + Select + Start** together, all in exactly the same moment. Holding A first does not work. Try again if the game just starts.
@@ -15,7 +17,7 @@ Dig Dug II - Trouble in Paradise (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Lives never run out
+### Lives never run out
 
 1. Start at **round 15** with the code above.
 2. Score exactly **200** points with player 1.

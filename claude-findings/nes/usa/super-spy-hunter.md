@@ -6,7 +6,9 @@ Super Spy Hunter (USA).nes
 - SHA1: e1408b9f814bceeb3cd12c9df3e7bd2d47adaaab
 - SHA256: f01d6e59d07b5426965d79eb6dc356c3b2ce3f0d6ec7319a1431dd219f99e265
 
-## Full power
+## Secrets
+
+### Full power
 
 1. During play press **Up, Up, B, Right, Right, B, Down, B, Down, B, Left, Left, A**.
 2. Your weapon goes to its best level. You also get some extras, most likely full armor.

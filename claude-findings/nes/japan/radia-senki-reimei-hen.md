@@ -6,7 +6,9 @@ Radia Senki - Reimei Hen (Japan).nes
 - SHA1: 1840ac43b904439b8011152597bfb339ac678274
 - SHA256: 401072e2bfbe45f89885f307da52861006ee23c1eaa996cde9fe592dc4ef034a
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title with START / CONTINUE hold **B** and press **Start**.
 2. SOUND 00 appears. **Up / Right** go on, **Down / Left** go back, **A** plays, **B** stops, **Start** leaves.

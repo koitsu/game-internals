@@ -6,7 +6,9 @@ Dr. Chaos (USA).nes
 - SHA1: 4d21723483633164647158fb45068b88d3f7c8d0
 - SHA256: 8bd25fec2fc8c85f85afcd4f4022545e9060551c08b9a16213bc4df0d5c5d01f
 
-## See the password at any time
+## Secrets
+
+### See the password at any time
 
 1. Press **Start** to pause.
 2. Press **A** or **B**. The password is shown. **A** or **B** goes back.

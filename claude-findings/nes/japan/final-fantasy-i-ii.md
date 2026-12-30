@@ -6,11 +6,13 @@ Final Fantasy I, II (Japan).nes
 - SHA1: 87df20f36225b2b55e8931db8392d768049dd666
 - SHA256: 3a160fe08c56c73eb4d4c1222b41dba431d0ddb543dc3654d62b8b5293f07838
 
+## Secrets
+
 The cartridge holds both games.
 
-## Final Fantasy I
+### Final Fantasy I
 
-### Sliding puzzle on the ship
+#### Sliding puzzle on the ship
 
 1. Board the ship and stop it.
 2. Hold **A** and press **B 55 times**.
@@ -21,16 +23,16 @@ If you lose count, open and close the menu and begin again.
 
 Not tried yet in this version: the same code is in the game, and it works in the American version.
 
-### Map of the whole world
+#### Map of the whole world
 
 1. On the world map hold **B** and press **Select**.
 2. **A** or **B** closes the map.
 
 Not tried yet in this version: the same code is in the game, and it works in the American version.
 
-## Final Fantasy II
+### Final Fantasy II
 
-### Faster airship
+#### Faster airship
 
 1. Board the airship and press **B 31 times** without opening the menu.
 2. Take a step. From now on the airship can fly at double speed.
@@ -38,7 +40,7 @@ Not tried yet in this version: the same code is in the game, and it works in the
 
 Not tried yet: this comes from reading the game's code.
 
-### Map
+#### Map
 
 Hold **B** and press **Select** on the world map. You need the right item for it.
 

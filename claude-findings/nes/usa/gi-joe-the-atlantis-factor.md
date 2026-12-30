@@ -6,7 +6,9 @@ G.I. Joe - The Atlantis Factor (USA).nes
 - SHA1: f1e511789b5a9dc039bd79b853307432e68de5b0
 - SHA256: 6a94c5741edc51ee199ca24c4f11768409784978c64d13d2ec4a9375d63274dc
 
-## A test button that is switched off
+## Secrets
+
+### A test button that is switched off
 
 The program still has a button combination of the makers: **Select + Left** finishes the area. It was meant for the game itself, not for the password screen, and is switched off in the cartridge.
 

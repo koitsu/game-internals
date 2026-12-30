@@ -6,7 +6,9 @@ Battletoads (USA).nes
 - SHA1: b5e4af9df63361498ed54a4e71bfe01e8d1a1481
 - SHA256: 2cc2a9afae9b9e875f0fd2f36affb615d81ce4301dbf530336fc23add999e63d
 
-## 5 lives instead of 3
+## Secrets
+
+### 5 lives instead of 3
 
 1. On the title screen hold **Down + A + B**, and nothing else.
 2. Press **Start** while you hold them. A different sound tells you that it worked.

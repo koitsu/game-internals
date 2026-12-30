@@ -6,7 +6,9 @@ Mad City (Japan).nes
 - SHA1: 852cc8fa0f16c1945a706200486631f359648791
 - SHA256: 9cd1e3cf7955771637ff2e5040fbca6dd8646fcfb1814d7dcc2b1b8de845de71
 
-## A funny ending in Osaka dialect
+## Secrets
+
+### A funny ending in Osaka dialect
 
 1. Finish the game for the first time (not in a second round), and catch Annabelle in time (see below).
 2. Hold exactly **Up + Select** when the ending begins, before the text comes. Keep them held until the text starts.
@@ -15,7 +17,7 @@ Billy asks「なあ きす して ええやろ」 ("Come on, a kiss is all right
 
 Confirmed: tried in the emulator.
 
-## The sad ending
+### The sad ending
 
 1. In the last boss scene, let Annabelle fall: do not go to her.
 2. After about 8 and a half seconds it is too late.

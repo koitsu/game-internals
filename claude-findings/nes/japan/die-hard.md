@@ -6,7 +6,9 @@ Die Hard (Japan).nes
 - SHA1: 4c702126025f2fb733e067b246824154c7615731
 - SHA256: cc3c30e9317bbe3cd9dc749b1253ed5b2a63c99b58b19653de78cf37e95574b0
 
-## Continue after GAME OVER
+## Secrets
+
+### Continue after GAME OVER
 
 You can go on after you lose, with full life. You can do this two times in one game.
 
@@ -20,7 +22,7 @@ It does not work when six or more of the locks have been opened.
 
 Not tried yet in this version: this comes from reading the game's code, which is the same here as in the American version. There it works.
 
-## Look at the story pictures
+### Look at the story pictures
 
 The game shows its story pictures one after another before it starts.
 
@@ -32,7 +34,7 @@ After the pictures the game starts as usual.
 
 Confirmed in the emulator.
 
-## Make the clock run fast
+### Make the clock run fast
 
 The locks of the vault open much faster while you hold the buttons. This only makes the game harder.
 

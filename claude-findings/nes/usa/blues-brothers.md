@@ -6,7 +6,9 @@ Blues Brothers, The (USA).nes
 - SHA1: 4b5835a98735a2d2233aa9be5b1c85e21b940c80
 - SHA256: 5acf36686c8800821a19aa9a9b24f265b4a76e9ce2a4e09660e3e1bdc8773507
 
-## Stage skip
+## Secrets
+
+### Stage skip
 
 You need both controllers.
 

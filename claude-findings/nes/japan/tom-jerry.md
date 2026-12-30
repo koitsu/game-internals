@@ -6,7 +6,9 @@ Tom & Jerry (Japan).nes
 - SHA1: 6ffcc1a465600f07cff9b6199829108a9aa9381f
 - SHA256: 7cda65ee1e42c2aeb143c6c79701e983417dd9f7198e0c9875eda29bbe6eaa0a
 
-## Endless lives
+## Secrets
+
+### Endless lives
 
 1. On the title screen press **Right, Right, Up, Left, Up, Right, Down, B, A, Select**. A sound plays.
 2. Press **Start** and play. In the game **99** stands in place of the number of lives, and you never lose one.

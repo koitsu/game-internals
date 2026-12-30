@@ -6,7 +6,9 @@ Orb-3D (USA).nes
 - SHA1: e9b41a4c4837d10b5fddaa484a25ce1aad8e95ab
 - SHA256: 4789fb2647a9595554aa3a7bbb248f9fdaea6d081f87c76847a758a230b30a21
 
-## An easier game
+## Secrets
+
+### An easier game
 
 1. In the opening wait for the page with the story ("An evil wizard, known as Krohn ...").
 2. Press **A, B, Left, B, A, Right**, then **Start**.

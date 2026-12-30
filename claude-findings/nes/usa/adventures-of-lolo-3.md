@@ -10,7 +10,7 @@ Adventures of Lolo 3 (USA).nes
 
 All secrets are passwords for the password screen. They have 16 characters. The spaces below are only there to make them easier to read; do not type them. **\*** stands for the heart and **+** for the cross on the keyboard of the password screen.
 
-## Small scenes with the characters
+### Small scenes with the characters
 
 A character moves around the password window for a few seconds. Then you can enter a password again.
 
@@ -30,7 +30,7 @@ A character moves around the password window for a few seconds. Then you can ent
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 - **Music:** enter the number (00 to 23), then `00 LOLO 3BGM TEST`. For example `0500 LOLO 3BGM TEST` plays music number 5.
 - **Sound effects:** enter the number (00 to 48), then `00 LOLO 3FGM TEST`. For example `4800 LOLO 3FGM TEST` plays effect number 48.

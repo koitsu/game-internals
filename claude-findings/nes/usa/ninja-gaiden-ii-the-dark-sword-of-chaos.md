@@ -6,7 +6,9 @@ Ninja Gaiden II - The Dark Sword of Chaos (USA).nes
 - SHA1: 269478947a5bc518551ab5d7b4687653006e243c
 - SHA256: 9b7ebd1d6fd2a162a3f73eb2ddee5920e7eaa20343bcf9dd5cedee7687d935a0
 
-## Three sound tests
+## Secrets
+
+### Three sound tests
 
 1. On the title screen hold **A + B + Select + Up + Left**, and nothing else.
 2. Press **Start**.
@@ -23,7 +25,7 @@ In all of them **Right** and **Left** choose, **B** plays and **Start** goes bac
 
 Confirmed: tried in the emulator. (For the second and third, the number of times was set there by hand.)
 
-## Leftover
+### Leftover
 
 A stage select of the developers is still in the game, but it cannot be reached.
 

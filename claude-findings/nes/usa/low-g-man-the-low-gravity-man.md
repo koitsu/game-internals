@@ -6,14 +6,16 @@ Low G Man - The Low Gravity Man (USA).nes
 - SHA1: 5cad227f8ec5b3b7467fd08c9dcc6ec3afc92c44
 - SHA256: 17fce06c21788fd602eb295b46a12d370316200508ec1c0e9ee196d382ebf6ee
 
-## How to enter a password
+## Secrets
+
+### How to enter a password
 
 1. On the title screen choose PASSWORD.
 2. **Left** and **Right** turn the wheel, **A** picks a letter, **B** erases, **Start** enters.
 
 Below, a heart is written as `*`. It comes right after z.
 
-## Special passwords
+### Special passwords
 
 | Password | What you get |
 |---|---|
@@ -26,7 +28,7 @@ Below, a heart is written as `*`. It comes right after z.
 
 Confirmed: tried in the emulator.
 
-## Stage passwords
+### Stage passwords
 
 Stage 0 is the first stage. Stages 15 to 19 are side stages.
 
@@ -52,7 +54,7 @@ For the second and third round:
 
 Confirmed: tried in the emulator. All 29 were tried.
 
-## Leftover
+### Leftover
 
 A code with Select on the password screen is still in the game, but it does nothing.
 

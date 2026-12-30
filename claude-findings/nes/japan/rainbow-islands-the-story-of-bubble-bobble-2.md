@@ -6,14 +6,16 @@ Rainbow Islands - The Story of Bubble Bobble 2 (Japan).nes
 - SHA1: 4353b46dac24244e1f48ec9231631011567c67e3
 - SHA256: 4297801650429ff7da7ae6c8a754de45a17b4b2b45f770dfad86e2461509f1a3
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen press **Up, Left, Right, Down, A, B, A, Up**. SOUND SELECT opens.
 2. **A** goes to the next number, **B** goes back, **Start** plays.
 
 Confirmed: tried in the emulator.
 
-## Choose the round
+### Choose the round
 
 1. On the title screen press **Left, B, Right, Up, Down, Left, Right, B**.
 2. Press **A** to change the number (1 to 7).
@@ -21,7 +23,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## All power-ups
+### All power-ups
 
 This works only once in a game.
 

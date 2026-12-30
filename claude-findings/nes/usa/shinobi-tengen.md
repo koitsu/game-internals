@@ -6,7 +6,9 @@ Shinobi (USA) (Unl).nes
 - SHA1: 515c0c8db50ae6361087dbebbf8fa17df7434506
 - SHA256: 24e1e425b84776ab2116b4dd1a85545f78e9a507caa8367a490cc77adab46874
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the title screen press **Down, Down, Left, Right, Up, Up** on controller 1. These must be the first six buttons you press there.
 2. Press **Start**.

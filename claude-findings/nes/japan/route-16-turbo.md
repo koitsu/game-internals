@@ -6,7 +6,9 @@ Route-16 Turbo (Japan).nes
 - SHA1: 94a57b4d3d7033bacfa0ac9b0b0adaf03bdfd5ea
 - SHA256: 20cb0d8e549a629bc853b6fb22b83cf78bc75d38e9b327455394d3538e60548b
 
-## Hidden picture with the makers
+## Secrets
+
+### Hidden picture with the makers
 
 1. Soon after the title screen appears, press **Up, Up, Up, Left, Left, Left, Down, Down, Down, Right, Right, Right, B, B, B, Start**.
 2. A hidden page scrolls in: PROGRAMED BY TWINCAM-16, CR-X, FAIRLADY Z. The makers used the names of engines and cars. Then the title comes back.

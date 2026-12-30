@@ -6,7 +6,9 @@ Ikinari Musician (Japan).nes
 - SHA1: 83928da354892a7d19dd56034f10fb75d4e6abb3
 - SHA256: 488fe8ae35c3bcd0ac7173e0297673b01226c5fadbae76143b15a57f51d8740e
 
-## Hidden choice: BOY, GIRL, OLD, W/B TV
+## Secrets
+
+### Hidden choice: BOY, GIRL, OLD, W/B TV
 
 A hidden line appears on the first screen. It changes the colors of the game; W/B TV turns the picture black and white.
 

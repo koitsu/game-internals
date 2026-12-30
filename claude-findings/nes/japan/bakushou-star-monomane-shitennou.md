@@ -6,7 +6,9 @@ Bakushou! Star Monomane Shitennou (Japan).nes
 - SHA1: b3edeca2dca85b375ae49c68281e728675bd9220
 - SHA256: 2c1c8f5032e3398bf2215602eb117ca9bc7d80204caa1b7d8468f9f2982e772a
 
-## Parade of the pictures
+## Secrets
+
+### Parade of the pictures
 
 1. Hold **A + B + Up + Left** on controller 1 while you switch the console on or press **Reset**, and keep holding until the first screen appears.
 2. A hidden show starts: all the characters of the game slide past, one after another.

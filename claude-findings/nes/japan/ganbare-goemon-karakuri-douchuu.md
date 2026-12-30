@@ -6,14 +6,16 @@ Ganbare Goemon! - Karakuri Douchuu (Japan).nes
 - SHA1: fdd84593983377a1794dedcc47da8ec0b761f03f
 - SHA256: 8797eacf8fa24ce3a3e6e2d9b68e08ae17e416f4de64b6000d3f4604b2bf584d
 
-## Continue after Game Over
+## Secrets
+
+### Continue after Game Over
 
 1. While the game over countdown runs, hold exactly **A + B + Start** on controller 1.
 2. You go on with 2 lives. Your score goes back to 0.
 
 Confirmed: tried in the emulator.
 
-## Message from Goemon
+### Message from Goemon
 
 1. Hold **A + B** while you switch the console on or press **Reset**.
 2. The game tests itself and shows ごえもん 1ばん and こなみ 1ばん ("Goemon number one, Konami number one"). Then it starts normally.

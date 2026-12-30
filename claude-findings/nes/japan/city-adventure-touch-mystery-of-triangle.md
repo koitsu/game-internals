@@ -6,7 +6,9 @@ City Adventure Touch - Mystery of Triangle (Japan).nes
 - SHA1: f805588a6104f8ce50acbe493b5dff3dedf3cce5
 - SHA256: f77fbbaf67349128c2690a013cc0fab6332ce2aec6763c7d6dea7d04ca14a6af
 
-## Sound test
+## Secrets
+
+### Sound test
 
 A list of the game's sounds that you can play (SOUND TEST, NUMBER).
 

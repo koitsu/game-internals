@@ -6,7 +6,9 @@ Daiku no Gen-san 2 - Akage no Dan no Gyakushuu (Japan).nes
 - SHA1: 3503be4f2202633bc94bf1cc6269da6f5bdc50b0
 - SHA256: 616120712f8c509c8288f64b88f4ff3f2ac238d0cd6c506a0d9138cbf20d6fc9
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. Switch the console on.
 2. On the very first screen press **Up, Right, Down, Left, Up, Right, Down, Left**. You have only about 1.5 seconds. In the test the first press came about 0.7 seconds after switching on.

@@ -6,7 +6,9 @@ Crystalis (USA).nes
 - SHA1: c9144b473ac2a3b9bf3ea8054aff565460e5b2d4
 - SHA256: 9bec6e35d1174f43a32c2db2be972a1627d04f3613ebb4246add2c2b4be0747f
 
-## Warp to other places
+## Secrets
+
+### Warp to other places
 
 1. During play hold exactly **A + B** on controller 1.
 2. Press **A** on controller 2. Each press takes you to the next of 16 places:
@@ -32,14 +34,14 @@ Crystalis (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Freeze the game
+### Freeze the game
 
 1. During play press **B** on controller 2. The game stops.
 2. Press **B** on controller 2 again to go on.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 A cheat for all items and level 15 is still in the game, but it is switched off here. It works only in the Japanese version.
 

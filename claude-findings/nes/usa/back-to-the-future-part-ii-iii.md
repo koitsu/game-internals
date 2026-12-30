@@ -6,7 +6,9 @@ Back to the Future Part II & III (USA).nes
 - SHA1: ef76978ba4dd86a4b9bc930d625cbcf39d77a026
 - SHA256: 53f77cd22fa8b3951ca6235c027a6185079a6541dc39437f44499b5dd5abf32f
 
-## Leave a room at once
+## Secrets
+
+### Leave a room at once
 
 1. Go through a door into one of the rooms where you have to get an object.
 2. Hold **B + Select** on controller 1.

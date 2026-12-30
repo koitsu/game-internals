@@ -6,7 +6,9 @@ Kabuki - Quantum Fighter (USA).nes
 - SHA1: cf9eeb5d3f50e0663e2121c558cbb68f62905d1c
 - SHA256: 4a2dc8b1c166aa309fda6ee1058c0699ab3039446fd48861508a90f290f88b15
 
-## Level select and help from controller 2
+## Secrets
+
+### Level select and help from controller 2
 
 1. On the title screen, on **controller 2**, press **A exactly 8 times**, then **B exactly 4 times**, then **Right exactly 16 times**.
 2. Start the game on controller 1.
@@ -19,7 +21,7 @@ ROUND C is the last one that works; it is a fight against a large boss. Do not c
 
 Confirmed in the emulator, except the energy buttons, which come from reading the game's code.
 
-## Sound test
+### Sound test
 
 1. During the opening, hold exactly **B + Select + Down** on controller 1 while the **second page** of the text is shown. You can hold the buttons from before the text begins.
 2. **Up** and **Down** choose a sound from 0 to 17, **A** plays it.

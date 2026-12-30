@@ -6,7 +6,9 @@ Labyrinth (Japan).nes
 - SHA1: 298030d745bdce135ca5512127c89a27bb44007c
 - SHA256: e2c1aa19c6b7dd8230c8815efdc978baead583555cdb56403ecaefc3b9d9be4a
 
-## A hidden way in the wall
+## Secrets
+
+### A hidden way in the wall
 
 There is one special piece of wall in the big field where the game starts. You can open it once in each game.
 
@@ -17,7 +19,7 @@ The wall opens and you can walk through. By the code you later get a bonus of 50
 
 Confirmed: tried in the emulator, but we started the player near the wall and did not see the bonus.
 
-## Bigger bonus for the same wall
+### Bigger bonus for the same wall
 
 The bonus can also be 10, 20, 30, 100 or 200. This works only after you have bumped into a certain kind of object, which is far away in this field. Then the wall opens only if you do one of these things in front of it:
 
@@ -27,7 +29,7 @@ The bonus can also be 10, 20, 30, 100 or 200. This works only after you have bum
 
 Confirmed in the emulator: the wall opened in each of these four ways. (The bump into the object, the place of the player and the 12:00 on the clock were set there by hand.) The size of the bonus comes from the code.
 
-## Leftover: a jump to 14 places
+### Leftover: a jump to 14 places
 
 The game still has a code (A pressed 1 to 14 times, then B) that takes you to one of 14 places of the maze. Nothing in the game starts it, so you cannot use it.
 

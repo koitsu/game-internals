@@ -6,7 +6,9 @@ Swords and Serpents (USA).nes
 - SHA1: a740b2ccd11e25ee4ca69fc3063b129bc075f0ad
 - SHA256: 9e808bd88abfef9634d6d6734ea2a64b6edfcd8a08d2feede048c382f0af0c15
 
-## Go to any floor
+## Secrets
+
+### Go to any floor
 
 The player who leads the party does this while walking in the dungeon.
 

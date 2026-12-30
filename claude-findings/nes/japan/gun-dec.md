@@ -6,7 +6,9 @@ Gun-Dec (Japan).nes
 - SHA1: 2d7ebd2b1c04acbff859aef55b49798767a028d6
 - SHA256: e53f4eec4cc1aa4e41869b16e68ee315f66b0d724096c7de112e9f03af1acb83
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On controller 1 or controller 2, hold **A**.
 2. Keep holding and switch the console on, or press **Reset**. Hold until the first picture appears, then let go.
@@ -18,7 +20,7 @@ On the first screen, **Left** and **Right** also play sounds.
 
 Confirmed: tried in the emulator.
 
-## Slow motion
+### Slow motion
 
 1. Hold **A** while you switch on, as above.
 2. Press **B** on controller 2 to get the screen with the number.

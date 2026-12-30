@@ -6,14 +6,16 @@ Captain Tsubasa II - Super Striker (Japan).nes
 - SHA1: 49bb04a2165f80d1eb936b259e68cb9cf2b57143
 - SHA256: bf5038afe4c9df1c1c7eff0bc74a12f3cd8ed994b9aab92617d066d9d10ad746
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title menu (KICK OFF, CONTINUE) hold **A + B** and press **Start**.
 2. SOUND 00 appears. **Up** and **Down** choose the number, **A** plays, **B** stops, **Start** leaves.
 
 Confirmed in the emulator: SOUND 00 appears. The buttons in it come from reading the game's code.
 
-## Four hidden scenes
+### Four hidden scenes
 
 When the text named below waits for **A**, hold **B + Down** instead. Another scene is shown, then the story goes on.
 

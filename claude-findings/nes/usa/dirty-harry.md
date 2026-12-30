@@ -6,7 +6,9 @@ Dirty Harry (USA).nes
 - SHA1: 2b896f3e4091aa54f1169bc60fc88f18bdf1f6ff
 - SHA256: a04b4737f1d5640fb50f3374099791b36b368cffb4649db50e8fab2cc7a8397f
 
-## Passwords
+## Secrets
+
+### Passwords
 
 After the title and the names of the makers a screen asks for a password. **Up** and **Down** change the letter, **Right** goes to the next one, **Start** begins.
 

@@ -6,7 +6,9 @@ Takeda Shingen 2 (Japan).nes
 - SHA1: d3ee7852182badd14a95d63bd0a2bddd344160a7
 - SHA256: b1a034d1eda3dedb60eda13e8d259f7f60e87c1adfd253676bfd05c1ed9823a0
 
-## Give a province the highest values
+## Secrets
+
+### Give a province the highest values
 
 1. In the army command choose the first entry (more soldiers) and enter a number.
 2. When the game asks whether you are sure, hold exactly **A + Down** on **controller 2** and answer **NO**. A jingle plays.
@@ -15,19 +17,19 @@ Takeda Shingen 2 (Japan).nes
 
 Not tried yet: this comes from reading the game's code.
 
-## Set a mine to 100
+### Set a mine to 100
 
 In the command for the mine enter **0** as the amount and confirm with **YES** while you hold exactly **B + Down + Left** on **controller 2**. By the code the mine's value becomes 100.
 
 Not tried yet: this comes from reading the game's code.
 
-## Clear two marks of a province
+### Clear two marks of a province
 
 At the question whether to save, answer **NO** while you hold exactly **A + Up + Right** on **controller 2**. Two marks of the province are cleared; perhaps it may act again in this turn.
 
 Not tried yet: this comes from reading the game's code.
 
-## Sound test
+### Sound test
 
 1. Switch on or press **Reset** and keep holding **Select + Start** on controller 1 and any button on controller 2 until the title picture comes.
 2. When the title picture comes, hold exactly **A + B + Right** on **controller 2** and press **Start** on controller 1.

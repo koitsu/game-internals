@@ -6,7 +6,9 @@ Druaga no Tou (Japan).nes
 - SHA1: 77c2d6556ad70ae2f7a05a40fd211baa7ab28f48
 - SHA256: 528a82d5b5078ed21096d16733efab2a5e0b213387805accdf4ad33cfc1880b7
 
-## The second quest
+## Secrets
+
+### The second quest
 
 The tower then has other rules for its treasures, and some floors are different.
 
@@ -16,7 +18,7 @@ The tower then has other rules for its treasures, and some floors are different.
 
 Confirmed in the emulator: the code is accepted. The second quest itself was not played.
 
-## Treasure editor
+### Treasure editor
 
 Gives you or takes away any treasure of the game. You need both controllers.
 

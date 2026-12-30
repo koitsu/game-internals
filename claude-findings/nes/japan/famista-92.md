@@ -6,7 +6,9 @@ Famista '92 (Japan).nes
 - SHA1: fdacae25b100e673ff48d401e54d8fe63ca3175b
 - SHA256: 287a34e2d8aa9857f7ad81de66fa14d7083cec6270fa304daaa1be43aae9acd1
 
-## Hidden test menu
+## Secrets
+
+### Hidden test menu
 
 1. On the title screen press **Left 9 times and Right 2 times** on controller 1. The order does not matter.
 2. Press **Start**. The screen TEST MENU opens. You have only about ten seconds for all this.

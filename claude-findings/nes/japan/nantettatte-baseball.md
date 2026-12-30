@@ -6,7 +6,9 @@ Nantettatte!! Baseball (Japan).nes
 - SHA1: ad35f54ed6345fa0c503af4cb991bc76613661fe
 - SHA256: 6ccf1215cc91bc78b3b174a2cd4da411cfde86378cb3a03795518f02efbaab29
 
-## Names of the makers
+## Secrets
+
+### Names of the makers
 
 1. On the title screen press **Up, Down, Left, Right, Up, Down, Left, Right, B, B, B, A**.
 2. A page headed STAFF appears. After it the game starts again.

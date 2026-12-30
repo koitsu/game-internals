@@ -12,7 +12,9 @@ Double Dragon II - The Revenge (USA) (Rev 1).nes
 - SHA1: 457bf2438e11aa86947e5911c24f7075a9eceaeb
 - SHA256: 3e08783757936ddcf4a6ad3f8dd901dda227269e34a56608237172f480702752
 
-## Continue after Game Over
+## Secrets
+
+### Continue after Game Over
 
 When you have lost, you have about **5 seconds** to enter a code. Which code depends on the mission.
 

@@ -6,7 +6,9 @@ Mirai Shinwa Jarvas (Japan).nes
 - SHA1: 91c6eb7834786b7f0430e575ee4d108dbb719b9c
 - SHA256: f43b1fb5efe1940807cb1d4cfa61ba90e4fc8cdc2323a6daf77ef3cc4ec00c32
 
-## Warp back to the start
+## Secrets
+
+### Warp back to the start
 
 The hero goes back to the starting place at once, for free.
 

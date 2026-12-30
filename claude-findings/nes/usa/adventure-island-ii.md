@@ -6,7 +6,9 @@ Adventure Island II (USA).nes
 - SHA1: bd2c9b3023759d09f3c4a97f7ca4886a2f41b926
 - SHA256: 7f37e676473a3fd46b20a993f0e0b14709a5b4827293c69424226d90cd26b9de
 
-## Choose the island
+## Secrets
+
+### Choose the island
 
 1. On the title screen wait until START/CONTINUE is shown.
 2. Press **Right, Left, Right, Left, A, B, A, B** on controller 1. These must be the first eight buttons you press.
@@ -16,7 +18,7 @@ After a wrong button wait until the title screen comes again. After a game over 
 
 Confirmed: tried in the emulator.
 
-## Keep your items when you continue
+### Keep your items when you continue
 
 First you need a prize from one secret room. It is in one stage of **Fern Island**, the first island. That stage is a cave with blue walls. You can miss it, because the way over the island depends on the exits you take.
 
@@ -35,7 +37,7 @@ It works until you choose START, press Reset or switch off.
 
 Confirmed: both parts were tried in the emulator. (The place on the map and the game over were set there by hand.)
 
-## Leftover
+### Leftover
 
 Several test menus of the developers are still in the game, but no way to open them was found.
 

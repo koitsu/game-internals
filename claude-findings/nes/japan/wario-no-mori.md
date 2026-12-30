@@ -6,13 +6,15 @@ Wario no Mori (Japan) (En).nes
 - SHA1: ee2414406224732f5d09cc62ec721753fbe87b88
 - SHA256: 472bf121ee28f06c1205a8f290900bae26cb6beb4292ae140b8a6078a16ec1df
 
-## Back to the title
+## Secrets
+
+### Back to the title
 
 1. Hold **Select + Start**. The game stops and you are back at the GAME MODE menu.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 Two tools of the developers are still in the game, but nothing opens them.
 

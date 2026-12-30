@@ -6,7 +6,9 @@ Untouchables, The (USA) (Rev 1).nes
 - SHA1: 2bf7946da8acefcc562cc8bb78932718b8e0b95b
 - SHA256: 629621343b347b0631241f4de675e110d11a581c724e0d6472ef5b01c40d63a7
 
-## Skip to any scene
+## Secrets
+
+### Skip to any scene
 
 1. Get enough points for the high score table and enter the initials **XVQ**.
 2. Start a new game.

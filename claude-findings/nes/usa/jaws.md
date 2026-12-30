@@ -6,14 +6,16 @@ Jaws (USA).nes
 - SHA1: c102da80b2ded9364ebd707df14cbc3bd40bd65a
 - SHA256: 0c65060d6b9551bb470653b9a7ae364b277a0a79c688a7880da3334709a299ee
 
-## Test mode
+## Secrets
+
+### Test mode
 
 1. Hold **B + Up + Left** on **controller 2**, and nothing else there, while you switch the console on or press **Reset**.
 2. Let go. The test mode stays on until the next Reset. It gives you the three things below.
 
 Confirmed: tried in the emulator.
 
-### Sound test on the title screen
+#### Sound test on the title screen
 
 Use controller 1. The number uses the digits 0 to 9 and A to F.
 
@@ -23,7 +25,7 @@ Use controller 1. The number uses the digits 0 to 9 and A to F.
 - **B**: stop
 - **Start**: begin the game
 
-### Start a dive anywhere on the map
+#### Start a dive anywhere on the map
 
 1. Press **Start** on controller 1 to pause.
 2. Hold one of these on controller 2:
@@ -34,7 +36,7 @@ Use controller 1. The number uses the digits 0 to 9 and A to F.
 
 How the last two dives differ comes from reading the game's code only.
 
-### Help during a dive
+#### Help during a dive
 
 1. Press **Start** on controller 1 to pause.
 2. Hold one of these on controller 2:

@@ -6,7 +6,9 @@ Zanac (USA).nes
 - SHA1: e960ef2315135abf430fcc80ad9fd24a20e38f16
 - SHA256: 6c2712647738612b6b0e75599469ff6b6218b87f0915ec64d6993770492a35f3
 
-## Choose the area: press Reset 13 times
+## Secrets
+
+### Choose the area: press Reset 13 times
 
 1. Switch the console on. Then press **Reset exactly 13 times**.
 2. Press **Start** to open the menu.
@@ -19,7 +21,7 @@ With one Reset too many it does not work. Switch off and begin again.
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. Hold **A + B** while you switch the console on or press **Reset**.
 2. Let go when the title appears. SOUND TEST is shown.
@@ -28,7 +30,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Another ship
+### Another ship
 
 It only looks different.
 
@@ -37,21 +39,21 @@ It only looks different.
 
 Confirmed: tried in the emulator.
 
-## Hidden music
+### Hidden music
 
 1. Hold **Select** on controller 1 at the game over. Another song plays.
 2. In area 10, hold **Select** when the music starts again after a fortress. Another song plays there too.
 
 Confirmed in the emulator: the game chooses the other songs. Nobody listened to them, and for area 10 no fortress was really beaten.
 
-## Extra line in the ending
+### Extra line in the ending
 
 1. Finish the game and wait until the credits are over (about 51 seconds into the ending).
 2. Hold **A + B** on **both controllers**. The line "SEE YOU AGAIN IN GUARDIC." appears.
 
 Confirmed: tried in the emulator. (The ending was started there by hand.)
 
-## Debug mode: only with a Famicom keyboard
+### Debug mode: only with a Famicom keyboard
 
 A normal NES cannot do this. It needs the keyboard of the Family BASIC set.
 

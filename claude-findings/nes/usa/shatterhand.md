@@ -6,7 +6,9 @@ Shatterhand (USA).nes
 - SHA1: 8badca09da49523e95c6f635a551d515833468b7
 - SHA256: fbdfaab40aedda270d7473be37566b59e68811d932740c105d84fa6b1a7f19e1
 
-## Test mode: bosses and sound test
+## Secrets
+
+### Test mode: bosses and sound test
 
 1. On the title screen press **A, A, A, A, B, B, B, B, A, B, A, B, A, B, A, B** on controller 1. Let go of each button before the next. After a mistake start again.
 2. A menu TEST MODE opens. **Select** moves the marker, **Start** chooses:

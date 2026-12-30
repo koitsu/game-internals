@@ -6,14 +6,16 @@ Mahjong Taisen (Japan).nes
 - SHA1: 00d7177a7fcffc70f6284773ec2bddb0e4c13718
 - SHA256: 39e1957049b6b1b14364a8b70ccf35f7fdfbb0cff774206260c8076ddb38f0ab
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Hold exactly **B + Select + Down** while you switch the console on or press **Reset**. The screen stays black.
 2. **Down** plays the next sound, **Up** the one before. **Select** goes to the title.
 
 Confirmed in the emulator: the number of the sound goes up and down.
 
-## Clear the records
+### Clear the records
 
 Choose the first line of the main menu with **A** or **Start** while exactly **B + Start + Right** are held. By the code this clears the records.
 

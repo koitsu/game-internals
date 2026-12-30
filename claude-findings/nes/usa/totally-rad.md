@@ -6,7 +6,9 @@ Totally Rad (USA).nes
 - SHA1: 029fa80d95443b028acfb86087740ec5749aa129
 - SHA256: bb96a44f083a7fef6feca5c528b51c43b9033865b1b3da35ca8c83fa5221b0b1
 
-## Stage select and sound test
+## Secrets
+
+### Stage select and sound test
 
 1. On the title screen (PUSH START BUTTON) press **Up, Down, Down, Left, Left, Right, Right** on controller 1. These must be the last seven buttons before step 2.
 2. Press **Start**. A hidden menu opens with ROUND, DEMO, MUSIC and EFFECT.
@@ -14,7 +16,7 @@ Totally Rad (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Names of the makers
+### Names of the makers
 
 1. On the title screen press **Left, Left, Right, Up, Down, Down, Up** on **controller 2**.
 2. Press **Start** on controller 1.

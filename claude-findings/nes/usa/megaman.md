@@ -6,7 +6,9 @@ Mega Man (USA).nes
 - SHA1: 51a9fe7b5cb82833fc416e0f29b965495d9ce49a
 - SHA256: 6f74e8a7575ab43a36ea4cb337114ca1af8b1955b7e8ee4a6088a3824e736e34
 
-## Pause without the weapon menu
+## Secrets
+
+### Pause without the weapon menu
 
 1. During play press **Select**.
 2. The game pauses, and the shots stay on the screen.

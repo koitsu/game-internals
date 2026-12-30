@@ -6,7 +6,9 @@ Chiki Chiki Machine Mou Race (Japan).nes
 - SHA1: 6ded8d1176391b145868dde80359b396eb853378
 - SHA256: fa03bbd9569211f08942cf8a03cc9c3e831fa1a984bd691c05cab7023f8d749d
 
-## Test mode: start at the boss, refill energy, skip stages
+## Secrets
+
+### Test mode: start at the boss, refill energy, skip stages
 
 What you get: the first stage starts right at its boss, and the pause gets three helpful functions.
 

@@ -6,7 +6,9 @@ Jangou (Japan).nes
 - SHA1: e1de1fa7a7bbac0315f604beac74a6e296b89078
 - SHA256: 30bfddf03f727124e2405620f34ae967a6185351a6e0b898fc73f2183627bfec
 
-## Options while switching on
+## Secrets
+
+### Options while switching on
 
 Hold **Start** and one of these buttons on controller 1 while you switch the console on or press **Reset**:
 

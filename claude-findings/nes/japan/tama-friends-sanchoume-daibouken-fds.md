@@ -6,7 +6,9 @@ Tama & Friends - Sanchoume Daibouken (Japan).fds
 - SHA1: ce1535766986ffc83bda6481f8b3110405bf0f0f
 - SHA256: c5e22b72a1289caf960b644de8de55b0a13fea33c740b87b1c48573540b1ae0e
 
-## Next stage
+## Secrets
+
+### Next stage
 
 At the end of a stage press **A + Select + Down** all at the same moment. By the code the next stage begins.
 

@@ -6,14 +6,16 @@ Great Battle Cyber (Japan).nes
 - SHA1: fb78594179a810ed5d1259cc908961562c133b35
 - SHA256: f5e425039d6f76cc6b4e8c3e62fabcad72f5161c9d658da32846e3e2b5d15b95
 
-## 10 lives
+## Secrets
+
+### 10 lives
 
 1. On the title screen (START / CONTINUE) press **B, Left, Left, Up, Down, A, Right, Up**.
 2. A sound tells you if the code was right. You start with 10 lives instead of 3.
 
 Confirmed: tried in the emulator.
 
-## Start at stage 15
+### Start at stage 15
 
 These are the last places of the game.
 

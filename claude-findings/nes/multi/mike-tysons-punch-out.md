@@ -12,7 +12,9 @@ Mike Tyson's Punch-Out!! (Japan, USA) (En).nes
 - SHA1: afe3a325657bd9a19612ac064847137d9258d2a4
 - SHA256: 11b01730bc88173fd20a54bf327ff3a9db9a29e7a53c638359bbb30aac16a929
 
-## Special pass keys
+## Secrets
+
+### Special pass keys
 
 1. In the title menu choose "continue".
 2. Enter one of these numbers. For the last digit the button is important:

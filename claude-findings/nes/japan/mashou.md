@@ -6,7 +6,9 @@ Mashou (Japan).nes
 - SHA1: 2f5cd17fe7895a88866058bc9e2989aef92bbab2
 - SHA256: 60b5a4ec96cf76ed7dac75eff5881307ae6e8ab17651f6559a047fdda516fa67
 
-## Test screens of the developers
+## Secrets
+
+### Test screens of the developers
 
 This needs the Family BASIC keyboard.
 

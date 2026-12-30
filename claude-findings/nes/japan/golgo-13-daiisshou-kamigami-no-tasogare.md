@@ -6,7 +6,9 @@ Golgo 13 - Daiisshou - Kamigami no Tasogare (Japan).nes
 - SHA1: 40f3232a261d5706ce83900b56d372ede41a1c0b
 - SHA256: e4ecead80d93509c5593380f9d62ba4906c82e26c702f0ab8636b6033b52c8b3
 
-## Choose the act (two controllers)
+## Secrets
+
+### Choose the act (two controllers)
 
 1. Wait for the fourth picture of the opening, **Golgo 13's eyes** (about 42 seconds after switching on), and press **Start** there. The title screen opens.
 2. On controller 2 hold **A + B + Up + Left**.
@@ -15,7 +17,7 @@ Golgo 13 - Daiisshou - Kamigami no Tasogare (Japan).nes
 
 Confirmed: tried in the emulator. (32 was tried.)
 
-## Something with the microphone
+### Something with the microphone
 
 On one long screen (about four minutes) the game counts how often you make noise into the microphone of controller 2. At the end it shows a line of text if you did it at least 20 times. Which screen this is, and what the text says, is not known yet. In the American version this part is switched off.
 

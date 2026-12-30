@@ -12,7 +12,9 @@ Galaxian (Japan).nes
 - SHA1: a5f7a67a40b7a0a47a48f2280938129a1335dcaa
 - SHA256: 1188cedf84657769f19daef474d9a20e7c2d16f9c5c5998d5baab59f74f3613e
 
-## Hidden music
+## Secrets
+
+### Hidden music
 
 The screen turns almost black and the game plays music instead of starting. To get out, switch the console off. There are two ways.
 

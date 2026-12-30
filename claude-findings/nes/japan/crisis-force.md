@@ -6,7 +6,9 @@ Crisis Force (Japan).nes
 - SHA1: 91030a8ffc22be284eb6f8ebaec4ca9418871d96
 - SHA256: 4fa8fd7f3b64799ba5696dfdb9447d44c7a58cce022a2f9367825bfc42eeecdf
 
-## 16 ships
+## Secrets
+
+### 16 ships
 
 1. On the title screen with PLAY SELECT press **Up, Up, Down, Down, Left, Right, Left, Right, B, A**.
 2. Press **Start**.

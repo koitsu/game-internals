@@ -6,7 +6,9 @@ Deadly Towers (USA).nes
 - SHA1: 5954b8e3c45de1eb3c98e2ef4c71d069c078cf79
 - SHA256: 9a9a33dfe4f51e66465c323850be66412010b9f6d156ffe2c563c1ddcc1fa1fa
 
-## Test menu of the factory
+## Secrets
+
+### Test menu of the factory
 
 This needs the keyboard of the Japanese Family BASIC, so it is not possible on a normal NES.
 

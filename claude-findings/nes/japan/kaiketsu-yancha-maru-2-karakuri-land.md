@@ -6,7 +6,9 @@ Kaiketsu Yancha Maru 2 - Karakuri Land (Japan).nes
 - SHA1: d1b0b97ba4c801cbc29630bc60292598a43ae68b
 - SHA256: 19e5e8610b458979026d7e731de8597d02ab3036c927c9ea98504581a33aa452
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen wait until the whole logo with the big 2 is there. Before that the buttons do nothing.
 2. Hold **B + Select**.

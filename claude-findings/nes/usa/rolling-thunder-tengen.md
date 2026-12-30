@@ -6,7 +6,9 @@ Rolling Thunder (USA) (Unl).nes
 - SHA1: a6f673f0eef61900527a8925e24544c1a447f2f6
 - SHA256: efc60a75910efdc85288a3d8109b7fe2c541a6ffa2e313d8826053d6881ca177
 
-## 5 continues instead of 3
+## Secrets
+
+### 5 continues instead of 3
 
 You need two controllers.
 
@@ -15,7 +17,7 @@ You need two controllers.
 
 Confirmed: tried in the emulator.
 
-## Passwords
+### Passwords
 
 1. On the title menu choose PASSWORD.
 2. **Up** and **Down** change a digit, **Left** and **Right** move.

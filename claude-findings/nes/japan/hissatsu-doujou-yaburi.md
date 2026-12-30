@@ -6,7 +6,9 @@ Hissatsu Doujou Yaburi (Japan).nes
 - SHA1: 967d0c5d6b7ec0f2d694c3c700d39d13bed19929
 - SHA256: 7de7b44a2a16ab7f8b9003eec8f087540235a666ef6ce523beaf0b8d8b66601e
 
-## Hits do not hurt
+## Secrets
+
+### Hits do not hurt
 
 1. After switching on wait for the story text that comes before the title screen.
 2. Hold **A + B + Select + Up** on controller 1. The title screen appears at once.

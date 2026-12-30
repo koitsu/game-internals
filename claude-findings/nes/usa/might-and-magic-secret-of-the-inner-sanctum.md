@@ -6,7 +6,9 @@ Might & Magic - Secret of the Inner Sanctum (USA).nes
 - SHA1: f03848e1ec1e5d77b958551d6be74fe3fed40a5f
 - SHA256: 69975256290749f2d867f090d68cec3cc06c336ad102c8c738afa45ce7a69b44
 
-## Erase the saved game
+## Secrets
+
+### Erase the saved game
 
 **Warning: this destroys the saved game on the cartridge.** Afterwards the game starts as if it were new.
 
@@ -18,7 +20,7 @@ With any wrong button nothing is erased and the game starts normally.
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 Another test code of the developers does nothing any more.
 

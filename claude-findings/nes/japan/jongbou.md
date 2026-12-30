@@ -6,7 +6,9 @@ Jongbou (Japan).nes
 - SHA1: 9f79007edb6a1713ea1155a8fdd9a9b986ba3c10
 - SHA256: ecb39bdb8681d0b30db73dcbda9d6f1fdac577fa5f578873492583f416d3e96a
 
-## Continue
+## Secrets
+
+### Continue
 
 1. Play and lose. Reach at least the second stage, or you will not see a difference.
 2. On the title screen press **Up, Down, Left, Right** on controller 1, and nothing else.

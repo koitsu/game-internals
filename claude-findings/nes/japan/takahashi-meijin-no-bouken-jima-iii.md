@@ -6,7 +6,9 @@ Takahashi Meijin no Bouken-jima III (Japan).nes
 - SHA1: 9489253966c64123631c012918a3b7fe52491f6a
 - SHA256: d9cbf4362ce643ebcacacb8782f07fdae4364f39e163f99ee2acd087c4d53b10
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. Wait until START is shown on the title screen.
 2. Press **Down, Up, Left, Right, B, A, B, A**. These must be the first eight buttons you press.

@@ -6,7 +6,9 @@ Attack of the Killer Tomatoes (USA).nes
 - SHA1: aee9881c78580ad6bda54afac39f4bea0edbee99
 - SHA256: e13df3405c6cdadc5748ca19781f03344547934a7d2643844b9b482e0894cc50
 
-## A private message: ROB LOVES SANDY
+## Secrets
+
+### A private message: ROB LOVES SANDY
 
 1. Lose all your lives while you still have a continue left (you begin with two).
 2. When the screen goes black, hold **A + B + Down + Left** on controller 1 and keep holding.
@@ -14,7 +16,7 @@ Attack of the Killer Tomatoes (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Test functions that are switched off
+### Test functions that are switched off
 
 The program still has the makers' buttons for "cannot be hurt" (**A + B + Start**), "the counter does not run" (**A + Start**) and "end the stage" (**B + Start + Up**). All three are switched off in the cartridge and do nothing.
 

@@ -6,7 +6,9 @@ Super Dyna'mix Badminton (Japan).nes
 - SHA1: ef5fad0c5297942e5f7776e536d19440cd857440
 - SHA256: 45d221718044521488d2ff1f25bf5bb353a987b608ee3b0cfe156e2f819afb5f
 
-## See the ending at once
+## Secrets
+
+### See the ending at once
 
 1. Choose a court and **1P SINGLES GAME**, then a boy or a girl. With **Right** and **Start** choose **CONTINUE**. The letters A to P appear. A password has four letters.
 2. Enter **B O M P**: **Left** and **Right** move along the letters, **A** enters one and goes to the next place.

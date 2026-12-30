@@ -6,7 +6,9 @@ Heavy Shreddin' (USA).nes
 - SHA1: 7694351f21ac6bd0d5250be15ce7b1111d6a900e
 - SHA256: 47f57b6f4ac93a2864b272e635b5e7ecb94a00345bf501a0d760ac5e414f7103
 
-## 99 lives and free choice of the trail
+## Secrets
+
+### 99 lives and free choice of the trail
 
 1. On the title screen hold **A + B + Start + Left** for about half a second. A short press does nothing.
 2. You have 99 lives instead of 4.

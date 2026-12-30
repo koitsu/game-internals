@@ -6,13 +6,15 @@ Dragon Fighter (Japan).nes
 - SHA1: 48fbf93deaa9487780626a84021f7dc729d6cb0f
 - SHA256: bce6e4cf29db398dc6c4a9d29b0bb8d3f5fa678fa24bb584361379ef02a2636d
 
-## Sound test
+## Secrets
+
+### Sound test
 
 On the title screen hold **A + B** and press **Start**.
 
 Confirmed: tried in the emulator.
 
-## Choose the stage
+### Choose the stage
 
 1. Hold **A + B** on controller 1 from the moment you switch on, and keep holding for about 40 seconds until you hear a sound on the title screen.
 2. Let go of the buttons.
@@ -29,7 +31,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Look at the game's figures (OBJ TEST MODE)
+### Look at the game's figures (OBJ TEST MODE)
 
 1. Do steps 1 and 2 above.
 2. Press nothing for about 13 seconds, until the title gives way to the next picture of the opening.
@@ -39,7 +41,7 @@ Confirmed: tried in the emulator.
 
 Tried, but it did not work: a normal game starts. It seems that the finished game never comes to this place.
 
-## A third code on the title
+### A third code on the title
 
 On the title screen press **A, A, A, A, B, B, B, B, A, B, A, B, A, B, A, B** on controller 1, then **Start**. The small text at the bottom of the title turns from blue to red when the code is right.
 

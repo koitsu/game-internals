@@ -6,7 +6,9 @@ Magic of Scheherazade, The (USA).nes
 - SHA1: 59b16dd7cd2694eef6a69786f9a9df921dbf3506
 - SHA256: 3285b58b5aa8c0ab1b9a52402425f5ad0351dfaf09e71594562ec3fdeea03ce6
 
-## Special passwords
+## Secrets
+
+### Special passwords
 
 1. On the password screen enter one of these, and nothing else.
 2. Press **Start**.
@@ -27,7 +29,7 @@ For the worlds the game asks for a name and for a class: Fighter, Saint or Magic
 
 Confirmed: tried in the emulator, except 4W, which comes from reading the game's code.
 
-## The fourth wrong password is accepted
+### The fourth wrong password is accepted
 
 1. Enter only **W5** as the password. (W1 to W4 choose the other worlds.) The game refuses it.
 2. Enter it again, **four times in a row**.

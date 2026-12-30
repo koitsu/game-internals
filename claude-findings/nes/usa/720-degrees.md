@@ -6,7 +6,9 @@
 - SHA1: 267a18051a695a373fa1cf6262a9403356d6552f
 - SHA256: a7feba645df8f1f81e8a2a45a1032c839aeb264fe5aef5049663eb5caf003e00
 
-## Choose your class
+## Secrets
+
+### Choose your class
 
 1. On the START / CONTINUE screen move the cursor to **Continue**.
 2. Hold **A + Select + Start + Left** on controller 2. The line changes from Class 1 to Class 2, 3, 4 and back to 1.
@@ -17,7 +19,7 @@ With the cursor on START you always begin in Class 1.
 
 Confirmed: tried in the emulator.
 
-## End the game
+### End the game
 
 1. During play hold exactly **Select + Start** on controller 2. The game goes back to the title.
 

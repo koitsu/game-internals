@@ -10,7 +10,7 @@
 
 There is one secret, on the title screen. The parts of the game's code that check the buttons were read, and no other code was found.
 
-## Names of the makers
+### Names of the makers
 
 1. On the title screen (PUSH START) press **A and B** together.
 2. Pages with the names of the people who made the game appear.

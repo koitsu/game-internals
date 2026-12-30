@@ -6,7 +6,9 @@ Palamedes (USA).nes
 - SHA1: 4e1829eafe317465022505afdd4f090c644e6fa7
 - SHA256: 70892ba72d843766ab93dc37d402990461f6a22033633d549011f1c43d7ff76f
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Wait for the title screen.
 2. Hold **A** and **B** on **controller 2**.
@@ -15,7 +17,7 @@ Palamedes (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Demo test (see the ending)
+### Demo test (see the ending)
 
 This shows the little scenes after a stage and the ending.
 

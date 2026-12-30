@@ -12,7 +12,9 @@ Simpsons, The - Bart vs. the Space Mutants (USA).nes
 - SHA1: 16178e984a18cecfb0bed8aaa0a5e8e4b4135a9e
 - SHA256: 3a7e15090420eca39f8d67c52affeb1a98559380a2d761453cf5c6af9db8351d
 
-## Sound test as an item
+## Secrets
+
+### Sound test as an item
 
 One of the things Bart can carry is called SOUND TEST.
 
@@ -25,7 +27,7 @@ By the code you can do it again for one more hat each time.
 
 Confirmed: tried in the emulator. We made the code work at the start of the level; the right place comes from reading the game's code.
 
-## A hidden hat
+### A hidden hat
 
 1. In the same level, one screen before the one above (the sixth screen of the second part), stand in the **middle of the ledge**.
 2. Press **A 8 times**. For each jump Bart must look in the right direction when you press A: **left, right, left, right, left, left**. For the last two it does not matter. Land in the middle of the ledge each time.

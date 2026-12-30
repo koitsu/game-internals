@@ -6,7 +6,9 @@ Kagerou Densetsu (Japan).nes
 - SHA1: 0823418ba06fe5f557e80a2c7bd89500dcd02dd1
 - SHA256: dbc24a8754555ef4a4a39241cac8d90580151dc2cc4d3c7b45390527803b6171
 
-## Bring a dead fighter back
+## Secrets
+
+### Bring a dead fighter back
 
 1. When one of your three fighters is dead, press **A** on the map and choose the first line of the menu, ひとがえる (change the person). The three names come.
 2. Hold **A + Up** on controller 2, and nothing else on it.
@@ -15,7 +17,7 @@ Kagerou Densetsu (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Test functions that cannot be used
+### Test functions that cannot be used
 
 A test that fills some numbers of the game is never reached. A test of the save memory asks for all four directions on controller 2 at the same time, which is not possible on a normal controller.
 

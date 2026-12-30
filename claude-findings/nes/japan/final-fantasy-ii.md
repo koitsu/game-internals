@@ -6,7 +6,9 @@ Final Fantasy II (Japan).nes
 - SHA1: 4a02d61982966205cdf3a4d27381d610515eb494
 - SHA256: f9a5ab86d21f002e387ef4552f0288e58ee5d2516979dc59371e436fe43e58fb
 
-## Double speed for the airship
+## Secrets
+
+### Double speed for the airship
 
 1. Fly the airship and keep holding a direction.
 2. While you fly, press **B** again and again, about 31 times. The airship suddenly flies twice as fast.

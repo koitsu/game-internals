@@ -6,7 +6,9 @@ Adventures of Dino Riki (USA).nes
 - SHA1: 93168f957e1fd339ea812ec7f45049586e77a68d
 - SHA256: 604aa61528e4b104a6dc8a63fface0fff696d21f899829c2f4fccb528efdf32f
 
-## Continue after GAME OVER
+## Secrets
+
+### Continue after GAME OVER
 
 You start again at the beginning of the stage you died in, with all your lives. Your score goes back to 0. You can do this as often as you like.
 

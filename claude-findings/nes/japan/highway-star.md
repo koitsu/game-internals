@@ -6,7 +6,9 @@ Highway Star (Japan) (Famicom 3D System).nes
 - SHA1: fe67ab2e621cef0fb889c4cceb86a482e27d380d
 - SHA256: 10d959634397ef11af360782e15b31a8980cab866683fe01da10895a3d6b4972
 
-## Choose the course
+## Secrets
+
+### Choose the course
 
 1. Press nothing on the title until the demo drives (after about 40 seconds).
 2. During the demo press **B** once for the second course, twice for the third, and so on, up to 7 times for the eighth.
@@ -14,13 +16,13 @@ Highway Star (Japan) (Famicom 3D System).nes
 
 Confirmed: tried in the emulator.
 
-## See the ending
+### See the ending
 
 Wait for the demo as above. During the demo press **B** at least **60** times, then hold **Up + Right** and press **Start**.
 
 Confirmed: tried in the emulator.
 
-## Go on at the last course
+### Go on at the last course
 
 After you have lost, wait until the demo drives again. Hold **A** and press **Start**. You begin at the course you reached last.
 

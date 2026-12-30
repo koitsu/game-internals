@@ -6,7 +6,9 @@ Xexyz (USA).nes
 - SHA1: 3437bf3bd23722ea7efbd01aafedd0df1e9b4e51
 - SHA256: de46026bfad73cce28fdc5055adaad762d926fb05e864ade6bc458e86747c043
 
-## Special passwords
+## Secrets
+
+### Special passwords
 
 Enter one of these on the password screen:
 
@@ -20,7 +22,7 @@ You start with 50 in money.
 
 Confirmed: all three were tried in the emulator. What comes after the first stage of each was mostly not played.
 
-## Full power in the flying stages
+### Full power in the flying stages
 
 1. Right when a flying stage starts, hold **Select**.
 2. Press **Up, Down, Right, Left**, and no other direction. You have only about one and a half seconds.

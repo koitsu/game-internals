@@ -6,7 +6,9 @@ Bio Miracle Bokutte Upa (Japan).nes
 - SHA1: e1c7d975e6964f9860b58d5d9530ed7e2a24b376
 - SHA256: bb5a9ceaf6000c13a6ed8047cc57dea716db69cc3f7bc4f26816eec0886eae4a
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. On the title screen hold **A + Select + Up** on controller 1 and **B + Down** on controller 2.
 2. The number 1-1 appears under EASY / NORMAL.

@@ -10,21 +10,21 @@ Bad Dudes (USA).nes
 
 All three codes are entered on **controller 2**. For the two title codes: do not press anything except Select or Start on controller 1. If you pressed a wrong button, press **Reset** and try again. You can use both title codes together.
 
-## 64 lives and 64 continues
+### 64 lives and 64 continues
 
 1. On the title screen, where you choose one or two players, press **B, A, Down, Up, Down, Up** on controller 2.
 2. Press **Start** on controller 1.
 
 Confirmed: tried in the emulator.
 
-## Double attack power
+### Double attack power
 
 1. On the title screen press **Up, Up, Down, Down, Left, Right, Left, Right, A, B** on controller 2.
 2. Press **Start** on controller 1.
 
 Confirmed: tried in the emulator.
 
-## Sound test after the ending
+### Sound test after the ending
 
 1. Finish the game and wait for the screen THE END.
 2. Press **Right, Left, Down, Up, A, A, B** on controller 2. Do not press A or Start on controller 1 before that.
@@ -32,7 +32,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator. (The screen was opened there by hand.)
 
-## Leftover
+### Leftover
 
 A stage select on controller 2 is still in the game, but it cannot be used.
 

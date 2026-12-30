@@ -6,7 +6,9 @@ Palamedes (Japan).nes
 - SHA1: 3686d20e72a08c7d131a64af93442aa379bf34be
 - SHA256: dc147607bfc0aabe1925772877e61a86274f469a2302f8dd43b1acb1dfbb33d3
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Wait for the title screen.
 2. Hold **A** and **B** on **controller 2**.
@@ -15,7 +17,7 @@ Palamedes (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Demo test (see the ending)
+### Demo test (see the ending)
 
 This shows the little scenes after a stage and the ending.
 

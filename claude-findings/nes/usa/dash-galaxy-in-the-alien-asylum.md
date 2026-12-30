@@ -6,7 +6,9 @@ Dash Galaxy in the Alien Asylum (USA).nes
 - SHA1: 8cba1079f4b539d26993fafb9fe93d863f1a7af5
 - SHA256: 5fa577ab876c838ee70e735ea34e5fb6d3ad1accd0d67ff8b875c681f712f0bb
 
-## Level select
+## Secrets
+
+### Level select
 
 1. On the title screen hold **B + Select + Up + Left**.
 2. The title shows "SELECT STARTING LEVEL: 00". Choose a level.

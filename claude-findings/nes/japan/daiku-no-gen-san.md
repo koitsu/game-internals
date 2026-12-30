@@ -6,7 +6,9 @@ Daiku no Gen-san (Japan).nes
 - SHA1: 3309ef78e063a25139868aeaa3d3039de96ba781
 - SHA256: f88bf2ac1d6bba5f68f86c46b873c16a105e597f1f18c0e473ad499b99f052fa
 
-## Invincible
+## Secrets
+
+### Invincible
 
 Your energy goes back to 3 and hits no longer hurt you. You need both controllers.
 

@@ -6,7 +6,9 @@ Little Samson (USA).nes
 - SHA1: e431682ad1014abb724e46ff31e739dcdf353484
 - SHA256: eaf482f2d3e05bc08639468c721bafeb5f943e90d7ace632fb4b06e2d0206e41
 
-## Bring back all four heroes
+## Secrets
+
+### Bring back all four heroes
 
 A hero who has died is gone for good. This code brings all of them back with full energy.
 

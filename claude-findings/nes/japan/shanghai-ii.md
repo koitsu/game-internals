@@ -6,7 +6,9 @@ Shanghai II (Japan).nes
 - SHA1: e37a097ab3a70eb2d82028bf462f797ecc0e3f05
 - SHA256: d2a3688a6266920fa39c592e526567b57793fccd2f41655790493506f6c1763e
 
-## A much easier board
+## Secrets
+
+### A much easier board
 
 The board has only four kinds of tile (東, 久, 原 and 杉), so nearly every tile fits another.
 
@@ -15,7 +17,7 @@ The board has only four kinds of tile (東, 久, 原 and 杉), so nearly every t
 
 Confirmed: tried in the emulator.
 
-## Restart the game
+### Restart the game
 
 This cannot be used. The game still contains a check for **Select + Right**, which would start the game again, but nothing in the game ever calls it.
 

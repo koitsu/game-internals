@@ -16,7 +16,7 @@ Faxanadu (USA).nes
 
 No secret button code that works and no special password ("mantra") was found. A level select on controller 2 is left in the game, but it cannot be used.
 
-## A strong password
+### A strong password
 
 This mantra was not made by the developers; it was built from the rules of the game. You start in a church in the last town with the highest title, strong equipment and 15000 gold. Because everything in the story counts as done, some events may behave oddly.
 

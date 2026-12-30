@@ -6,7 +6,9 @@ Skate or Die 2 - The Search for Double Trouble (USA).nes
 - SHA1: 2f87b005278e19015a6cb2c269033113031cf2c7
 - SHA256: 8268cfc29f1be3fa7cf2ade7d9aedf04a6af7ba03019faf44a97305e285f32a8
 
-## Jump into special events with controller 2
+## Secrets
+
+### Jump into special events with controller 2
 
 This is probably a test code of the makers.
 

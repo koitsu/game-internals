@@ -6,7 +6,9 @@ Flintstones, The - The Surprise at Dinosaur Peak! (USA).nes
 - SHA1: 12014e1a9522104c5e6af6aa7105d326c2e4e47b
 - SHA256: 418ba8e0c8069302ab29acf2b9fd2f7f187fb3931b941b93593b2ac36d817570
 
-## Debug mode (no damage, choose the stage)
+## Secrets
+
+### Debug mode (no damage, choose the stage)
 
 1. On the title screen press **Select** once. This clears what you pressed before.
 2. Press **A, B, Right, A, Down, Down, Down, Down, B, Left, Left, B, A**, then **Start**. DEBUG MODE opens.

@@ -6,7 +6,9 @@ Metal Storm (USA).nes
 - SHA1: ae46deaf79400299349a9f71bb30c530b3d54a69
 - SHA256: 22e7576958e842c564153bf799293cedf90c6a0aaee302b73ec8af88a7481d87
 
-## Swap the gravity controls
+## Secrets
+
+### Swap the gravity controls
 
 1. Pause the game with **Start**.
 2. Hold **Select** and press **Start** to go on.

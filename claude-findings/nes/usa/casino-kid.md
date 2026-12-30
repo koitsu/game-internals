@@ -6,6 +6,8 @@ Casino Kid (USA).nes
 - SHA1: 0ffa6da8a46a07c93b054715854ff29301689a2b
 - SHA256: fe5b3526861ff8b7a950498f472c6087d1a543bab8c2f33e26acc826654a9ead
 
+## Secrets
+
 There are four secret passwords. For each one:
 
 1. Choose to continue with a password. Enter the words and leave **one empty place** between two words. The rest stays empty.
@@ -13,25 +15,25 @@ There are four secret passwords. For each one:
 
 **How to enter a password here:** on the title choose SAVED GAME. For the empty place between two words choose **FORWARD** once. When the password is written, put the arrow on **END**, hold the buttons named below (**A** also chooses END) and keep them held for about 5 seconds, until the picture changes. If you let go too early, a normal game begins.
 
-## A lot of money
+### A lot of money
 
 Password **I AM A RICHMAN**, with **A + Start** held on controller 1. You have 10,000,000.
 
 Confirmed: tried in the emulator.
 
-## The last match at once
+### The last match at once
 
 Password **I WANNA SEE THE KING**, with **A + Start** held on controller 1. You have 100,000,000 and go straight to the last opponent, the king.
 
 Confirmed: tried in the emulator.
 
-## Lose at once
+### Lose at once
 
 Password **I WANNA GO BANKRUPT**, with **A + Start** held on controller 1. GAME OVER comes at once.
 
 Confirmed: tried in the emulator.
 
-## The makers' monitor
+### The makers' monitor
 
 1. Enter the password **DEBUG MONITOR SWITCH ON** and go to END.
 2. Hold **Start** on controller 1 and **A + Left** on controller 2. Then press **A** on controller 1 as well and keep all of them held until the casino appears.

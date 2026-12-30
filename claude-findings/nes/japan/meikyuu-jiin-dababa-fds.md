@@ -6,7 +6,9 @@ Meikyuu Jiin Dababa (Japan).fds
 - SHA1: b7cb787ec7c22a5476551df289829a3726fb0b0a
 - SHA256: 43ae94ccadb9ed0ad3e7a3d920e6de628c1c7804090420dd756832e578029cbb
 
-## Watch the last scene again
+## Secrets
+
+### Watch the last scene again
 
 1. Finish the game and wait until the ending says **PUSH START KEY**.
 2. Hold exactly **A + B + Up**. The ending starts again from its beginning.

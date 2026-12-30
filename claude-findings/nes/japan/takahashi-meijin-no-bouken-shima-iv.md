@@ -6,7 +6,9 @@ Takahashi Meijin no Bouken-jima IV (Japan).nes
 - SHA1: c27f5fc3ed1bd401c676532b59d4ea07c1d0dda8
 - SHA256: 75207baaf86c9c13713d96e4a3bb86f0a0d16ca4bbf3cb45ff936fec4149bc16
 
-## Throw the penguin and win at once
+## Secrets
+
+### Throw the penguin and win at once
 
 In the pushing match against the penguin on the ice block:
 
@@ -18,7 +20,7 @@ You throw the penguin over your shoulder into the water and win. The move is goo
 
 Confirmed: tried in the emulator, with a translated version of the game. The Japanese one has the same code.
 
-## Leftover: TEST MODE
+### Leftover: TEST MODE
 
 The game still has a menu with eight tests (sprites, graphics, sounds, scene select, demo recording, stage select, ending). No button opens it.
 

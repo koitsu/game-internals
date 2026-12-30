@@ -6,7 +6,9 @@ Best of the Best - Championship Karate (USA).nes
 - SHA1: f50e1448a551621596cca1bad2fa8c3ebce8bb1a
 - SHA256: 89402cdd0faa6c70a9b699372a0593a4ef50eac3abdfd1afe454242fd193cf40
 
-## Secret name
+## Secrets
+
+### Secret name
 
 1. Choose NAME for player 1. **Left** and **Right** choose the place, **Up** and **Down** the letter.
 2. Enter **two spaces, OLRAC and three spaces**.

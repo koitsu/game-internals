@@ -6,7 +6,9 @@ Gremlin 2 - Shinshu Tanjou (Japan).nes
 - SHA1: cc319206fd3c82722f13c4fa77c921878dc9c769
 - SHA256: a5a89e5fe79339c28785ce833ea59dbe8ff5c64118e0be11b9fb5e453d1ad8eb
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title screen hold **A + Start** until the SOUND TEST appears (BGM, EFFECT, EXIT).
 

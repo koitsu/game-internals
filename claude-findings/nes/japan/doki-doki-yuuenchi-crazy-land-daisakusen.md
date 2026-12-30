@@ -6,7 +6,9 @@ Doki! Doki! Yuuenchi - Crazy Land Daisakusen (Japan).nes
 - SHA1: 4920c28991f6b3f343de4a501fbd1b6bf6ba0e0b
 - SHA256: 1234d9e7ff74fa9d0efb4fd732fc28bbf344bfa1b48595b7616bbda322c807f8
 
-## Passwords, with sound test, ending and the programmer's name
+## Secrets
+
+### Passwords, with sound test, ending and the programmer's name
 
 1. On the title screen choose **PASSWORD** (press **Right**) and press **Start**.
 2. **Right** and **Left** walk along the letters, **A** takes the letter. The heart ♡ is also a letter; it is shown as an empty place.

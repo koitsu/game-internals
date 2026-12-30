@@ -6,16 +6,18 @@ Wagyan Land (Japan).nes
 - SHA1: 7c4a68212dc7d36dae8d351c916ffc6f2840b8b5
 - SHA256: 07c321274afbcf72b14b2ce4eb50fe32a72ec3654f12e869bad99d39cd4c5d0d
 
+## Secrets
+
 All three codes are for the title screen (PUSH START). One wrong button blocks that code until the title comes again.
 
-## Other stages
+### Other stages
 
 1. On the title press **Down, Down, A, Down, Down, Down, B, Down**. A sound plays.
 2. Start the game. The stages look the same at first, but there are more enemies.
 
 Confirmed: tried in the emulator. Only the beginning of stage 1 was compared.
 
-## Practice the boss games
+### Practice the boss games
 
 1. On the title press **Up, Up, A, Up, Up, Up, B, Up**.
 2. A message welcomes you to a secret screen. Choose a combination and press **Start**.
@@ -24,7 +26,7 @@ You can play the word chain game (shiritori) and the memory game against the bos
 
 Confirmed: tried in the emulator.
 
-## The cave scene
+### The cave scene
 
 1. On the title press **Up, Down, Right, Right, A, B, Left, Left, Down, Up, B, A**.
 

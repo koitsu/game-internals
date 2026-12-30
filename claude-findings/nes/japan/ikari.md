@@ -6,7 +6,9 @@ Ikari (Japan).nes
 - SHA1: 1d77d71910822f10f4664d92dd8de67488d8e57b
 - SHA256: 5b46fa05bd484ff8952e87b20f251d0865dab9f343603e2687f7a96933443102
 
-## Stage select
+## Secrets
+
+### Stage select
 
 1. Wait until the lines 1 PLAYER / 2 PLAYERS are on the title screen.
 2. Press these 32 buttons:

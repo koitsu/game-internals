@@ -6,7 +6,9 @@ Miracle Ropit's - 2100 Nen no Daibouken (Japan).nes
 - SHA1: 09c1794e705aec8a19906c5f4218eeb97ac7306d
 - SHA256: 3bd22b3e9f0489d20b5e699d1a835ffd48a79d74fe9defb0421bcddd17520e87
 
-## Continue after GAME OVER
+## Secrets
+
+### Continue after GAME OVER
 
 1. In this game you must have taken at least one extra life (the item that gives one more life).
 2. Lose all your lives. GAME OVER comes with music.

@@ -6,7 +6,9 @@ Rocket Ranger (USA).nes
 - SHA1: 0e5f9598e6bc408866bf58a2ae31f6e771a7aac0
 - SHA256: c6b004c20e6a696c950504b7be78851011bf7187dbad2ddb313e4699ebd566a4
 
-## Everything in the rocket lab
+## Secrets
+
+### Everything in the rocket lab
 
 1. In the war room send all five agents to the **United States**, the country where the first one begins.
 2. On the map with the agents hold **Select + Start**.

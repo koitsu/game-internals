@@ -6,7 +6,9 @@ Snow Bros. (Japan).nes
 - SHA1: 5d3158d81ba732fe3f4ef3a1532ead28a8e8a046
 - SHA256: ccedd34cfb713b9739456f926f77f48877aae23a33d52ec79bde715e28ef3ad6
 
-## Time mode
+## Secrets
+
+### Time mode
 
 Timed games with a short list of stages.
 

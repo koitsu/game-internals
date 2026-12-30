@@ -6,7 +6,9 @@ Ninja Ryuuken Den II - Ankoku no Jashin Ken (Japan).nes
 - SHA1: 2c31f79577138772f389dc75d359a1162c07b742
 - SHA256: 92a0dbae318f014ba4ad4a249b1a68ac703c9bc29249bb3ebcde6ac8899b18b4
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Press **Start** in the opening until the title says PUSH START BUTTON.
 2. Hold **A + B + Select + Up + Left**.
@@ -16,7 +18,7 @@ A screen with a small ninja and the words NINJA II, MUSIC-00 comes.
 
 Confirmed: tried in the emulator.
 
-## Two more sound tests
+### Two more sound tests
 
 1. Press **Start** in the opening until the title says PUSH START BUTTON.
 2. Do not touch anything. The title goes away and the opening comes again. This counts as one wait.

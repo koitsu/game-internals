@@ -17,7 +17,7 @@ All codes are for the **player select screen**, where you choose a Toad or a Dra
 
 If you use one of them, the game restarts after level 7. (This comes from reading the game's code.)
 
-## 10 lives and a level select
+### 10 lives and a level select
 
 1. On the player select screen press **Down, Up, Up, Down, A, B, B, A**. A sound plays.
 2. Choose your fighter and press **Start**. The red menu WARP ZONE - 10 LIVES opens.
@@ -25,14 +25,14 @@ If you use one of them, the game restarts after level 7. (This comes from readin
 
 Confirmed: tried in the emulator.
 
-## 5 lives and a level select
+### 5 lives and a level select
 
 1. On the player select screen press **B, A, Down, B, Up, Down**. A sound plays.
 2. Choose your fighter and press **Start**. A blue menu opens. It has 12 levels, up to 5-2.
 
 Confirmed: tried in the emulator.
 
-## 5 lives only
+### 5 lives only
 
 1. On the player select screen hold **Up + A + B**.
 2. Press **Start**. You get 5 lives instead of 3.

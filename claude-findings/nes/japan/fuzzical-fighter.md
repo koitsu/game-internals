@@ -6,7 +6,9 @@ Fuzzical Fighter (Japan).nes
 - SHA1: 803c3315f65542f80ba6ba5b57760f5a70bd6b0a
 - SHA256: 00eed4513a6f9a684713018a167d3ae971a30bbda19017f8c3e3cf47525a7287
 
-## Test menu: choose the stage
+## Secrets
+
+### Test menu: choose the stage
 
 1. On the title screen hold **A + B** on controller 2 and **A** on controller 1.
 2. Press **Select** on controller 1. The screen "Hyper Debuggers Mode" opens.
@@ -17,7 +19,7 @@ If the sound number is **0B** when you press Start, you also get very strong val
 
 Confirmed: tried in the emulator. (Stage 2 was started. The sound number 0B was not tried.)
 
-## Special passwords
+### Special passwords
 
 Choose PASSWORD on the title screen.
 
@@ -30,13 +32,13 @@ Choose PASSWORD on the title screen.
 
 Not tried yet: this comes from reading the game's code.
 
-## Enter the stage from anywhere on the map
+### Enter the stage from anywhere on the map
 
 On the map hold exactly **B + Select**. You go into the current stage without walking there.
 
 Not tried yet: this comes from reading the game's code.
 
-## Colour editor
+### Colour editor
 
 1. During play press **Up** on controller 2. The game waits.
 2. Press **A, B, Up, Down** on controller 1. An editor for the colours opens.

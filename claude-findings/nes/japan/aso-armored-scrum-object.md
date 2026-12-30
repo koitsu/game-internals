@@ -6,7 +6,9 @@ ASO - Armored Scrum Object (Japan) (En).nes
 - SHA1: 4e246c0937770776c0628799edf538d9eca62db5
 - SHA256: d068aab50f3e26e327cab7d384946048a262e3de9e1717f2d30e664cf0ed72d9
 
-## Continue after Game Over
+## Secrets
+
+### Continue after Game Over
 
 What you get: the next game goes on in the stage where you lost, and you keep your score. Normally you start again from the beginning with 0 points.
 

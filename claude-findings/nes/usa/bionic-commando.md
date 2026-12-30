@@ -6,7 +6,9 @@ Bionic Commando (USA).nes
 - SHA1: d3a4bfd995d18c4a386971631759aeca3a7cff8d
 - SHA256: ade9a70b5cdb94ff24e2f37a0327262e5f94037580256dc36c483fae729f31f2
 
-## Leave an area
+## Secrets
+
+### Leave an area
 
 1. In an area with the side view hold **A + B + Start** on controller 1.
 2. The screen gets dark and you return to the map. It should not cost a life.

@@ -6,7 +6,9 @@ Legend of Kage, The (USA).nes
 - SHA1: 657ff5d1aabc5b4a93828d9369079e9e36554c46
 - SHA256: 42e590813c55ab6d5745fc525da6fa15535a3b7e93620eed1f6ae5bc73e807e4
 
-## 10 lives
+## Secrets
+
+### 10 lives
 
 You need two controllers.
 

@@ -6,7 +6,9 @@ Die Hard (USA).nes
 - SHA1: 4bf2b91e90d6358c1839ac8bd394609e5f10d4cc
 - SHA256: 30c2aeb97434f05aa58488da412ca1cc33ebd3a72354d3d76765e1e461834bad
 
-## Continue after GAME OVER
+## Secrets
+
+### Continue after GAME OVER
 
 You can go on after you lose, with full life. You can do this two times in one game.
 
@@ -20,7 +22,7 @@ It does not work when six or more of the locks have been opened.
 
 Confirmed in the emulator. (The defeat was set there by hand.)
 
-## Look at the story pictures
+### Look at the story pictures
 
 The game shows its story pictures one after another before it starts.
 
@@ -32,7 +34,7 @@ The pictures change, but the text below them can stay the same. After the pictur
 
 Confirmed in the emulator.
 
-## Make the clock run fast
+### Make the clock run fast
 
 The locks of the vault open much faster while you hold the buttons. This only makes the game harder.
 

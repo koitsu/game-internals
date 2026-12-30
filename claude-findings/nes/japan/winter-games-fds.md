@@ -6,7 +6,9 @@ Winter Games (Japan).fds
 - SHA1: 228c8e371189589002610df0fd59126116300bcb
 - SHA256: a3ceecd444e06476c6930794e753863c229c24cd17ce37b7b43fa997b130f072
 
-## Erase the world records
+## Secrets
+
+### Erase the world records
 
 The disk keeps the world records. This combination erases them all. You need two controllers.
 

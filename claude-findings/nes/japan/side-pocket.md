@@ -6,7 +6,9 @@ Side Pocket (Japan).nes
 - SHA1: 8606ecee84618bae70041672dded7f605860f996
 - SHA256: 5954bbe3b716f6a36d3e0279fdb0959af69b214efe37d8367ad676ce9e170f1c
 
-## 255 shots
+## Secrets
+
+### 255 shots
 
 This works only in a game for one player.
 

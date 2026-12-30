@@ -6,7 +6,9 @@ Kyoro-chan Land (Japan).nes
 - SHA1: 00cbb243d979458922a5e353e5e76edfe6cb2b08
 - SHA256: 17b7899dd67228bd804925ec4497b7af50628a93fa06f49d512079411b018534
 
-## Hidden copyright notice
+## Secrets
+
+### Hidden copyright notice
 
 1. Lose all your lives. If the game asks CONTINUE, press **B** for no.
 2. While GAME OVER and your score are shown, hold **A + Select + Up** together until the screen changes.

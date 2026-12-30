@@ -6,7 +6,9 @@ Star Voyager (USA).nes
 - SHA1: b784b1da747e5f628d0227667556602acaa7d32a
 - SHA256: 6e9531f32b0a00a8f58aa6174982d1a658915f8831c2cbf27a52ba949498297f
 
-## Mission already done: press Reset 5 times
+## Secrets
+
+### Mission already done: press Reset 5 times
 
 1. Switch the console on. Then press **Reset 5 times**. Do not switch off.
 2. Hold **Select** on **controller 2** and press **Start** on controller 1.

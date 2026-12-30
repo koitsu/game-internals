@@ -12,7 +12,9 @@ Pinball (Europe, Asia) (En).nes
 - SHA1: b8d5d180972e5b44416972563012c29282e7fd46
 - SHA256: 187434a4e860862595e754e9057517c71b8bad8aa7ed05d275114b016b6adbf1
 
-## Skip the title screen
+## Secrets
+
+### Skip the title screen
 
 This is only a small shortcut. Nothing else changes.
 
@@ -24,7 +26,7 @@ You can also press **Start** during the demo. The next game then starts at once,
 
 Confirmed: tried in the emulator. From the code, holding **Start** in the very moment a game ends should do the same. That moment was missed in our tests.
 
-## Other secrets
+### Other secrets
 
 No secret code was found. The names of two makers (BY S.MATSUOKA & S.IWATA) are written in the game, but they are never shown.
 

@@ -16,19 +16,19 @@ Dragon Ninja (Japan) (Rev 1).nes
 
 All three codes are entered on **controller 2**. They are the same in both versions of the game. In the American version, [Bad Dudes](../usa/bad-dudes.md), **A** and **B** are the other way round.
 
-## 64 lives
+### 64 lives
 
 1. On the title screen press **A, B, Down, Up, Down, Up** on controller 2.
 
 Confirmed: tried in the emulator.
 
-## Double attack power
+### Double attack power
 
 1. On the title screen press **Up, Up, Down, Down, Left, Right, Left, Right, B, A** on controller 2.
 
 Confirmed in the emulator: the code is accepted. From the code only: your hits then count double.
 
-## Sound test
+### Sound test
 
 1. Finish the game and wait for the last screen, **THE END**. Press nothing on controller 1, because **A** or **Start** there goes back to the title.
 2. Press **Right, Left, Down, Up, B, B, A** on controller 2. Nothing changes on the screen.
@@ -36,7 +36,7 @@ Confirmed in the emulator: the code is accepted. From the code only: your hits t
 
 Confirmed: tried in the emulator. (The ending was started by hand; the tunes were not listened to.)
 
-## Leftover
+### Leftover
 
 A stage select of the developers is still in the game, but it cannot be opened.
 

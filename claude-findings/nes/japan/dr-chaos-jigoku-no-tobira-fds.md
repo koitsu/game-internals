@@ -6,7 +6,9 @@ Dr. Chaos - Jigoku no Tobira (Japan).fds
 - SHA1: 8f7a14369d99af1ae861bc5e8eaab25427c2e107
 - SHA256: fa630b45fb3dde1f20096a7a9f8b1626989ed388ab75cffcd750ee2e0e06b013
 
-## Leave the game from the pause
+## Secrets
+
+### Leave the game from the pause
 
 1. During the game press **Start** for the pause.
 2. Hold **A + B + Select** on controller 1.

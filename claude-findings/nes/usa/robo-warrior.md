@@ -6,7 +6,9 @@ Robo Warrior (USA).nes
 - SHA1: a224ae90d740ae9b0940257114f2fb4cba0b118d
 - SHA256: e9c1febf2d832b133f013e9cadaffea5c5bd72a40a8a37bbdcd9ffd63c79053c
 
-## Cheat mode
+## Secrets
+
+### Cheat mode
 
 It gives you:
 
@@ -30,7 +32,7 @@ There is no sound or message. Try whether bombs are unlimited. A failed try does
 
 Confirmed by the user, and in the emulator with the conditions set by hand.
 
-## Walk through walls (cheat mode only)
+### Walk through walls (cheat mode only)
 
 1. Press **Start** to pause.
 2. Hold **Select + B**.
@@ -40,7 +42,7 @@ This also reaches hidden rooms that you normally enter through the top of the sc
 
 Confirmed by the user and in the emulator.
 
-## Stage select (cheat mode only)
+### Stage select (cheat mode only)
 
 1. During play hold **Up + Left**, then also press **Select**.
 2. **A** goes to the next stage and **B** to the one before. "Period F", the last choice, is the ending.
@@ -50,7 +52,7 @@ It does not work in the boss stages (3-3, 5-3, 6-4, 7-3, 7-5, 8-4, 8-5) or in in
 
 Confirmed by the user and in the emulator. (That the last choice is the ending comes from reading the game's code.)
 
-## Leftover
+### Leftover
 
 A screen with the text of the theme song is still in the game, but it seems that it cannot be reached.
 

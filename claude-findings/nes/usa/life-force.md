@@ -6,7 +6,9 @@ Life Force (USA).nes
 - SHA1: 4fea1807ab79a4b69edca5a571cdf4318e14df62
 - SHA256: c725a0c6b3eb52f542c10cf40538b69d0b163e5884ced7530dd250dbc02749b4
 
-## 30 lives
+## Secrets
+
+### 30 lives
 
 1. On the title screen press **Up, Up, Down, Down, B, A**.
 2. Start the game. The screen shows 29 spare lives.

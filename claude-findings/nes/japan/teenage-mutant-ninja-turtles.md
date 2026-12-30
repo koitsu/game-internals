@@ -6,7 +6,9 @@ Teenage Mutant Ninja Turtles (Japan).nes
 - SHA1: 50f5f0a4b143c98391a1bae8fb7c15bee32a078a
 - SHA256: 944f69e76ead428902fbf2c98c0b93a42e78c1856c8ec42e9a0a7968d5fd33a4
 
-## Codes on the title screen
+## Secrets
+
+### Codes on the title screen
 
 - **Nine lives:** press **Right** 3 times, **B** 3 times, **A** 3 times.
 - **Stage select:** press **Left** 3 times, **B** 3 times, **A** 3 times.
@@ -16,7 +18,7 @@ Then press **Start** once, wait for SELECT YOUR TURTLE and choose with **A**. If
 
 Confirmed: tried in the emulator.
 
-## The stage select screen
+### The stage select screen
 
 - **Left** and **Right** change the stage.
 - **Up** and **Down** change a second number. What it means was not checked.

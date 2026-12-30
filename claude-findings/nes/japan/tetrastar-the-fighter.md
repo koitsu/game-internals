@@ -6,7 +6,9 @@ Tetrastar - The Fighter (Japan).nes
 - SHA1: f12b826f0fb4a8bec86ca26d067908f9d542c6fc
 - SHA256: 5eefd3880e6dc4bb02f582761178ac4d2d28cd734b97bf8ef7f76f9be1c2b91b
 
-## Test menu
+## Secrets
+
+### Test menu
 
 1. On the title hold **A + B** and press **Start**. SOUND MODE opens.
 2. **Up** and **Down** move, **Left** and **Right** change the value, **A** runs the line, **B** stops, **Start** leaves.
@@ -14,7 +16,7 @@ Tetrastar - The Fighter (Japan).nes
 
 Confirmed: tried in the emulator.
 
-## Start with 9 ships
+### Start with 9 ships
 
 1. In the test menu press **Down** (SAMPLING opens while SOUND is 00).
 2. Set SAMPLING to **02**, go **Up** and set SOUND to **65**, then press **Down** twice.
@@ -23,7 +25,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Invincibility
+### Invincibility
 
 1. In the test menu set SOUND to **68**, SAMPLING to **0B** and REST to **09**, then press **Down** on REST. PHOENIX appears and says OFF.
 2. Press **Right**, then **A**. It says ON. (**Left**, then **A** switches it off.)
@@ -32,7 +34,7 @@ A hit should then only make a sound.
 
 Confirmed: tried in the emulator. That hits do no harm comes from reading the game's code.
 
-## Stage select
+### Stage select
 
 1. Open PHOENIX as above. Make its number **FD**: hold **Right** until it is there (it does not go below 00).
 2. Hold **Select** and press **Down**. A new line opens.

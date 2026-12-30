@@ -6,7 +6,9 @@ Airwolf (USA) (Acclaim).nes
 - SHA1: f801aab1badd514106e2b7ada15e30ce4e802009
 - SHA256: 8c2c15cd0bbd0de928e1d2f240080fcc0935a1c33bf94f60d181a73b4f5ad2c7
 
-## Start at mission 10
+## Secrets
+
+### Start at mission 10
 
 1. On the title screen hold exactly **B + Up** on controller 2.
 2. Press **Start** on controller 1.

@@ -6,7 +6,9 @@ Quarter Back Scramble (Japan).nes
 - SHA1: 3d8e03e19a7ee8db0ec5eaf1e671804dbbae04de
 - SHA256: 7e39bcf0d62838a47a94c5bd6071ac84e926d1e9ce1ed1cdc0588486e029bd7b
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. Wait until the opening has finished and the title screen is complete.
 2. Hold **A**. While you hold it, press **Right, Up, Left, Down, Right, Down, Left, Up**.

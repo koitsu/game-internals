@@ -6,7 +6,9 @@ Parallel World (Japan).nes
 - SHA1: 58e0b0f6eddc49f83cda556b2c364bb02fbe8f76
 - SHA256: 4102de3d2d5a070299cc77eeaadab31159e2943aeb8473f1f47e78fec816a4fc
 
-## Picture passwords
+## Secrets
+
+### Picture passwords
 
 The third line of the title menu opens a password screen with 4 rows of 4 pictures. Three special passwords do something else than the normal ones.
 
@@ -16,7 +18,7 @@ How to enter one: move with the **d-pad**. On each place press **A** to go to th
 
 "0" below means: leave the place empty. Press **Start** when the picture is done.
 
-### Unlimited lives
+#### Unlimited lives
 
 The game starts at once, and you never lose a life.
 
@@ -25,7 +27,7 @@ The game starts at once, and you never lose a life.
 - Row 3: 5, 0, 0, 6
 - Row 4: 4, 3, 4, 3
 
-### Sound test
+#### Sound test
 
 - Row 1: 5, 1, 1, 6
 - Row 2: 9, 1, 1, 7
@@ -34,7 +36,7 @@ The game starts at once, and you never lose a life.
 
 **Up** and **Down** choose the number (1 to 22), **B** plays, **A** stops. Press Reset to leave.
 
-### See the ending
+#### See the ending
 
 - Row 1: 5, 1, 1, 6
 - Row 2: 2, 5, 6, 2
@@ -43,7 +45,7 @@ The game starts at once, and you never lose a life.
 
 Confirmed: tried in the emulator.
 
-## Start in a later round
+### Start in a later round
 
 1. Open the password screen as above.
 2. Press **B** on **controller 2**. Each press moves the start one round further, up to 9. Nothing on the screen tells you.

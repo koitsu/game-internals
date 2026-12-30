@@ -6,7 +6,9 @@ Summer Carnival '92 - Recca (Japan) (En).nes
 - SHA1: 7e8506e047699bdef04a77c2cf50335be8133121
 - SHA256: b4197f6d0bb517d5144bfe799e1c03c9ff07048b72884a4487821f1711a59d25
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title menu, press **Select** until the marker is on TIME ATTACK.
 2. Press **Select** once more and keep it down. The marker is now on NORMAL GAME.
@@ -14,7 +16,7 @@ Summer Carnival '92 - Recca (Japan) (En).nes
 
 Confirmed: tried in the emulator.
 
-## Start in a later stage
+### Start in a later stage
 
 1. Open the sound test as above, but do not let go of **Start** when it opens. (A new press of Start leaves the test.)
 2. Hold **A and B** as well and press **Select** several times. Each time, the stage number goes up by one (up to 12).
@@ -22,14 +24,14 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Hidden game: ZANKI ATTACK
+### Hidden game: ZANKI ATTACK
 
 1. On the title menu put the marker on SCORE ATTACK (press **Select** once).
 2. Press **Up, A, B, Select and Start** all at the same moment and keep holding them for about two seconds. You begin with 49 ships in reserve.
 
 Confirmed: tried in the emulator.
 
-## Change the score for extra lives
+### Change the score for extra lives
 
 1. Hold **Select** while you switch the game on or press Reset, and keep holding while the opening appears. CHANGE LIMIT opens.
 2. Change the score with the **d-pad**. **Start** leaves.

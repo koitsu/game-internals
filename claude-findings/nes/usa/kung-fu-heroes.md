@@ -6,7 +6,9 @@ Kung-Fu Heroes (USA).nes
 - SHA1: 68d4474f57a6b0b7c73b571c92eeb5d5cffe779d
 - SHA256: 24aa6b4eb62f96288d961223c14d6c856dc2993b9b413ec751f7089e26856678
 
-## Continue after a game over
+## Secrets
+
+### Continue after a game over
 
 1. After a game over wait for the title.
 2. Hold **A** and press **Start**.

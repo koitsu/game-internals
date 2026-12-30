@@ -6,7 +6,9 @@
 - SHA1: 3d7ea05daba172e7807212a8a2109fb9fa40f3bf
 - SHA256: 235a86a29f2b6afda090d32afc2c138236b36aa41a6c9eba1c60c62ac8b6bfd5
 
-## Sound test after the ending
+## Secrets
+
+### Sound test after the ending
 
 1. Finish the game and let the names of the makers run through.
 2. Before the last line has gone by, hold **A + B + Select + Start** together on controller 1 (a direction may be held too) and keep holding until the names stop.

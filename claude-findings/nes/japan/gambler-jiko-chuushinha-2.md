@@ -6,7 +6,9 @@ Gambler Jiko Chuushinha 2 (Japan).nes
 - SHA1: 37de73386452f41da4a7edd6c12cb8ee58777200
 - SHA256: ad8866de36113694888c045a5d37b60e38bb570764aa3c226145e5b3f38d67d0
 
-## See the hands of the others
+## Secrets
+
+### See the hands of the others
 
 You need a third controller in the expansion port, and it must hold **B + Up + Down** at the start of a player's turn. A normal controller cannot press Up and Down together. In free play the menu on **Select** can show the hands too, so this helps little.
 

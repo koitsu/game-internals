@@ -6,7 +6,9 @@ Ninjara Hoi! (Japan).nes
 - SHA1: 1278385c2bf1905062a5a08e46618b565baf3a89
 - SHA256: a3b27a790e98aa22000242d93e08f9d22b03bb268672566ec37df5ef7affb2f3
 
-## Erase the saved data
+## Secrets
+
+### Erase the saved data
 
 **Warning: this destroys the saved data on the cartridge.**
 

@@ -6,7 +6,9 @@ Dynowarz - The Destruction of Spondylus (USA).nes
 - SHA1: 0de1afef6453bea0f8b69294e1524195d5666758
 - SHA256: 6553ca07d273aca1b84c772a5291a4e887e3c8717046051bf24398e63d53756f
 
-## Special passwords
+## Secrets
+
+### Special passwords
 
 1. On the title menu choose PASS WORD.
 2. Enter one of these numbers: **Left** and **Right** move, **Up** and **Down** change a digit.
@@ -30,7 +32,7 @@ It stays on until Reset.
 
 Confirmed: tried in the emulator.
 
-## Normal stage passwords
+### Normal stage passwords
 
 Choose PASS WORD on the title menu, enter the number and press **Start**. The levels are counted as in the level select above. The screen shows the stage (ST).
 

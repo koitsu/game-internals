@@ -10,7 +10,7 @@ Rad Racer (USA).nes
 
 All three codes belong on the **third screen**: the car on the road, before the game begins. The car radio there shows RAD RACER, PRESENTS and PRESS START. To get there, press **Start** on the title and **Start** again to choose the car.
 
-## Start on any course
+### Start on any course
 
 1. On the third screen press **B** once for every course you want to skip. One press is course 2, seven are course 8. The lights next to the tuner show the number.
 2. Hold **Up + Right** and press **Start**.
@@ -19,14 +19,14 @@ If you start on a later course and finish course 8, you must drive on from cours
 
 Confirmed: tried in the emulator.
 
-## See the ending at once
+### See the ending at once
 
 1. On the third screen press **B 60 times** or more (up to 255).
 2. Hold **Up + Right** and press **Start**.
 
 Confirmed: tried in the emulator.
 
-## Continue
+### Continue
 
 1. After a game over the third screen comes back. Hold **A** and press **Start**. You begin on the course you had reached.
 

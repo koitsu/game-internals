@@ -6,7 +6,9 @@ Cyber Stadium Series - Base Wars (USA).nes
 - SHA1: 20cd6e0e64f1c91e453aec26bfd9461e1fc6587b
 - SHA256: bd99383aa369ec4c5ce9f6cb4fdef2a1173496939905dd87cefa6abd65aa0cc4
 
-## Start the season again
+## Secrets
+
+### Start the season again
 
 Careful: this erases all results of the league, and the game does not ask first.
 
@@ -16,7 +18,7 @@ Careful: this erases all results of the league, and the game does not ask first.
 
 Confirmed: tried in the emulator, and by the user by hand.
 
-## Sound test and music
+### Sound test and music
 
 These are in the main menu, so they are not really secret:
 

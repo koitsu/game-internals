@@ -6,7 +6,9 @@ Tecmo World Wrestling (USA).nes
 - SHA1: 6d1b84360b9d40dc3e48e197ef792e177aebc5aa
 - SHA256: baf7f5735cbb573b7879e84b31089ebff8abc132c00cef0062657ebb4cef0e56
 
-## Sound test
+## Secrets
+
+### Sound test
 
 1. On the title, before you press Start, hold **A + B + Select + Up + Left** together.
 2. SOUND 00 appears. **Up / Down** change the number, **B** plays it and **A** stops it.

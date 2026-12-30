@@ -6,7 +6,9 @@ Be-Bop-Highschool - Koukousei Gokuraku Densetsu (Japan).nes
 - SHA1: 68373685e2facefc23c5622ed3b7957b8d8c6500
 - SHA256: 00d2d3411024ce4e05f3d2a3e67a5b6fcecb738eaa49a8fe7e47087451974cf5
 
-## Another tune at the end
+## Secrets
+
+### Another tune at the end
 
 1. Lose the game.
 2. When the last screen with the text has been drawn, you have two seconds. Press **A, B, Down, Up, Down, Up** on controller 1.

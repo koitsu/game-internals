@@ -12,7 +12,9 @@ Ikari Warriors (USA).nes
 - SHA1: 49b2fd54aa366477efa5a92b74de1b5bdb884a78
 - SHA256: 5b7408a4168049bb4edc0f057e9c434342002397deaa328d6e9ec122af6fe5fd
 
-## Continue, or join in
+## Secrets
+
+### Continue, or join in
 
 1. When you are out of the game, press **A, B, B, A** on your own controller. Let go of each button before the next.
 2. You come back at the same place with 3 lives and a score of 0.
@@ -25,7 +27,7 @@ Ikari Warriors (USA).nes
 
 Confirmed: tried in the emulator. (The last life was set there by hand.)
 
-## Choose the area
+### Choose the area
 
 1. On the menu for one or two players, press these 32 buttons on controller 1:
    - **Up, Down, A, A, B, Left, Right, A**

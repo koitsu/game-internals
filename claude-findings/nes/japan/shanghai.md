@@ -6,13 +6,15 @@ Shanghai (Japan).nes
 - SHA1: f96a59ca84cda995e428e26c912559b78b073ab4
 - SHA256: ba8be382d8d7fc9a3351e4b7b3a843cce7f9dcd8d3d4e787dbd4b9411b4bcc2a
 
-## The names of the makers
+## Secrets
+
+### The names of the makers
 
 On the title hold exactly **B + Select + Up + Left**. The list of the people who made the game begins. (It also comes by itself after about 20 seconds.)
 
 Confirmed: tried in the emulator.
 
-## Hidden message
+### Hidden message
 
 1. While the names are shown, hold exactly **A + B + Select + Down + Right**.
 2. A hidden screen appears: KING FISHERS TOURING CLUB BY DON GAVACYO LUCKY.

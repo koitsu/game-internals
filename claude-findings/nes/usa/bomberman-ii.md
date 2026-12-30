@@ -6,7 +6,9 @@ Bomberman II (USA).nes
 - SHA1: ac670d3e8511c52e29edff08c82b45b64c446ba1
 - SHA256: 637e4ca30e929858c34b20b8538d081b6261feede8273d2d7df3790983f93a7d
 
-## Special passwords
+## Secrets
+
+### Special passwords
 
 Enter one of these on the password screen:
 
@@ -28,7 +30,7 @@ Enter one of these on the password screen:
 
 Confirmed: all seven passwords and the changed bombs were tried in the emulator, in the game for one player.
 
-## Leftover
+### Leftover
 
 A stage select on controller 2 is still in the game, but it cannot be used.
 

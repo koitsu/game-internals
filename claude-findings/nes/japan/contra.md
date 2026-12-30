@@ -6,7 +6,9 @@ Contra (Japan).nes
 - SHA1: 0f9d205aefbce24c71e1772174520c8c2e91fe81
 - SHA256: b5ed8649d847c66fed706205e3c1a614d3e629ca42a8e6b3cb228a0531113d2f
 
-## 30 lives
+## Secrets
+
+### 30 lives
 
 1. On the title screen press **Up, Up, Down, Down, Left, Right, Left, Right, B, A**.
 2. Press **Start**.
@@ -15,7 +17,7 @@ After a wrong button the code does not work until the title starts again. The ga
 
 Confirmed: tried in the emulator.
 
-## Stage select
+### Stage select
 
 1. On the title screen hold **Up + Left + A + Select**.
 2. Press **Start** and let go of Start only.
@@ -24,7 +26,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. Wait until the title has stopped scrolling.
 2. Hold **A + B** and press **Start**.
@@ -36,7 +38,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Message after the ending
+### Message after the ending
 
 1. Finish the game.
 2. On controller 1 hold **Start + Select**, and nothing else, from the first moment of the staff roll until its very end. Do not let go even for a moment.

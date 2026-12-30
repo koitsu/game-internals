@@ -10,7 +10,7 @@ Boulder Dash (USA).nes
 
 No secret button code and no special password was found.
 
-## Passwords for all levels
+### Passwords for all levels
 
 | Level | World 1 | World 2 | World 3 | World 4 | World 5 | World 6 |
 |---|---|---|---|---|---|---|
@@ -27,7 +27,7 @@ These are the normal passwords that the game shows you. A wrong number starts at
 
 Confirmed: tried in the emulator. All 24 were tried.
 
-## Give up a stage
+### Give up a stage
 
 Useful when you are stuck.
 

@@ -6,7 +6,9 @@ Teenage Mutant Ninja Turtles III - The Manhattan Project (USA).nes
 - SHA1: b415746db6f5165d88d61a25cdc18eeda0aaba48
 - SHA256: 58631128884e7d5066c84eb2e1b9aa18d84c00ff562f8c38a6a0708a1a92b3da
 
-## Option menu with stage select
+## Secrets
+
+### Option menu with stage select
 
 1. On the title screen press **Up, Up, Down, Down, Left, Right, Left, Right, A, B** on controller 1. Note the end: **A first, then B**.
 2. Start the game and choose your turtle. The OPTION menu opens.
@@ -22,7 +24,7 @@ Teenage Mutant Ninja Turtles III - The Manhattan Project (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Leftover
+### Leftover
 
 Three more codes are still in the game, among them the usual Konami code with B, A at the end. They do nothing in this version.
 

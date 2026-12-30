@@ -6,7 +6,9 @@ Castlequest (USA).nes
 - SHA1: 7f81fe928d1213d98787f921d46d07ae1113e1d7
 - SHA256: 6ef9b958929ecbe7f26948ccbee17dedad44ce2ad0a05ac5248670a1f4b6aae1
 
-## Menu on controller 2
+## Secrets
+
+### Menu on controller 2
 
 Useful when you are stuck. It may be in the manual.
 

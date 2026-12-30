@@ -6,7 +6,9 @@ Family Circuit '91 (Japan) (En).nes
 - SHA1: 89a79a601b8e900378035cb54248843eee24aafc
 - SHA256: 073905b9f2b8efd6f6a2560fe486e10fb61ac081d094b9d6c90296abeb44383a
 
-## Two hidden courses
+## Secrets
+
+### Two hidden courses
 
 - **SELECT COURSE:** put the cursor on LONG RUN, hold **Select** and press **A**. You drive the old LONG RUN.
 - **SELECT COURSE:** put the cursor on FRANCE, hold **Select** and press **A**. You drive another FRANCE.
@@ -14,7 +16,7 @@ Family Circuit '91 (Japan) (En).nes
 
 Confirmed in the emulator for LONG RUN. The other two come from reading the game's code.
 
-## Delete saved data
+### Delete saved data
 
 On some screens **B + Select** with **A**, or **Select** with **B**, deletes an entry. Be careful with these buttons.
 

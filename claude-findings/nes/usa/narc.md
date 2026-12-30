@@ -6,7 +6,9 @@ NARC (USA).nes
 - SHA1: faa91c6dd76507338e6b050b8cb7882f6c145279
 - SHA256: 7503a02b2acc73d31921d70d7e70552b45e6fa2a438a275ca75ca468ede5e55d
 
-## Continues
+## Secrets
+
+### Continues
 
 Normally there are none in this game.
 

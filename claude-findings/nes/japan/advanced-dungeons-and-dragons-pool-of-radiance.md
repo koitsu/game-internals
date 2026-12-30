@@ -12,13 +12,13 @@ No secret that you can use was found.
 
 The game has a hidden button check for the map command **エリア** (Area): hold **Select** and press **A** on it, and the map opens even in places that forbid it. But in those places the command is missing from the menu, so you can never do it in a normal game. It worked in the emulator only after the game's memory was changed.
 
-## Useful in combat
+### Useful in combat
 
 If you gave a fighter to the computer with **Auto**, hold **B** when it is that fighter's turn: you take control back. This is a normal function, but easy to miss.
 
 The same code was confirmed in the emulator in the American version. The Japanese version was not run for this.
 
-## Leftover: win every battle
+### Leftover: win every battle
 
 The makers had a test function: hold **Select** in combat, and all enemies die at once. You win the battle and get the experience and the money.
 

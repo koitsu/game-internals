@@ -6,9 +6,11 @@ Abarenbou Tengu (Japan).nes
 - SHA1: 8d8453a47c007f9be8e8d420fc8509c2cdea613c
 - SHA256: 628802cee1f3dd2a9642cffc0496c31260c6fbfdc4d98cd63a84ea8afcf77cd8
 
+## Secrets
+
 This is the Japanese version of Zombie Nation, and the secrets are the same ([zombie-nation.md](../usa/zombie-nation.md)). There they were tried in the emulator; in this version they were only read in the code.
 
-## Refill your health
+### Refill your health
 
 1. Press **Start** to pause.
 2. Press **Up, Up, Down, Down, Left, Right, Left, Right**.
@@ -16,14 +18,14 @@ This is the Japanese version of Zombie Nation, and the secrets are the same ([zo
 
 Confirmed: tried in the emulator.
 
-## Invincibility: press Reset 77 times
+### Invincibility: press Reset 77 times
 
 1. Switch the console on. Then press **Reset** exactly 77 times.
 2. Start a game and enter the code above in a pause. Your health is now refilled all the time.
 
 Confirmed: tried in the emulator.
 
-## Choose the round: press Reset 25 times
+### Choose the round: press Reset 25 times
 
 1. Switch the console on. Then press **Reset** exactly 25 times.
 2. On the title screen press **Up, Up, Down, Down, Left, Right, Left, Right**. Do it **twice**, because the game sometimes misses a button. Then press **Start**.
@@ -31,7 +33,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. Hold exactly **A + B + Up** on controller 1 while you switch the console on or press **Reset**, until the sound test opens.
 2. **Left** and **Right** choose the first or the second number, **Up** and **Down** change it.
@@ -39,7 +41,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Self-test of the cartridge
+### Self-test of the cartridge
 
 Hold **A + B + Up + Left** on **controller 2** while you switch on or press **Reset**. The game adds up its own data and shows two sums. Any button on controller 1 leaves.
 

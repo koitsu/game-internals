@@ -6,7 +6,9 @@ Last Ninja, The (USA).nes
 - SHA1: 81aa9eff337293caef26008575fca2a44dd69a5b
 - SHA256: d9d8b18ce859f9f3a578752d3d471d4f2ada6b4bf542961a54a767f63cdfca2b
 
-## Cheat power on controller 2
+## Secrets
+
+### Cheat power on controller 2
 
 The game rewards you for drowning again and again in one place.
 

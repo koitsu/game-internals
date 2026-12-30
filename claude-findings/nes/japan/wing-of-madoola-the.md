@@ -6,7 +6,9 @@ Madoola no Tsubasa (Japan).nes
 - SHA1: 7ac0430121f61fcf8469ef98de795dd84072a487
 - SHA256: 57abe0373bba73b412d32f061bf685a4a0035a5be58e34b5398ba8970a9263a7
 
-## Continue after Game Over
+## Secrets
+
+### Continue after Game Over
 
 You keep your items and power-ups, and your life points are set to 1000.
 

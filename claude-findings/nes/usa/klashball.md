@@ -6,7 +6,9 @@ KlashBall (USA).nes
 - SHA1: 48e01e02e21783ed625d17b383ef3e1f3d116260
 - SHA256: 090484da6f0d289172dc78c49c986896cddd8e1fde9c9d6caf6010420ba766a2
 
-## Sound tester
+## Secrets
+
+### Sound tester
 
 You need two controllers.
 
@@ -18,7 +20,7 @@ The screen SOUND TESTER appears. Controller 1 changes the digits, controller 2 p
 
 Confirmed: tried in the emulator.
 
-## A second hidden screen: MAKINOTA SHOW
+### A second hidden screen: MAKINOTA SHOW
 
 A small music and sound player with a drawn face.
 

@@ -6,7 +6,9 @@ Snow Brothers (USA).nes
 - SHA1: 3abd697c00f86badd73c59dca11d1d439936c31f
 - SHA256: b2b9e54040d7eb594793b2045161cdd1068a3ac5f0db04c5180239172f5c33fb
 
-## Time mode
+## Secrets
+
+### Time mode
 
 Timed games with a short list of stages.
 
@@ -25,7 +27,7 @@ If you press something wrong, press **B** and start the code again.
 
 Confirmed: tried in the emulator with 2 MINUTES. The lists of stages come from reading the game's code.
 
-## Leftover
+### Leftover
 
 Test screens of the developers are still in the game, but they cannot be reached.
 

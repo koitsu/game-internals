@@ -6,7 +6,9 @@ Digital Devil Story - Megami Tensei II (Japan).nes
 - SHA1: c466f4d78f384d32265b686e3e7ec5ba8c2df100
 - SHA256: fdbe04275a6e34a05a39d75d32041faf4d9cc4e6203916533a4a33ab9b248da8
 
-## All demons after the ending
+## Secrets
+
+### All demons after the ending
 
 You need two controllers.
 
@@ -16,7 +18,7 @@ You need two controllers.
 
 Not tried yet: this comes from reading the game's code.
 
-## Shortcuts with controller 2
+### Shortcuts with controller 2
 
 - **New hero, giving out the points:** hold **B** on controller 2 and press **A** on controller 1 to finish at once.
 - **Entering the name:** the same buttons leave at once.

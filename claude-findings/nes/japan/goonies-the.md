@@ -6,7 +6,9 @@ Goonies (Japan).nes
 - SHA1: e0c48b7bdb174467561a74ac69fea55af7b2ca28
 - SHA256: c6ff0322bdc5c0b0fe75ad468eded052465baa3a03309be5536fe89770bb05d6
 
-## Continue after Game Over
+## Secrets
+
+### Continue after Game Over
 
 You go on in the same room with new lives. Your score goes back to 0.
 
@@ -17,7 +19,7 @@ You go on in the same room with new lives. Your score goes back to 0.
 
 Confirmed: tried in the emulator.
 
-## Hidden bonus objects
+### Hidden bonus objects
 
 Invisible spots are spread over the stages. Something appears there only if you touch the spot **while you hold the right buttons**. The buttons depend on the stage, and on how often you have finished the game:
 

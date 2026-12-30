@@ -6,7 +6,9 @@ Ninja Cop Saizou (Japan).nes
 - SHA1: 503750c2accb50790767d2c82295940947afa49b
 - SHA256: 090821ddd6526b307d4adc6fe5153535baf23c39ed5195160e1d67be02dca288
 
-## Invincible
+## Secrets
+
+### Invincible
 
 1. Switch on. A ninja appears on a black screen, before the title.
 2. At once press **B, B, Select, A, Up, Select, Right, Start**. Do not wait too long between the buttons; the screen goes on by itself.
@@ -15,7 +17,7 @@ Ninja Cop Saizou (Japan).nes
 
 Confirmed: tried in the emulator. We do not know what happens when you fall into a hole.
 
-## Stage passwords
+### Stage passwords
 
 There is no password screen. When the title shows PUSH START BUTTON, press one of these rows, one button at a time. **Start** at the end belongs to it. The story plays first, then the stage (ROUND) begins.
 

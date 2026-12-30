@@ -6,20 +6,22 @@ Cosmic Wars (Japan).nes
 - SHA1: 387669e5666164f93f6051f7f063dfe693f4bb7a
 - SHA256: 24b2da17404659b009a76575c12d74d4fb9b66848b302508cdccadb9bd1db111
 
-## See the ending
+## Secrets
+
+### See the ending
 
 1. On the title menu (NEW GAME, CONTINUE) hold **A + B + Select + Up + Right** and press **Start**.
 2. The scene that comes after all stages is shown.
 
 Confirmed: tried in the emulator.
 
-## 20 of every unit
+### 20 of every unit
 
 While you set up a new game hold exactly **B + Select + Start + Down** on controller 1. Every number of units becomes 20, for both sides. It also works on the screen after CONTINUE.
 
 Not tried yet: this comes from reading the game's code.
 
-## Another set of enemies
+### Another set of enemies
 
 While you set up a new game hold **A** or **B**, or **A + B**, on controller 2 until the set-up is over. The enemies are then those of a game that was already finished once (A or B) or twice (A + B).
 

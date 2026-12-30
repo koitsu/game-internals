@@ -16,7 +16,7 @@ Two codes work on the title screen, on **controller 2**. For both:
 - After a wrong button start the code again.
 - A code lasts until you press Reset or switch off.
 
-## Stage select
+### Stage select
 
 It works only with the lines "1P CONT" and "2P CONT". They appear after you have played a game.
 
@@ -28,7 +28,7 @@ It works only with the lines "1P CONT" and "2P CONT". They appear after you have
 
 Confirmed: tried in the emulator. (The continue line was made available there by hand.)
 
-## All hidden entrances are open
+### All hidden entrances are open
 
 Normally you must throw a grenade near an underground entrance to find it.
 
@@ -37,7 +37,7 @@ Normally you must throw a grenade near an underground entrance to find it.
 
 Confirmed: tried in the emulator; the first entrance was open.
 
-## Codes that a normal controller cannot enter
+### Codes that a normal controller cannot enter
 
 The developers had more codes, among them one for near invincibility. They need all four directions held at the same time, which a normal controller cannot do.
 

@@ -6,7 +6,9 @@ Predator (Japan).nes
 - SHA1: 2abbb64955adc3492c0727082029c4897edaee74
 - SHA256: 5830bb88a23f958b7d167f7171b6de0ff52dea569f60356c93dc668c9202f82f
 
-## Skip a "big mode" stage
+## Secrets
+
+### Skip a "big mode" stage
 
 For this and the next secret you must hold opposite directions at the same time. A normal controller is made to prevent that. A worn controller, or one with separate direction buttons, can do it.
 
@@ -15,14 +17,14 @@ For this and the next secret you must hold opposite directions at the same time.
 
 Confirmed: tried in the emulator.
 
-## Skip a normal stage
+### Skip a normal stage
 
 1. During a normal stage hold **Left + Right**.
 2. Also press **A** for the stage's first exit, or **B** for its second exit. Not both.
 
 Not tried yet in this version: the same code is in the game, and it works in the American version.
 
-## Give up a life
+### Give up a life
 
 1. Press **Start** to pause.
 2. Press **A** or **B**. You lose a life.

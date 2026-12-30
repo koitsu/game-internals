@@ -6,7 +6,9 @@ Lunar Pool (USA).nes
 - SHA1: ff9560a863cda4298ffea40a73acad32282b132a
 - SHA256: 50f3a4f77aa2b9c02523f2082e1552713d830d55b2ecf9135da9893a988a7385
 
-## Stage skip: press Reset 58 times
+## Secrets
+
+### Stage skip: press Reset 58 times
 
 1. Switch the console on and wait for the title screen.
 2. Press **Reset exactly 58 times**. Let the title screen appear each time, and do not switch off.
@@ -17,7 +19,7 @@ With one Reset too many it no longer works. Switch off and begin again.
 
 Confirmed: tried in the emulator.
 
-## Sound test
+### Sound test
 
 1. On the screen after the title, where you set the stage and the friction, set the friction to **58** with **Left** and **Right**.
 2. Set the stage to a number from **1 to 16** with **Up** and **Down**. This is the number of the sound.
@@ -25,7 +27,7 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-## Another song at Game Over: press Reset 10 times
+### Another song at Game Over: press Reset 10 times
 
 1. Switch the console on and press **Reset exactly 10 times**, letting the title screen appear each time.
 2. Play. The game over screen uses another piece of music.

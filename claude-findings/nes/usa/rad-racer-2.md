@@ -6,7 +6,9 @@ Rad Racer II (USA).nes
 - SHA1: 5679a384aab6e5331df98ba2bd4693f8d10762b7
 - SHA256: 309585189fff15b3193249340ea5a8f53c009d1033b0a4b407439bb1ac123ae2
 
-## Start on any course
+## Secrets
+
+### Start on any course
 
 1. On the title screen press **B** once for every course you want to skip. Three presses start on course 4, seven on course 8. Nothing on the screen shows the number.
 2. Hold **Up + Left** and press **Start**.
@@ -15,7 +17,7 @@ Rad Racer II (USA).nes
 
 Confirmed: tried in the emulator.
 
-## Drive in the dark
+### Drive in the dark
 
 The road, the sky and the hills are black. You see only the car and a few signs. It lasts for one course.
 
@@ -25,7 +27,7 @@ The road, the sky and the hills are black. You see only the car and a few signs.
 
 Confirmed: tried in the emulator with 8 presses. The other numbers come from reading the game's code.
 
-## Continue
+### Continue
 
 1. After a game over the map is shown. Press **Start** once to leave it.
 2. On the title screen hold **A** and press **Start**. You begin on the course you had reached.
