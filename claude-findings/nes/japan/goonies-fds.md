@@ -8,17 +8,61 @@ Goonies (Japan) (Disk Writer).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+The secrets are the same as in the [cartridge version](goonies-the.md).
+
+### Continue after Game Over
+
+You go on in the same room with new lives. Your score goes back to 0.
+
+1. After you lose the last life, wait for the words GAME OVER.
+2. Hold **Up + A** and press **Start**.
+
+**Start** alone does not continue.
+
+Confirmed: tried in the emulator.
+
+### Hidden bonus objects
+
+Invisible spots are spread over the stages. Something appears there only if you touch the spot **while you hold the right buttons**:
+
+| Stage | First time (and 3rd, 5th ...) | Second time (and 4th, 6th ...) |
+|---|---|---|
+| 1 | **B** | **B + Down** |
+| 2 | **Down** | **Down + Left** |
+| 3 | **Right** | **Down + Right** |
+| 4 | **Up** | **Up + Right** |
+| 5 | **B + Down** | **B + Down + Left** |
+| 6 | **Left** | **Up + Left** |
+| 7 | **B**, and only while you have shots left | the same |
+| 8 | **Down** | **Down + Left** |
+| 9 | **B** | **B + Right** |
+
+You get a diamond (500 points), a bag (200 points) or a figure that flies across the screen (1000 points).
+
+**The first spot** is in the first room: go to the middle floor, to the far left, below the skull door, and hold **B**. You get the diamond.
+
+In stage 7 you also need the item that lets you shoot with **B**, with at least one shot left.
+
+Confirmed for the first spot: tried in the emulator. The other stages come from reading the game's code. Where the other spots are is not known.
 
 ## Technical details
 
-Famicom Disk System image, 1 side. No mapper.
+Status: **read in the code; tried in MesenCE.**
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Buttons: `$F5` new, `$F7` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-Pad routine: the disk system BIOS reads the controllers. Buttons in `$0510`, `$0500`, `$F5`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+### Continue
 
-### Result: no secret button code found
+$66D8: on the game-over screen a new press of Start is needed; `and #$88; cmp #$88` on the held buttons `$F7` (Up + A) leads to the continue ($66E7), which clears the score `$07F3`-`$07F5` and sets `$46` = 2 lives.
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Seen: with Up + A the game goes on in the same room (`$80`) with `$46` = 2 and a score of 0. With Start alone it does not. For the test the lives and the room were set by hand.
+
+### Hidden objects
+
+$AEE7-$AF48, tables $AF4A (rounds 1, 3 ...) and $AF54 (rounds 2, 4 ...), index = stage `$A3`. The bytes are the same as in the cartridge version ($D082, $D08C). Stage 7 ($AF3D) needs `$05F2` not 0 and B. `$05F2` is set to $32 (50) when an item is taken ($933A), and $9439 uses it when B is pressed.
+
+Seen: with B held on the first spot the score goes up by 500, without B nothing happens. The player was moved there by hand.
+
+### Not a secret
+
+$93E2 tests B together with a state of the player (`$0511`). `$0501` is the player's own copy of the buttons ($7828), not controller 2.

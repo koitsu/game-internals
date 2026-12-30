@@ -8,17 +8,38 @@ Dusty Diamond's All-Star Softball (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Free camera
+
+You need two controllers. Be quick; the title screen does not stay long.
+
+1. On the title screen hold **Up** on **controller 2** and press **A** 6 times. Then hold **Down** and press **B** 4 times.
+2. Press **Select** on controller 1.
+3. In the game hold **Start** on controller 1. The **D-pad** moves the camera.
+
+Partly confirmed: the game accepted the code in the emulator. The camera comes from reading the code.
+
+### Hidden picture
+
+You need two controllers.
+
+1. While the home run show runs, hold **Up** on **controller 2** and press **A** 3 times. Then hold **Down** and press **B** 6 times.
+2. Press **Select** on controller 1.
+
+A drawing of seven cave people with their Japanese names appears, probably the makers of the game, with the line PRESENTED BY BRODERBUND. Press **Reset** to leave it.
+
+Partly confirmed: the picture was opened in the emulator by hand. The buttons come from reading the code.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $D4F9, RESET $C001, IRQ $D707.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $E80C. Buttons in `$43`, `$41`, `$2F`, `$44`, `$9B`, `$2E`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$2E`/`$30` held, `$2F`/`$31` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Camera: $D7A2, counters `$5E` and `$60`, `$06DE` = 1; used at bank 2 $80CA and $8244.
+- Picture: bank 6 $B8B8, `$29` = 0 and `$28` = $0E.
+
+Seen in MesenCE: `$06DE` = 1; the picture with `$28` set by hand.

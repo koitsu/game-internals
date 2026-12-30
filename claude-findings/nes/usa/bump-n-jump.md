@@ -8,17 +8,27 @@ Bump 'n' Jump (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Continue
+
+You need two controllers.
+
+1. On the GAME OVER screen hold **Select** on controller 1. On **controller 2** press **A** and **B**, and nothing else.
+2. Press **Start** on the title screen.
+
+You begin at the scene that you had reached.
+
+Partly confirmed: with the two marks set by hand, the game started at scene 5 in the emulator. The buttons on the GAME OVER screen come from reading the code.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $81F9, RESET $8000, IRQ $8000.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 0 $811C. Buttons in `$17`, `$1D`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$17`/`$18` held, `$1D`/`$1E` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$8EC9 wants Select in `$17` and collects `$1E` in `$3B`, which must be exactly 3. $8480 then starts at the course `$56`.
+
+Seen in MesenCE: `$3B` = 3 and `$56` = 4 set by hand gave SCENE 05.

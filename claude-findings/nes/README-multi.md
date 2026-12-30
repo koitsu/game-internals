@@ -1,6 +1,6 @@
 # Highlights: Several regions
 
-The games for several regions with the most unusual secrets. Only these 8 games have any so far, and some of them are small. Each game is listed once, under its strangest requirement; within a section the games are in alphabetical order. The link leads to the exact steps.
+The games for several regions with the most unusual secrets. Only these 9 games have any so far, and some of them are small. Each game is listed once, under its strangest requirement; within a section the games are in alphabetical order. The link leads to the exact steps.
 
 "Not tried yet" means that the secret comes from reading the game's code only.
 
@@ -14,6 +14,7 @@ The games for several regions with the most unusual secrets. Only these 8 games 
 ## Multiple controllers
 
 - **[Kid Icarus (UE)](multi/kid-icarus.md)**: Haggle in a shop with A + B on controller 2. The prices go down if you are strong enough, and up if not. On the Famicom you had to talk into the microphone for this.
+- **[Wrecking Crew (W)](multi/wrecking-crew.md)**: In the DESIGN editor, two buttons held on controller 2 fill the whole board with bombs, walls or other pieces at once.
 
 ## Passwords
 

@@ -8,17 +8,22 @@ Bases Loaded 3 (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Very high fly balls
+
+Hold **A + B** on controller 1 while you switch the console on or press **Reset**. Some of the balls that are hit now fly much higher than normal, and the camera follows them up. It stays until the next Reset.
+
+Partly confirmed: the game accepted the buttons in the emulator. The effect comes from reading the code; nobody has seen it.
 
 ## Technical details
 
 Mapper 4, 16x16K PRG, 16x8K CHR. NMI $E921, RESET $FF15, IRQ $E9FE.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 15 $F1E5. Buttons in `$32`, `$36`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$34`/`$35` held, `$32`/`$33` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 15 $E825 `and #$C0; cmp #$C0` stores 1 in `$0371`. Bank 14 $9B79 then uses the tables at $A68D instead of $A67B for one group of hits (9 of 96 entries get the vertical speed $48 instead of about $27). $F827 lets the camera follow the height.
+
+Seen in MesenCE: `$0371` = 1.

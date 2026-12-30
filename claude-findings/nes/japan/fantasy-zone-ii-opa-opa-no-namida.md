@@ -8,23 +8,31 @@ Fantasy Zone II - Opa-Opa no Namida (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Continue after the game is over
 
-The game's text contains the words SECRET. They may belong to an ordinary menu; no button code that leads to them was found.
+1. Lose all your ships. Wait until the title is back.
+2. On the title press **A, A, A, Up, Up, B, B, B** and then **Start**. You have about five seconds, but a wrong button does no harm.
+
+You start again in the stage where you lost. This works three times; after that the game begins from the first stage. If you lost in the eighth stage, you start in the seventh.
+
+If you press Start without the code, a new game begins and the stage is forgotten.
+
+Confirmed: tried in the emulator with the fifth stage (its number was set by hand). The limit of three and the eighth stage come from reading the code.
 
 ## Technical details
 
 Mapper 67, 8x16K PRG, 16x8K CHR. NMI $C8BA, RESET $C096, IRQ $C95B.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; the code was tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 6 $84E7. Buttons in `$065E`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$065E` held, `$065F` before, `$0A` number of the new button. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- 2:$A6C6, called on the title: the key number in `$0A` (5 = A, 1 = Up, 6 = B) pushes a 1 into `$A8`: three times A, twice Up, three times B, so `$A8` = $FF.
+- 2:$92F7: at Start (`$0A` = 7), with `$A9` not 3 and `$A8` = $FF, the stage `$99` is taken from `$AA` and `$A9` goes up. Stage 7 becomes 6. Otherwise $93AF sets `$AA` and `$A9` to 0.
+- 2:$9471 saves `$99` in `$AA` when the game is over.
 
-### Words in the program
+### Test notes
 
-These words were found as text: SECRET. They can be part of an ordinary menu; no button code that leads to them was found.
+A real game over in the third stage saved `$AA` = 2. With `$AA` = 4 set by hand, the code gave `$A8` = $FF, and Start gave `$99` = 4 and `$A9` = 1. With one press missing the game began in the first stage.

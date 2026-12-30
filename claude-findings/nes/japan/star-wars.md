@@ -14,33 +14,41 @@ Star Wars (Japan) (Victor).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Continue
 
-The game's text contains the words SECRET. They may belong to an ordinary menu; no button code that leads to them was found.
+1. You need at least 30 crystals.
+2. On the GAME OVER screen hold **Up** and press **A** 8 times. Do not press Start before.
+3. CONTINUE appears and 30 crystals are gone. Press **Start**: 3 lives, same stage.
+
+Not tried yet: this comes from reading the game's code.
+
+### Stage select
+
+You need a controller on which **Up** and **Down** can be pressed together. A normal D-pad cannot do that.
+
+1. Go to the screen with NOVICE MISSION and PRO MISSION.
+2. Hold **Up + Down** and press **Start**. A number appears.
+3. **Down** and **Up** change it (0 to 13). **Start** begins there.
+
+Confirmed: tried in the emulator.
+
+The other game called Star Wars, by Victor, has none of this.
 
 ## Technical details
 
 Mapper 19, 8x16K PRG, 16x8K CHR. NMI $F0B7, RESET $F04C, IRQ $FD05.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $F2E3. Buttons in `$18`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$08`/`$09` held, `$0A`/`$0B` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Continue: $F903, Up in `$08`, A in `$0A`, counter `$01A7`; needs `$0145` of 30 or more.
+- Stage select: bank 5 $9C95 `lda $08; and #$0C; cmp #$0C`; stage `$0144`, and the things found in earlier stages are marked in `$0179`-`$017E`.
 
-### Words in the program
+Leftover: a frame by frame mode (controller 2: Up and B, $F094) that needs `$0111`, and a debug flag `$DE`; nothing sets them.
 
-These words were found as text: SECRET. They can be part of an ordinary menu; no button code that leads to them was found.
+Seen in MesenCE: the number screen, and the start at stage 2.
 
-### Version: Victor
-
-Mapper 4, 8x16K PRG, 16x8K CHR. NMI $E003, RESET $E7B0, IRQ $E000.
-
-Scanned in the same way. Buttons in `$0316`, `$030F`, `$2F`. The addresses can be different from the first ROM.
-
-- bank 6 $B716: `lda 7AC8,y; cmp 2F; beq B723; dey; bne B716; jmp D726; jmp D7F1; lda 0309`
-
-The addresses above the version sections are those of `Star Wars (Japan) (Namco).nes`.
+The Victor game uses `$0316` held and `$030F` new, controller 1 only; all uses are ordinary.

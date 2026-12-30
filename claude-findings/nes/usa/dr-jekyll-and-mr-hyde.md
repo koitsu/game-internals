@@ -8,17 +8,44 @@ Dr. Jekyll and Mr. Hyde (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Test mode
+
+You need two controllers.
+
+1. Wait until the title with START is complete.
+2. Press **B** on **controller 2**.
+3. On controller 1 press **Up, B, Right, Left, Down, Right, Left, A, B, Right, Select, B, Down, Start**. After a wrong button the normal game starts.
+
+The game begins as usual, but:
+
+- **Life:** when it is empty, it fills up again and you go on.
+- **A on controller 2, as Jekyll:** the stage is finished at once. In stage 6 this shows the ending, with the wedding.
+- **B on controller 2, as Jekyll:** hold it for some seconds, and Jekyll turns into Hyde.
+- **B on controller 2, as Hyde:** hold it, the meter fills up and Hyde turns back into Jekyll.
+- **A on controller 2, as Hyde:** Hyde goes back to where he began.
+
+Hyde can still die, also in the test mode: in our tests the lightning hit him after he had walked on for a moment, and the game was over. What exactly calls the lightning was not followed.
+
+Confirmed: tried in the emulator, except **A** as Hyde, which comes from reading the code. The ending was reached by setting stage 6 by hand.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 4x8K CHR. NMI $D0FF, RESET $D066, IRQ $D257.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $DE72. Buttons in `$20`, `$1E`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$1E`/`$20` held, `$21`/`$22` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Input: bank 2 $A140 (B on controller 2), loop $A1D5, table $A010; `$04A5` = 1.
+- Empty life: $E410 jumps to $E420 (fill up) instead of $E415 (death). $E7BE also skips the death at the edge of the screen.
+- Jekyll: $C848 tests A (next stage, `$1A`; stage 6 goes to $CB4F, the ending) and $C85B tests B.
+- Hyde: $E78A tests A (`$7B`-`$7E` = 0, his place) and $E79C tests B (meter $E47D, until he is Jekyll again).
+- The ending with the wedding: bank 2 $8021 wants `$04A5` or `$0496`.
+
+The death by lightning does not test `$04A5`.
+
+### Test notes
+
+Seen in MesenCE: `$04A5` = 1; A as Jekyll took `$1A` from 1 to 2 and 3; an empty life ran $E420, and $E415 in a normal game; B turned Jekyll into Hyde and ran $E7A1 as Hyde, with the meter filling up; with `$1A` = 6, A gave the wedding and END. Hyde was killed by the lightning in the test mode more than once. A as Hyde was pressed twice, but its code did not run before the lightning came.

@@ -25,7 +25,7 @@ These were test buttons of the developers. Hold them on **controller 2** during 
 
 Without A he does not die, but he stays below the screen.
 
-Confirmed: tried in the emulator.
+Confirmed: tried in the emulator. The Japanese version, [Rockman 3](../japan/rockman-3-dr-wily-no-saigo.md), has the same buttons.
 
 No special password was found.
 

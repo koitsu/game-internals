@@ -8,21 +8,29 @@ Dragon Ball Z III - Ressen Jinzou Ningen (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw a few places where the game looks at several buttons together. On a short look they are ordinary controls (menus, movement, pause or leaving a screen). There may still be a secret that the script missed.
+### Skip a scene
+
+While the story is told, hold **Select** and press **B**.
+
+Not tried yet: this comes from reading the game's code.
+
+### Hidden window
+
+In the menu with the commands press **Select + Start** together. A window opens in which you can choose something about the fights; the password remembers it. What the choices are called is not known. One of them seems to make a certain thing never happen, another leaves it to chance.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 16, 16x16K PRG, 32x8K CHR. NMI $C64D, RESET $FFD0, IRQ $C6D9.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 15 $CBA9. Buttons in `$3E`, `$3C`, `$00`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$3C`/`$3D` held, `$3E`/`$3F` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Scene: $86C7, then $879C.
+- Window: bank 12 $8595 `cmp #$0C`, window $24 ($8784). The choice `$9D` is used only at bank 12 $992C: 0 chance, 1 compares the parties, 2 always no, 3 or more compares each fighter.
 
-### Places with more than one button
-
-- bank 7 $86CD: `lda 3C; and #04; beq 86DE; lda 3E; and #02; beq 86DE; lda #01; jmp 869B`
+Leftover: bank 14 $84D8 (A + B on controller 2) has no caller.

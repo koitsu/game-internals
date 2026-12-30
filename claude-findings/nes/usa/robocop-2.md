@@ -14,31 +14,27 @@ RoboCop 2 (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Level select
 
-The game's text contains the words SECRET. They may belong to an ordinary menu; no button code that leads to them was found.
+You need two controllers.
+
+1. On the title screen hold **Up + Right** on controller 1 and exactly **Down + Left** on **controller 2**.
+2. Press **B** on controller 1 once for each level that you want to skip. A sound plays every time. **A** goes back to the first level.
+3. Let go. The arrow has moved; bring it to **CONTINUE**. (START would begin at the first level.)
+4. Press **Start**.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $FE51, RESET $FF64, IRQ $FE7F.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $DBC5. Buttons in `$02`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$44`/`$46` held, `$45`/`$47` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$EB08 (first release), $EB0B (Rev 1): `$44` and #$09, `$46` = $06; B raises the level `$59` (0 to 13, then 0 again), A sets it to 0.
 
-### Words in the program
-
-These words were found as text: SECRET. They can be part of an ordinary menu; no button code that leads to them was found.
-
-### Version: first release
-
-Mapper 1, 8x16K PRG, 16x8K CHR. NMI $FE4B, RESET $FF64, IRQ $FE76.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `RoboCop 2 (USA) (Rev 1).nes`.
+Seen in MesenCE (first release): three presses, then CONTINUE began at the fourth level, with the orders for the "OCP sludge plant complex".

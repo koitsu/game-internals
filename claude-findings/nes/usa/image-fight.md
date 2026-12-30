@@ -8,17 +8,29 @@ Image Fight (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Stage select
+
+You need two controllers.
+
+1. On the title screen hold **A + B** on **both controllers**.
+2. Press **Start** on controller 1. A screen with a stage number appears.
+3. Press **Select** on controller 1 to raise the number (1 to 9, then 1 again).
+4. Press **Start** to begin there. Only player 1 starts at that stage.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $FDE0, RESET $FF90, IRQ $FF81.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $F463. Buttons in `$15`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$17`/`$19` held, `$18`/`$1A` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 6 $A04E: both held variables together `and #$C0; cmp #$C0`. The stage is `$0331` (0 to 8).
+
+Leftover: Start + Up on both controllers when leaving this screen ($A0A4) would change one more setting, but only if the byte at $FFF8 is not 0. It is 0.
+
+Seen in MesenCE: the hidden screen opened and the chosen stage began.

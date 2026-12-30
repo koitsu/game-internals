@@ -39,7 +39,7 @@ You get one of these: a diamond (500 points), a bag (200 points) or a figure tha
 
 **The first spot** is in the first room: go to the middle floor, to the far left, below the skull door, and hold **B**. You get the diamond.
 
-Where the other spots are, and which item stage 7 needs, is not known.
+In stage 7 you need the item that lets you shoot with **B**, with at least one shot left (from the code). Where the other spots are is not known. The [disk version](goonies-fds.md) has the same secrets.
 
 Confirmed for the first spot: tried in the emulator. The other stages come from reading the game's code.
 

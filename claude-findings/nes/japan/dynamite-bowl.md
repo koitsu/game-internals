@@ -14,25 +14,40 @@ Dynamite Bowl (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Bowling in outer space
+
+1. Hold **Select** while you switch the console on or press **Reset**, until the title screen appears. Let go.
+2. Press **B, B, B, A**.
+3. Press **Start**.
+
+You bowl on a lane between the planets and the stars, and the pins fly through a ring of lights. **A** rolls the ball, and **B + Left** or **B + Right** steers it while it rolls. **Start** leaves.
+
+Confirmed: tried in the emulator. (The lane was seen, and a ball was rolled. Steering comes from reading the code.)
+
+### Special ways for the pins to fall
+
+In a normal game:
+
+- Hold **B + Up** when the ball hits the middle exactly.
+- Hold **B + Down** when only two pins are left, probably the two at the far corners.
+
+The pins then fall in a special way, probably more of them.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $9A00, RESET $9A04, IRQ $FFF9.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 0 $A110, bank 0 $A36B. Buttons in `$0404`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$0404` A, `$0405` B, `$0401` Select, `$0400` Start, `$0402`/`$0403` directions. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Space: $9A44 sets `$0212` = $FF; B adds 10 and A adds 1 to `$0213`, which must be 31 at Start ($B100), then bank 1 $C2B4.
+- Pins: bank 1 $E609 (patterns $15, $16) and $E4C1 (pattern $1A).
 
-### Version: first release
+Leftover: an editor for the patterns (bank 1 $EB6D) with no caller.
 
-Mapper 3, 2x16K PRG, 4x8K CHR. NMI $9A00, RESET $9A04, IRQ $FFF9.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Dynamite Bowl (Japan) (Rev 1).nes`.
+Seen in MesenCE (first release): the lane, and CONGRATULATIONS after a ball. Rev 1 has the same bytes.

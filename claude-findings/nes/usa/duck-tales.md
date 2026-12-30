@@ -41,7 +41,7 @@ Bank 7 `$E704`-`$E718`, in normal play with no flag guarding it:
   screen. It then moves to the room below (`$E719`-`$E73A`).
 - **If Up is held on controller 2, the routine returns first, so that move does not happen.**
 
-This is the only place in the game that reads controller 2. It looks like a developer leftover.
+The [Japanese version](../japan/wanpaku-duck-yume-bouken.md) has the same code. This is the only place in the game that reads controller 2. It looks like a developer leftover.
 
 He comes back at the top because `$0640` is a one-byte height, and the code
 that adds the falling speed (`$F27A`) lets it run over from $FF to 0. It is not proven to save him from pits: that death is a separate check (`$D1BF`-`$D1CC`) which

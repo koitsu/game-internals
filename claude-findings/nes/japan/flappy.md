@@ -8,17 +8,20 @@ Flappy (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+None found. The places where the game uses the buttons were read in its code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $8003, RESET $8007, IRQ $8006.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **the button checks were read in the code; no secret found.** Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $A25B. Buttons in `$28`, `$27`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$27`/`$28` held, joined after $A270. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+The game tests single buttons. **Start + Select** in a stage gives it up (0:$8293). The passwords come from a table at 0:$B99C, one for every five stages.
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Reset does not clear everything: when `$72` is $34, the program keeps the high score area and the last stage (0:$8026). It does not count resets.
+
+### Leftover
+
+With `$84` = $56 the program would record the buttons ($81B8), and with $78 play them back ($81A0). Only 0 was found being written to `$84`.

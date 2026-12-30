@@ -8,23 +8,40 @@ Seicross (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Continue
+
+On the title screen hold **A** and press **Start**. You go on in the last stage that you reached.
+
+Not tried yet: this comes from reading the game's code.
+
+### Invincible
+
+You need two controllers. The title screen must have been there for a moment.
+
+1. On **controller 2** hold exactly **A + B + Left**, and keep holding.
+2. On controller 1 press **Up** twice and **Down** twice.
+3. Let go and press **Start**. You cannot crash any more. This stays until you switch the console off.
+
+Confirmed: tried in the emulator.
+
+### Choose the stage
+
+1. Hold **A + B + Left** on **controller 2** in the same way.
+2. On controller 1 press **B** to raise the stage; **A** changes a second setting. The screen shows nothing.
+3. Let go and press **Start**.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $8858, RESET $8000, IRQ $FD0E.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 0 $9335. Buttons in `$AA`, `$0650`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$AA`/`$AC` held, `$0650` previous. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Continue: $89FE. Controller 2: $8A19 `lda $AC; cmp #$43`. Invincible: $9A1C. With controller 2 held, B on controller 1 steps `$063D` (0 to 2), A changes `$063C` and bit 6 of `$063F`, Up adds 1 and Down adds $10 to `$0501`. When `$0501` is $22, the crash flag is cleared in every frame. `$0500` = 1 means "go on".
 
-### Words compared with memory
-
-Most of these are marks that show if the memory survived a reset (kept high score) or belongs to this game:
-
-- bank 0 $81DD: "ERIKO"
+Seen in MesenCE: `$0501` = $22 and 30 seconds of riding without losing a bike; `$063D` changed and another stage began.

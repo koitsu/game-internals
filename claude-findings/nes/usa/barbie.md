@@ -14,25 +14,28 @@ Barbie (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Hidden names
+
+The names of three groups of people are hidden on the first screen with the copyright text.
+
+1. Hold **Select** and press **Reset**. Keep holding Select; if you let go, start again.
+2. While the first screen is shown (about 7 seconds), press **A, B, Up, Down, Left, Right, A, B** on controller 1. After a wrong button start again.
+
+CHRISTINE, ROBERT, SCOTT, VICTOR and JEFFERY WESTEFELD appear at the top, and the screen stays. To go on, press **Reset**. (By the code, holding exactly **A + B** also leaves it; that was not tried.)
+
+Confirmed: tried in the emulator. Pressing Select only after the screen had appeared did not work.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $CCD0, RESET $FFF1, IRQ $CD19.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $CFBC. Buttons in `$0465`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$0465` held, `$04CE` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Rev 1: bank 0 $AB18 wants Select in `$0465`; without it $AB22 jumps past the pad routine, so Select must already be held when the screen begins. $AB43 compares `$04CE` with the table $ABA4-$ABAB, read backwards with the counter `$075C` (8 to 0). The text is at $ABAC, the timer is `$074C`/`$074D`, and the exit is at $AB56.
+- First release: the same code at $AB3B-$AB45, table $AB99, exit $AB4B.
 
-### Version: first release
-
-Mapper 1, 8x16K PRG, 16x8K CHR. NMI $CCCE, RESET $FFF1, IRQ $CD17.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Barbie (USA) (Rev 1).nes`.
+Seen in MesenCE: `$075C` = 0 and the names, in both releases.

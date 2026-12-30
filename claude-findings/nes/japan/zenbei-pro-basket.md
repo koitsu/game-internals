@@ -8,17 +8,26 @@ Zenbei Pro Basket (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Short game
+
+Hold exactly **A + Down** on **controller 2** while you switch the console on or press **Reset**. The clock of the game now runs about twice as fast.
+
+Partly confirmed: the game accepted the buttons in the emulator. The speed comes from reading the code. The American version, [All-Pro Basketball](../usa/all-pro-basketball.md), has the same secret.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C26C, RESET $FFD0, IRQ $C2AD.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.** No match was played.
 
-Pad routine: the controllers are read at bank 1 $8676, bank 7 $C676. Buttons in `$97`, `$08`, `$07`, `$0E`, `$0D`, `$06`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Pad routine: the controllers are read at bank 7 $C66A. Buttons: `$06` / `$07` controllers 1 and 2 held, `$08` / `$09` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$C172 `lda $07; cmp #$84` stores 8 instead of $0F in `$E8`, the start value of the divider `$6B` of the clock ($F15E, $F162). Address and code are the same as in the American version.
+
+Seen: `$E8` = 8 with the buttons, $0F without.
+
+### Other checks
+
+Bank 0 $825D: A + B held on a controller during a match goes to state `$27` = 8 and remembers which player asked (`$93`). This looks like a normal function (time-out or change of players), but it was not tried.

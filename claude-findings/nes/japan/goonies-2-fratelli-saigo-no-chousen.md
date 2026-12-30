@@ -8,17 +8,30 @@ Goonies 2 - Fratelli Saigo no Chousen (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Self-test of the cartridge
+
+1. Hold **A + B** while you switch the console on or press **Reset**.
+2. After about 5 seconds the screen says GOONIES2 ONE for a moment. Then the game starts normally.
+
+It is a factory test and changes nothing in the game.
+
+Confirmed: tried in the emulator.
+
+### Leftover
+
+Other messages from the transceiver, for a button code on controller 2, are still in the game, but they cannot be reached.
 
 ## Technical details
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C07C, RESET $C008, IRQ $C0C9.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; the self-test was run in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $D0E4. Buttons in `$04`, `$75`, `$6F`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Pad routine: bank 7 $D0E4. Buttons: `$04` new, `$06` held, `$05`/`$07` the same for controller 2. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Bank 7 $CB24: A + B held after a reset. The game adds up all bytes of the ROM and compares the sum with the value at $CBC2.
+- Bank 1 $9571: A + B + Down on controller 2 when the transceiver is used takes one of 16 messages at random (list at $95E2, 13 different ones). Controller 2 is read separately only when bit 2 of `$09` is set ($D11E). `$09` is loaded from $D3A7 by `$0E` ($D364), and that code runs only after START, when `$0E` is 0. That gives 1, and both controllers are joined into one.
+
+The [American version](../usa/goonies-ii-the.md) has the same self-test and the same leftover. Its list has only two different messages.

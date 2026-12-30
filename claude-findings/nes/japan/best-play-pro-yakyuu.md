@@ -14,31 +14,22 @@ Best Play Pro Yakyuu (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Erase everything
+
+Hold **Select + A** (or **Select + B**) on controller 1 while you switch the console on. All saved data is replaced by the data of a new cartridge. The game does not ask first. Reset is not enough: the console must have been off.
+
+Confirmed: tried in the emulator. (The part of the program that erases was seen running.)
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 4x8K CHR. NMI $8000, RESET $FFB0, IRQ $8003.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 0 $8152, bank 5 $9155. Buttons in `$7B`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$2C`/`$2D` held. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$807F `lda $2C; and #$07; cmp #$05` leads to $8099, which copies the first data to $6000-$7FFF. $8032 checks `$02FF`, so this happens only after power-on. The same code was not found in the '90, II and Special versions.
 
-### Words compared with memory
-
-Most of these are marks that show if the memory survived a reset (kept high score) or belongs to this game:
-
-- bank 0 $8089: "BESTPLAY"
-
-### Version: first release
-
-Mapper 1, 8x16K PRG, 4x8K CHR. NMI $8000, RESET $FFB0, IRQ $8003.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Best Play Pro Yakyuu (Japan) (Rev 1).nes`.
+Seen in MesenCE: $8099 ran.

@@ -8,17 +8,27 @@ Bubble Bobble 2 (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Two codes in the ball games
+
+In a bonus stage with a ball game press **Start** to pause and hold **Up**.
+
+- Press **A**: a friend plays the other side.
+- Press **B**: many balls. This works only in the bonus stage after round 60.
+
+The same buttons again switch it off. The [American version](../usa/bubble-bobble-part-2.md) has the same codes.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 48, 8x16K PRG, 16x8K CHR. NMI $E14F, RESET $E000, IRQ $E139.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $E2E7. Buttons in `$0E`, `$72`, `$73`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$0A` held, `$0E` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 3 $BB60: Up in `$0A`, then A toggles `$A4` and B toggles `$AA` (B only with `$8F` = 3).
+
+Leftover: a round select on controller 2 (bank 4 $9CF6) with no caller.

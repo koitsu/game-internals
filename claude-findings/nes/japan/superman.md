@@ -8,17 +8,26 @@ Superman (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Stronger powers
+
+You need two controllers.
+
+1. Enter your name. Then the game asks for your blood type (A, B, O, AB).
+2. On that screen hold exactly **A + B + Up** on **controller 2**. A small sign appears in two places.
+3. Let go, and choose the blood type with controller 1.
+
+Superman's powers now have other starting values, up to five times as high. The password remembers it.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $E8E3, RESET $FFED, IRQ $EE37.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $EE71. Buttons in `$F5`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$F5`/`$F6` new, `$F7`/`$F8` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$874E `lda $F8; cmp #$C8` stores $80 in `$05D7`. $E2DF then takes the powers from the table $E321 instead of $E317 (three numbers at `$05BA`): for the first blood type 500/320/400 instead of 100/100/100. They are used for movement ($99F5) and for damage ($DD65). The status screen shows another sign ($8561).

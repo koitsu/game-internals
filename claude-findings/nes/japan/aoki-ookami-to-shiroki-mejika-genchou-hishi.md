@@ -8,17 +8,30 @@ Aoki Ookami to Shiroki Mejika - Genchou Hishi (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+None found. The whole program of the game was decoded, and every place that uses the buttons was looked at. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 5, 32x16K PRG, 32x8K CHR. NMI $F60C, RESET $F500, IRQ $FE9C.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **every button check was read in the decoded program; no secret found.** Nothing was run.
 
-Pad routine: the controllers are read at bank 31 $F9C1. Buttons in `$95`, `$96`, `$97`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$95`/`$96` held ($F9B4). Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### How it was read
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+The game is Koei bytecode. A function begins with `jsr $DE22` and its frame size; the dispatcher is at $DE66 with the handlers at $E637 and $E737. It is the same language as in Bandit Kings, and `tools/koeivm.py` reads it (the last bank must be named bank15). 1325 functions were decoded; only 3 places stayed unknown (byte $FF in bank 15 and bank 24).
+
+The program gets the buttons only through system call 17 ($FC9D, `lda $95,x`). It is used in these helpers: $C51C, $C54C, $C57A and $CE5D in the last bank, and $8CB8 in bank 24. All their callers were read, also those of $CEB2, which waits with a blinking cursor.
+
+### Result
+
+Every caller tests single buttons, any button, or a direction and its diagonals (bank 27). There is no list of buttons, no counter of presses, no test of the buttons at the start of the program ($C0EE), and no text that a name is compared with. Controller 2 does the same as controller 1 in most menus.
+
+### Leftovers
+
+These are in bank 7 and have no caller:
+
+- $9147: a screen that goes through pictures or tiles by three numbers. A and B go on in larger steps, any other button in small ones.
+- $91AF: a screen where Up and Down choose a number from 0 to 32 and Left and Right one from 0 to 99, any other button starts something with them, and B leaves.
+- $90F7: a search for one text inside another.

@@ -8,17 +8,23 @@ Puzznic (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Level select
+
+1. Enter the password **FCPZ** for the ordinary game (160 levels), or **ZZ1C** for the Gravnic game (80 levels).
+2. At the beginning of a level press **A** for the next level and **B** for the one before. **Start** plays it.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $8681, RESET $8000, IRQ $86CF.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $8FAE. Buttons in `$F5`, `$F7`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$F5`/`$F6` new, `$F7`/`$F8` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Passwords: $E56D-$E5A3, `$06FA` = 1; the level select is at $9F56.
+
+Leftover: a sound test at $8442 with no caller. It is not in the Japanese version.

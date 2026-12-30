@@ -14,25 +14,45 @@ Best Keiba - Derby Stallion (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+All of these need two controllers. The later game [Derby Stallion - Zenkoku Ban](derby-stallion-zenkoku-ban.md) has similar ones.
+
+### See the ending
+
+1. Leave the title screen alone until the demo begins.
+2. Hold exactly **B + Up** on **controller 2** while the demo race begins. Do not touch controller 1.
+
+After the race you see the ending: a row of banners with the names of the big races, and congratulations.
+
+Confirmed: tried in the emulator.
+
+### Picture viewer
+
+1. On the title screen hold **Right** on **controller 2** and press **A** or **Start** on controller 1.
+2. The **D-pad** goes through 32 pages with the graphics of the game. Each page also starts a tune.
+3. **A** stops the music, **B** starts the game again.
+
+Confirmed: tried in the emulator. (That the viewer opens; the single buttons come from reading the code.)
+
+### Hidden numbers of a horse
+
+On the page of a horse hold exactly **B + Right** on **controller 2** and press **A** on controller 1. A list of the numbers that the game keeps for this horse appears.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $8000, RESET $FFC0, IRQ $8003.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 0 $8070, bank 1 $AC9A. Buttons in `$2C`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$2C`/`$2D` held. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Ending: bank 2 $80EF `lda $2D; cmp #$12`, screen at $EA6D.
+- Viewer: bank 1 $84C1 `lda $2D; bmi`, loop at $ED2E. Pages change through $DFFF.
+- Horse: bank 1 $88AE `cmp #$82`, screen at $ED7F, list $ADF2. Which menu leads to this page was not followed.
 
-### Version: first release
+Bank 0 is at $8000, the others run at $C000. The addresses are the same in Rev 1.
 
-Mapper 1, 8x16K PRG, 16x8K CHR. NMI $8000, RESET $FFC0, IRQ $8003.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Best Keiba - Derby Stallion (Japan) (Rev 1).nes`.
+Seen in MesenCE (first release): the viewer and the ending.

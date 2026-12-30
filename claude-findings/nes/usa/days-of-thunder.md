@@ -8,17 +8,30 @@ Days of Thunder (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### The gallery of the makers
+
+Spell DAZE. The number of times you press **B** is the place of the letter in the alphabet, and **A** ends the letter.
+
+1. Leave the game alone until the logo with PRESS START TO PLAY is shown (about 30 seconds). It stays for some seconds only, so be quick.
+2. Press **B** 4 times, **A**. That is D.
+3. Press **B** once, **A**. That is A.
+4. Press **B** 26 times, **A**. That is Z.
+5. Press **B** 5 times, **A**. That is E.
+
+A GALLERY opens: pictures drawn by the makers of the game, with jokes about where they work and who they are, and a wish for a merry Christmas. Any button shows the next of the 9 pictures. After the last one the game starts again.
+
+Confirmed: tried in the emulator. (All 40 presses were made in time by the emulator; three of the pictures were looked at.)
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 32x8K CHR. NMI $8059, RESET $FDF5, IRQ $805C.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $C0EF. Buttons in `$0210`, `$12`, `$13`, `$020E`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: used directly by $FE6B. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 5 $9794 calls $FE6B: B raises `$0245`, A compares it with the letter `$0244` of the table $FEA2 ("DAZE"). A wrong letter starts from the beginning. Pictures: bank 5 $8B00-$8D50, number `$EE`. The logo waits longer the bigger `$0548` is.
+
+Seen in MesenCE: the gallery, with the real presses.

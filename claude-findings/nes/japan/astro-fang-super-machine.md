@@ -8,17 +8,30 @@ Astro Fang - Super Machine (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Stage select
+
+1. As soon as the title screen appears, press **Up, Up, Down, Down, Up, Down, Down**, then **A** or **B**. These must be your first buttons.
+2. Press **Start**.
+3. When the map of the road is shown, **Select** changes the stage (6 stages) and **A** begins.
+
+Confirmed: tried in the emulator.
+
+### Never run out of fuel
+
+Use **B** as the last button of the same code. You also get the stage select, and an empty gauge no longer ends the game.
+
+Partly confirmed: the game accepted the code in the emulator. The effect on the gauge comes from reading the code.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $F4ED, RESET $F8F6, IRQ $F003.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $FA22. Buttons in `$15`, `$1E`, `$16`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$15` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 4 $A283 compares the first eight presses (`$00`-`$07`) with the table $A2A6. A stores 1 in `$60`, B stores 2. Stage select: $C878, stage `$58` (0 to 5). Gauge: bank 5 $B04D and $B0C6 test `$60` = 2.
+
+Seen in MesenCE: `$60` = 2, and Select led to another map and another landscape.

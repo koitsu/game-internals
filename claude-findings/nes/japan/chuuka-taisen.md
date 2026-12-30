@@ -8,17 +8,27 @@ Chuuka Taisen (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Hidden settings
+
+1. Wait until the title is complete and PUSH START BUTTON is shown. Do not wait for the demo.
+2. Hold **B + Up + Left** and press **Start**. Let go of everything.
+3. Press **Select**, **B**, **Left**, one after the other. A wrong button starts the normal game.
+4. A menu appears: GAME LEVEL (EASY, NORMAL, HARD), PLAYER STOCK (your lives), POWER SELECT (ON, OFF) and EXIT. **Up** and **Down** choose a line, **Select** changes it, and **Start** on EXIT leaves.
+
+With POWER SELECT on, pause the game and press **B** to choose your special weapon.
+
+Confirmed: tried in the emulator. (The menu was seen; the weapon in the pause comes from reading the code.)
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C0C8, RESET $FFD9, IRQ $C0C7.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $C62B. Buttons in `$08`, `$07`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$07` held, `$08` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 6 $98B1 `and #$4A; cmp #$4A`; then three presses from the table $98F6; menu at $94AC. It needs `$03E2` = 1 (the logo has arrived). Stock `$AE`, level `$30`, weapon select bit 1 of `$CF`; in the pause bank 0 $813F steps `$A3`.
+
+Seen in MesenCE: the menu.

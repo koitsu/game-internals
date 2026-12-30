@@ -62,4 +62,6 @@ Password: bank 1 $9668 needs two correct check characters and then unpacks items
 
 ### Reset
 
+The [Japanese version](../japan/goonies-2-fratelli-saigo-no-chousen.md) has the same self-test and the same leftover.
+
 Besides the self-test, RESET keeps page 7 (high score) if `$07F0`-`$07FF` hold the values $F0-$FF. No Reset counter.

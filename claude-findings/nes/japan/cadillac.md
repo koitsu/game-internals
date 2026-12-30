@@ -8,17 +8,28 @@ Cadillac (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### The same cards every time
+
+You need two controllers.
+
+1. In the first menu choose the last line, the one for the level of the game.
+2. On **controller 2** hold **B** and press **Up, Right, Right**. The background turns pink.
+3. Start a game and hold **A** on **controller 2** while the cards are shuffled.
+
+The cards now always come in the same order, which the makers prepared. Whether it is good for you is not known.
+
+Partly confirmed: the pink screen was seen in the emulator. The prepared cards come from reading the code.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $C192, RESET $C100, IRQ $C19D.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 1 $E2AA. Buttons in `$00`, `$01`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$17`/`$18` new, `$19`/`$1A` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 1 $C2CE: with B held on controller 2, Up sets `$05FE` to $22, Down adds $17, Left $0B and Right $2D; $C31D wants $7C (`$40` = $34, the colour). $D3CC: A on controller 2 and `$05FE` = $7C copy 52 cards from bank 0 $A2D8 to `$0505` ($DC8C). This is only in the branch with `$30` of $10 or more.
+
+Seen in MesenCE: `$05FE` = $7C, `$40` = $34.

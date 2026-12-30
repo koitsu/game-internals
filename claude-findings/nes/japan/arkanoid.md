@@ -8,17 +8,38 @@ Arkanoid (Japan) (En).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Continue
+
+1. After the game over wait for the title screen. Do not press Reset.
+2. Hold **A + B** and press **Select** five times.
+3. Press **Start**.
+
+You go on in the round that you had reached, with 3 lives and no points. It works up to round 33.
+
+Confirmed: tried in the emulator.
+
+### Skip a round
+
+This works in rounds 1 to 15.
+
+1. When a round begins, the ball sits on the Vaus. Hold **Start** already before that.
+2. Now press **A** as well and hold both. The round is over at once.
+
+If you press Start while the ball is flying, the game only pauses.
+
+Not tried yet: this comes from reading the game's code. It works in the American version.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 2x8K CHR. NMI $80A0, RESET $8000, IRQ $809B.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 0 $8C55. Buttons in `$04`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$00` held, `$01` previous. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Continue: bank 0 $9C9E: exactly A + B + Select held with Select new counts in `$0132`; five or more are needed when Start is pressed. The round is kept in `$21` (player 2: `$24`) until Reset. Highest round allowed: 33.
+- Round skip: $8668: `$00` = $90 (A + Start) while the round number `$1A` is below $10.
+
+Seen in MesenCE: with `$21` set to 9 by hand the code started round 9. The round skip was not tried in this version.

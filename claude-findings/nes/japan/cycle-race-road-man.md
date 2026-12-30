@@ -8,17 +8,29 @@ Cycle Race - Road Man (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Choose the stage
+
+You need two controllers.
+
+1. Hold exactly **A + B** on **controller 2** while you switch the console on or press **Reset**.
+2. Start a game and go on to the map of Japan (PUSH A BUTTON).
+3. Press **Up** or **Down** on controller 1 to choose one of the 18 stages. The lit part of the map moves.
+4. Press **A**.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C000, RESET $C006, IRQ $C00C.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $C206. Buttons in `$10`, `$12`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$13`/`$14` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$C574 calls bank 0 $BF96; $BFC4 `lda $14; cmp #$03` sets `$043D`. $D263 then lets Up and Down change the stage `$0287` (0 to 17).
+
+Leftover: $C677, more test buttons on controller 2, has no caller.
+
+Seen in MesenCE: Up twice and A gave STAGE 3 with the first team.

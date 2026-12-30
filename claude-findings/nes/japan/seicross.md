@@ -14,31 +14,38 @@ Seicross (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Continue
+
+On the title screen hold **A** and press **Start**. You go on in the last stage that you reached.
+
+Not tried yet: this comes from reading the game's code.
+
+### Invincible
+
+You need two controllers. The title screen must have been there for a moment.
+
+1. On **controller 2** hold exactly **A + B + Left**, and keep holding.
+2. On controller 1 press **Up** twice and **Down** twice.
+3. Let go and press **Start**. You cannot crash any more. This stays until you switch the console off.
+
+Not tried yet: this comes from reading the game's code. It works in the American version.
+
+### Choose the stage
+
+1. Hold **A + B + Left** on **controller 2** in the same way.
+2. On controller 1 press **B** to raise the stage; **A** changes a second setting. The screen shows nothing.
+3. Let go and press **Start**.
+
+Not tried yet: this comes from reading the game's code. It works in the American version.
 
 ## Technical details
 
 Mapper 185, 2x16K PRG, 1x8K CHR. NMI $8851, RESET $8000, IRQ $FCF8.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $931F. Buttons in `$AA`, `$0650`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$AA`/`$AC` held, `$0650` previous. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Words compared with memory
-
-Most of these are marks that show if the memory survived a reset (kept high score) or belongs to this game:
-
-- bank 0 $8223: "ERIKO"
-
-### Version: first release
-
-Mapper 0, 2x16K PRG, 1x8K CHR. NMI $8852, RESET $8000, IRQ $FCF9.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Seicross (Japan) (Rev 1).nes`.
+Continue: $89EF (Rev 1). Controller 2: $8A03 (Rev 1) or $8A04 (first release). Invincible: $9A06 (Rev 1). With controller 2 held, B on controller 1 steps `$063D` (0 to 2), A changes `$063C` and bit 6 of `$063F`, Up adds 1 and Down adds $10 to `$0501`. When `$0501` is $22, the crash flag is cleared in every frame. `$0500` = 1 means "go on".

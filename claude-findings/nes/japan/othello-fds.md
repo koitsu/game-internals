@@ -14,25 +14,56 @@ Othello (Japan) (DV 3, 5) (Disk Writer).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Hidden board editor
+
+Build your own position and play on from there. You need two controllers.
+
+1. Choose BLACK, WHITE or MANUAL and go on to the last menu, the one with the time limit. Do not hold Select in the first menu.
+2. On **controller 1** hold **B + Select**. On **controller 2** hold **A + Right**.
+3. Press **A** on controller 1 and keep all five buttons held until the game board appears. **Start** must not be held.
+4. The board is empty and has a cursor. The **D-pad** moves it, **A** puts a disc of one colour and **B** one of the other.
+5. **Start** begins the game from your position.
+
+Not tried yet: this comes from reading the game's code. It works in the cartridge versions.
+
+### SLOT mode
+
+A game of luck for two players. It is not in the menu.
+
+1. In the first menu (BLACK, WHITE, MANUAL) hold **Select** and press **A** or **Start**. The word SLOT appears.
+2. The two players take turns. **B** stops the reels, and a disc is put on the square that they show.
+
+If you hold **Select** and press **B** instead of A, one light runs over the whole board.
+
+Not tried yet: this comes from reading the game's code. The menu was tried in the cartridge version.
+
+### Slot game after a two-player game
+
+A last chance for the loser.
+
+1. Play a game for two players (MANUAL) to the end.
+2. While the result is shown, hold **Select** on controller 1 and press **A** on controller 1 or 2.
+3. SLOT GAME appears. Each player gets one turn; the one who pressed A goes first. **B** stops the reels, which choose the colour of a disc and its square.
+4. The discs are counted again, so the winner can change.
+
+Not tried yet: this comes from reading the game's code.
+
+### A fifth level
+
+Not a button code: if you beat the highest level (4), the next game is played at level 5, which is not in the menu. Beating that shows an ending.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Famicom Disk System image, 1 side. No mapper.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at file 0 $C5AA, file 0 $D5EE. Buttons in `$06`, `$07`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$06`/`$07` held, `$08`/`$09` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Version: DV 3, 5, Disk Writer
-
-Famicom Disk System image, 1 side. No mapper.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Othello (Japan) (DV 2).fds`.
+- Board editor: file 2 $7626 (DV 2) or $7630 (DV 3, 5); the flag is `$6009` instead of `$0101`. The empty board is drawn at $8776 (DV 2) or $8787 (DV 3, 5).
+- SLOT mode: $73D3, $73FE, flag `$600B`, branch at $7185.
+- Slot game after a game: $7A10, $7B3D (DV 3, 5). In DV 2 this place was not read; it is assumed to be the same.

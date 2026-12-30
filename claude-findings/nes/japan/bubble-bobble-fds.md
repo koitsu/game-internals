@@ -8,23 +8,40 @@ Bubble Bobble (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Sound test
 
-The game's text contains the words SECRET. They may belong to an ordinary menu; no button code that leads to them was found.
+You need a controller on which all four directions can be pressed together, which a normal D-pad cannot do, and controller 2.
+
+1. When the title picture is complete, press **Up + Down + Left + Right** on controller 1. A sound answers.
+2. Hold buttons on controller 1 and press only **A** on **controller 2**. Each combination plays another sound.
+
+Partly confirmed: the game accepted the four directions in the emulator. The rest comes from reading the code.
+
+### Give a life away
+
+With two players, press **Start** to pause, then **Select**. One of your lives goes to the other player.
+
+Not tried yet: this comes from reading the game's code.
+
+### SUPER game
+
+After the ending the harder SUPER game is saved on the disk. On the title menu **A** switches it on and **B** off.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the disk system BIOS reads the controllers. Buttons in `$F8`, `$F5`, `$F6`, `$F7`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$F5`/`$F6` new, `$F7` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Sound test: file 4 $60C7 `cmp #$0F`, `$610D` = 1; $6113 plays the number made by the held buttons (below $23).
+- Life: file 6 $B0F5. SUPER: file 6 $B26A, `$046C`.
 
-### Words in the program
+A text in file 7 near $7160 speaks of a secret door; what it needs was not worked out.
 
-These words were found as text: SECRET. They can be part of an ordinary menu; no button code that leads to them was found.
+Seen in MesenCE: `$610D` = 1.

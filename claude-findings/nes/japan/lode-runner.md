@@ -8,17 +8,26 @@ Lode Runner (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Game speed
+
+1. In the game press **Select** to go to the screen STAGE.
+2. Hold **Select** and press **A** to make the game faster, or **B** to make it slower. Each press is one step. A sound tells you that it worked, but no number is shown.
+3. Without Select, **A** and **B** choose the stage.
+
+The speed stays until you press Reset. Do not go too far: after the fastest speed comes a very slow one.
+
+Not tried yet: this comes from reading the game's code. It works in the American version, which has the same code.
 
 ## Technical details
 
 Mapper 0, 1x16K PRG, 1x8K CHR. NMI $C02C, RESET $C000, IRQ $FFF9.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $C1F1, bank 0 $E8E6. Buttons in `$06`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$06` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$C4EA lowers and $C50B raises `$E5`, the number that the game waits for ($C49F). It is $23 at the start.
+
+Also: in EDIT MODE, Select looks for the Famicom keyboard ($E9B8) and opens a menu with SAVE and LOAD if it is there. Select + Start leaves the editor ($E70E).

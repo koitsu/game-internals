@@ -8,17 +8,39 @@ Kick Challenger - Air Foot - Yasai no Kuni no Ashi Senshi (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Stage select
+
+1. On the title screen, hold **A + B** and press **Start**. The words STAGE SELECT appear.
+2. Choose stage 1, 2 or 3 with **Right** and **Left**.
+3. Press **A**. Then turn the disk to side B as usual.
+
+Confirmed: tried in the emulator.
+
+### Power-up or shortcut in the pause
+
+1. Press **Start** to pause.
+2. Press **Select, A, A, A, Up**. After a wrong button, begin again with Select.
+3. The game goes on by itself, and the last step decides what you get:
+   - **Keep Up held** until the game goes on: you are powered up.
+   - **Let go of all buttons at once**: you go straight to the end of the stage, where the boss waits.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
-Famicom Disk System image, 2 sides. No mapper.
+Status: **read in the code; tried in MesenCE.**
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Pad routine: the controllers are read at $92AE. Buttons: `$3E` held, `$83` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-Pad routine: the controllers are read at file 3 $92C0. Buttons in `$3E`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+### Stage select
 
-### Result: no secret button code found
+Bank 7 $A00B: `$3E` and #$03 = $03 (A + B held) when the game starts, just after Start on the title. $A107 draws the menu; `$89` = 0 to 2. Seen: with `$89` = 2 stage 3 starts. The same code can also run again later ($8DFA); a forced try with A + B held did not bring the menu.
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+### Pause code
+
+$9DE4: every new press in the pause is compared with the list at $9E33: 04 01 01 01 10. After the fifth, $9E0E looks at the held buttons `$3E`:
+
+- any button held: `$2A` = 3 and `$41` = 3
+- none: `$2F`, `$30`, `$2D`, `$2E` = 0, the position in the stage
+
+Seen: with Up held `$2A` = 3 and `$41` = 3, and the position stays. With Up released the position goes from $1070 to 0 and the large spider of stage 1 appears.

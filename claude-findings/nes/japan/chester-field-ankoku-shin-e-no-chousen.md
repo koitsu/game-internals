@@ -8,17 +8,34 @@ Chester Field - Ankoku Shin e no Chousen (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Light in the dark dungeons
+
+You need two controllers.
+
+1. Open the screen where you see your things (which screen it is was not checked). Do not touch controller 1.
+2. On **controller 2** press **A + B** together and let go. Then press **A, Right, Left, Up, Right, Left, Down, Up, Right, Down**, one after the other.
+
+Dungeons that are dark without a certain item are now shown in normal colours. Doing it again switches it off.
+
+Not tried yet: this comes from reading the game's code.
+
+### Give up
+
+While you play, hold exactly **A + B + Down** on **controller 2**. The hero dies.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C052, RESET $C000, IRQ $C052.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $F326. Buttons in `$2D`, `$00`, `$01`, `$60`, `$2E`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$2D`/`$2E` held, `$2F` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Light: bank 3 $9C32, then bank 4 $8BFF; table $8C60, step `$0674`; toggles `$0648`, used at $E89F and $D0DE.
+- Give up: bank 4 $8BF2 `lda $2E; and #$23; cmp #$23`, state `$6A` = $10.
+
+Leftover: a level select (bank 4 $8AE1-$8BF1) with no caller.

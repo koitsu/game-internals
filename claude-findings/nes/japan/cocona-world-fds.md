@@ -8,17 +8,28 @@ Cocona World (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Fast clock
+
+You need two controllers.
+
+1. In the game press **Start** to pause.
+2. Press **A** on **controller 2**. Nothing shows that it worked.
+3. Press **Start** to go on.
+
+The clock of the game now runs ten times as fast. Do the same again for the normal speed.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the disk system BIOS reads the controllers. Buttons in `$F7`, `$F5`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$F6` controller 2 new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+File 18 $A8BC (`lda $F6; bmi`), then $A8D2 changes `$CA` between $F0 and $18, the frames for one minute of the game. Time: `$36` minutes, `$37` hours, `$38` days.
+
+Seen in MesenCE: `$CA` = $18; in 5 seconds 12 minutes went by instead of 1.

@@ -8,17 +8,59 @@ Othello (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Hidden board editor
+
+Build your own position and play on from there. You need two controllers.
+
+1. Choose BLACK, WHITE or MANUAL and go on to the last menu, the one with the time limit. Do not hold Select in the first menu.
+2. On **controller 1** hold **B + Select**. On **controller 2** hold **A + Right**.
+3. Press **A** on controller 1 and keep all five buttons held until the game board appears. **Start** must not be held.
+4. The board is empty and has a cursor. The **D-pad** moves it, **A** puts a disc of one colour and **B** one of the other.
+5. **Start** begins the game from your position.
+
+Confirmed: tried in the emulator. (That the buttons are accepted was tried here; the empty board was seen in the American version, which has the same code.)
+
+### SLOT mode
+
+A game of luck for two players. It is not in the menu.
+
+1. In the first menu (BLACK, WHITE, MANUAL) hold **Select** and press **A** or **Start**. The word SLOT appears.
+2. The two players take turns. **B** stops the reels, and a disc is put on the square that they show.
+
+If you hold **Select** and press **B** instead of A, one light runs over the whole board.
+
+Confirmed: the word SLOT appeared in the emulator. How the game goes on comes from reading the code.
+
+### Slot game after a two-player game
+
+A last chance for the loser.
+
+1. Play a game for two players (MANUAL) to the end.
+2. While the result is shown, hold **Select** on controller 1 and press **A** on controller 1 or 2.
+3. SLOT GAME appears. Each player gets one turn; the one who pressed A goes first. **B** stops the reels, which choose the colour of a disc and its square.
+4. The discs are counted again, so the winner can change.
+
+Not tried yet: this comes from reading the game's code.
+
+### A fifth level
+
+Not a button code: if you beat the highest level (4), the next game is played at level 5, which is not in the menu. Beating that shows an ending.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 185, 2x16K PRG, 1x8K CHR. NMI $D23D, RESET $8000, IRQ $805E.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 1 $D4FF. Buttons in `$06`, `$07`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$06`/`$07` held, `$08`/`$09` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Board editor: bank 0 $8633, `$06` = $E0 and `$07` = $81, clears `$0101`; the empty board is drawn at $96F8.
+- SLOT mode: $83EB tests Select in `$06`, $8415 stores 1 (A, Start) or 2 (B) in `$0103`; the game loop is chosen at $81B1. It ends when the board is full, one colour is gone, or after 160 turns.
+- Slot game after a game: $89F8, $8B1E.
+- Level 5: `$0122` = 5. The last screen shows a hint "PUSH 'A' AND 'B' BUTTON TO START NEW GAME" when Start is pressed ($A72D).
+
+Seen in MesenCE: `$0101` became 0 with the editor buttons, and the menu showed SLOT.

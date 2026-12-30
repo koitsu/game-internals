@@ -14,25 +14,34 @@ Xevious (Japan) (En).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Hidden settings, with invincibility
+
+Everything here is done on **controller 2**, on the title screen.
+
+1. Hold **A** the whole time. (**B** works too.)
+2. Press **Right** 9 times, **Up** 2 times, **Left** 2 times and **Down** 9 times. After a wrong press start again.
+3. Eight digits, all 0, appear at the top. Let go of A.
+4. **Left** and **Right** choose a digit, **A** or **B** changes it between 0 and 1.
+5. Press **Reset**. The game only takes over the settings then. Do not switch the console off; that forgets them.
+
+What the digits do, from the left:
+
+- **Digit 1**: 1 = nothing can hurt you.
+- **Digits 7 and 8**: lives. 00 = 3, 01 = 1, 10 = 2, 11 = 5.
+- **Digits 2 to 4** (probably the points for a bonus ship) and **5 and 6** (probably how hard the game is) were not worked out.
+
+Confirmed: tried in the emulator. The effect of the lives comes from reading the code.
 
 ## Technical details
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $FC95, RESET $FB3D, IRQ $FF64.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 1 $FE97. Buttons in `$09`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$06` held, `$09` new; controller 2 `$0A` held, `$0D` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+The list of presses is at $FF4A (first release) or $FF4D (Rev 1), compared at $FD09 or $FCFB; `$ED` counts, and `$E8` = 0 when it is done. Editor: $BFED-$C04E, value in `$63`, cursor `$64`. At the start $FC37 spreads `$63`: digit 1 to `$EE` (0 = the hit flag `$3B` is cleared all the time), digits 7 and 8 to `$5F`, 2 to 4 to `$53`-`$56`, 5 and 6 to `$40`/`$66`.
 
-### Version: En
-
-Mapper 0, 2x16K PRG, 1x8K CHR. NMI $FCB6, RESET $FB5E, IRQ $FF61.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Xevious (Japan) (En) (Rev 1).nes`.
+Seen in MesenCE: the digits appeared, digit 1 became 1, and `$EE` was 0 after Reset (first release).

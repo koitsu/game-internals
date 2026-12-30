@@ -8,23 +8,24 @@ American Dream (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Password COCONUTS
 
-The game's text contains the words SECRET. They may belong to an ordinary menu; no button code that leads to them was found.
+1. In the password screen (SECRET NUMBER, 40 letters) put **COCONUTS** in the last 8 places. The other letters can stay **A**. A new game begins.
+2. From now on hold **Select**:
+   - at the slot machine: the same picture on all reels
+   - in another gambling game: always the same result
+   - on the map: you walk through walls, and nothing stops you
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C003, RESET $C1DE, IRQ $C1DE.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $9975, bank 6 $BB66. Buttons in `$2D`, `$2E`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$2E` held, `$2D` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Words in the program
-
-These words were found as text: SECRET. They can be part of an ordinary menu; no button code that leads to them was found.
+Bank 5 $91F1 compares `$0568`-`$056F` with $9209 and raises `$B9`. With `$B9` set, Select is tested at bank 1 $903F (slot machine), $AB3F (result 0), $AF4E (one more game, not followed) and $C3F8 (map: walls, doors, events, random fights).

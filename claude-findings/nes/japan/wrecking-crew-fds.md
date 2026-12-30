@@ -8,17 +8,37 @@ Wrecking Crew (Japan) (Disk Writer).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Fill the whole board in DESIGN
+
+In the editor for your own stages, controller 2 fills the board with one piece.
+
+1. On the title choose **DESIGN**, then DESIGN again in the menu.
+2. On **controller 2** hold exactly one of these pairs. Let go before the next one.
+
+- **A + Right**: empty
+- **B + Down**: grey walls
+- **A + Up**: bombs
+- **A + B**: the empty board of the beginning
+- **A + Down**, **A + Left**, **B + Right**, **B + Left**: four other pieces
+- **B + Up**: loads the stage of the game whose number is set, so that you can change it
+
+Not tried yet: this comes from reading the game's code. It works in the cartridge version.
+
+### A longer demo
+
+While the demo of the title plays, hold exactly **A + B** on controller 1. On controller 2 hold **Up** from the beginning, then change to **Down** after about 16 seconds, to **Left** 6 seconds later and to **Right** 14 seconds after that. The demo then goes on instead of ending early.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Famicom Disk System image, 1 side. No mapper.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at file 0 $7E4E. Buttons in `$1A`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$18`/`$19` held, `$1A`/`$1B` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- DESIGN: $9438-$94B7; `$49` waits for the buttons to be let go.
+- Demo: $8740 compares `$18` with $C0 and `$19` with a table of four directions, each time in one single frame, about 957, 1329, 2187 and 2547 frames after the demo begins.

@@ -8,17 +8,29 @@ Ice Climber (Japan) (Disk Writer).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### More lives
+
+The screen shows nothing while you do this.
+
+1. On the title screen press **A**: once for 3, twice for 4, three times for 6. A fourth press goes back to the normal 2.
+2. Press **Start**.
+
+Confirmed: tried in the emulator. (The numbers are those that the game stores; whether it counts the life you are playing was not checked.)
+
+The cartridge version does not have this.
 
 ## Technical details
 
 Famicom Disk System image, 1 side. No mapper.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at file 0 $74C2, file 0 $7673. Buttons in `$56`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$14`/`$16` held, `$15`/`$17` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+File 2 $75FC steps `$079B` through 0 to 3. At Start $75DD reads the lives `$20`/`$21` from the table $7593 (02, 03, 04, 06).
+
+Leftover: a display CREDIT / FREE PLAY at $7641 with no caller.
+
+Seen in MesenCE: three presses gave `$20` = 6.

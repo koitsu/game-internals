@@ -8,17 +8,39 @@ Faria - A World of Mystery & Danger! (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+Choose NEW GAME, take a free place, and type one of these names. Capital and small letters matter.
+
+### GaoGao: a very strong hero
+
+You begin at level 29, with 250 life points, attack and defence at 100, and 99999 gold.
+
+Confirmed: tried in the emulator. The values were read from the memory of the game.
+
+### ENDING: everything already done
+
+You begin with every event of the story marked as done.
+
+Confirmed: the name works in the emulator (all the marks were set). What the game is like after that was not tried.
+
+The [Japanese version](../japan/faria-fuuin-no-tsurugi.md) has the same two with other names, and a third one with a picture and music. That one is missing here.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $CF35, RESET $FFD0, IRQ $FFD0.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; both names were tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $CAA7. Buttons in `$F7`, `$2E`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$F7`, `$2E`. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+The name is typed into `$6E00`. After it, 1:$AD55 calls the two checks:
+
+- 1:$BC26 compares it with $BC53 (E3 C3 D1 E3 C3 D1 = GaoGao) and copies 25 bytes from $BC59 to `$6912`, and the gold to `$6962`-`$6964`.
+- 1:$BC05 compares it with $BC20 (E1 EA E0 E5 EA E3 = ENDING) and sets `$695B`-`$695F` to $FF.
+
+Letters: A = $DD, a = $C3, in the order of the alphabet.
+
+### Test notes
+
+GaoGao: `$6912` = $64, `$6914` = $FA. ENDING: `$695B` and `$695F` = $FF. Both were typed on the letter board.

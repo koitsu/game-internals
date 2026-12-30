@@ -8,17 +8,48 @@ F-1 Sensation (Japan) (En).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+Some of these change three values of the car, probably its condition. What they are called is not known.
+
+### A better car
+
+1. In a race press **Start** to pause.
+2. Press **A, B, A, A, A, B, A, A**.
+
+From the next race on the three values begin at 20. In the GRAND PRIX they are 10 or less. **A, B, A, B** in the pause switches it off. The name **BEST** for the player does the same.
+
+Partly confirmed: the game accepted the buttons in the emulator. In FREE RUN the values are 20 anyway; the difference in the GRAND PRIX comes from reading the code.
+
+### Better during the race
+
+In the pause hold **B + Select** and press **A** many times. About one press in eight counts and makes the three values one better, up to 20.
+
+Not tried yet: this comes from reading the game's code.
+
+### Top speed at once
+
+In the pause hold **A + Up** and press **Start** to go on.
+
+Not tried yet: this comes from reading the game's code.
+
+### The Konami code
+
+**Up, Up, Down, Down, Left, Right, Left, Right, B, A** in the pause plays a sound and does nothing else, as far as we can see. The names KONAMI and MOAI also play a sound.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $FB99, RESET $FA95, IRQ $00E3.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $D304. Buttons in `$0C`, `$0D`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$4A` held, `$48` new, `$F8` new for the codes. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Pause codes: bank 1 $9BF7, tables $9C3D, $9C48, $9C4D; `$7A5B` = 3, 0 or 1. Used at $DAE9 (`$AC`-`$AE` = $14) and bank 3 $BC64. Nothing uses the value 1.
+- Names: bank 4 $B09F, table $B0D7.
+- B + Select + A: bank 1 $9BD4, counts when `$23` and 7 is 0.
+- A + Up: $D99D, `$B2` = $FF.
+
+Seen in MesenCE: `$7A5B` = 3 in FREE RUN.

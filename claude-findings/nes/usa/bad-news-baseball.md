@@ -8,17 +8,27 @@ Bad News Baseball (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Girls' teams
+
+You need two controllers.
+
+1. Hold **Up + Left** on controller 1 and **Down** on controller 2.
+2. Switch the console on or press **Reset** while you hold them.
+
+All players are now girls, with other pictures and other names (Marcy, Judy, Linda and so on). It does not matter which controller has which button, as long as Up, Down and Left are held.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C003, RESET $FFD0, IRQ $FFD8.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $C23A. Buttons in `$00`, `$01`, `$02`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$15`/`$16` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$C0F2 joins both controllers (`$15`, `$16`), `and #$EE; cmp #$0E`, and stores 1 in `$71`. Other tables and pictures are used then.
+
+Seen in MesenCE: the names in the list of a team. The Japanese version, [Gekitou Stadium](../japan/gekitou-stadium.md), has the same code.

@@ -8,23 +8,25 @@ Darkman (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Password DERM: choose the stage
+
+1. In the menu of the title go to **HI SCORE**. Hold **Right** and press **A**.
+2. A computer appears: DARKMAN CONTROL SCREEN, ENTER PASSWORD. Write **DERM** and one more letter; any letter will do.
+3. A list of letters appears. Enter one of them, for example **A** to **C** for the warehouse, **E** to **G** for the park, **J** to **L** for the funhouse, **N** to **P** for Chinatown, **S** to **V** for the girders, or **W** for the last messages.
+4. Back in the menu choose **CONTINUE**.
+
+Partly confirmed: the password screen was opened in the emulator. The password and the list come from reading the code.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $F5DC, RESET $FF60, IRQ $F633.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $C0C0, bank 7 $F63E. Buttons in `$18`, `$19`, `$17`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$17`/`$18` raw, `$03F4`/`$03F5` held, `$15` held and `$16` new of the active player. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$F2BB: Right in `$03F4` or `$03F5` gives screen 7 instead of the scores. Bank 0 $8F44 compares four letters with $8EDC (derm), but the screen waits for five. $8F5E stores the letter as the stage `$04A6`/`$04B3`. D, I, M and R are the photo stages, H and Q the helicopter games.
 
-### Words compared with memory
-
-Most of these are marks that show if the memory survived a reset (kept high score) or belongs to this game:
-
-- bank 0 $8F46: "derma H 8"
+Seen in MesenCE: the control screen.

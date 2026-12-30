@@ -8,17 +8,22 @@ Dough Boy (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### 30 lives
+
+Hold exactly **A + B + Left** on **controller 2** while you switch the console on. You have 30 lives instead of 4 in every game until you switch it off. Reset is not enough.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $8066, RESET $8000, IRQ $FD96.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 0 $80B8. Buttons in `$09`, `$0A`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$09`/`$0A` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$9C49 `lda $0A; and #$CF; cmp #$C2` stores $1E in `$0104`, which goes to `$62` ($9CD1). `$0106` = $66 marks a Reset.
+
+Seen in MesenCE: `$62` = $1F in the first stage (one is added when a stage begins).

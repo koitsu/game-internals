@@ -8,17 +8,48 @@ Othello (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Hidden board editor
+
+Build your own position and play on from there. You need two controllers.
+
+1. Choose BLACK, WHITE or MANUAL and go on to the last menu, the one with the time limit. Do not hold Select in the first menu.
+2. On **controller 1** hold **B + Select**. On **controller 2** hold **A + Right**.
+3. Press **A** on controller 1 and keep all five buttons held until the game board appears. **Start** must not be held.
+4. The board is empty and has a cursor. The **D-pad** moves it, **A** puts a disc of one colour and **B** one of the other.
+5. **Start** begins the game from your position.
+
+Confirmed: tried in the emulator.
+
+### Slot game after a two-player game
+
+A last chance for the loser.
+
+1. Play a game for two players (MANUAL) to the end.
+2. While the result is shown, hold **Select** on controller 1 and press **A** on controller 1 or 2.
+3. SLOT GAME appears. Each player gets one turn; the one who pressed A goes first. **B** stops the reels, which choose the colour of a disc and its square.
+4. The discs are counted again, so the winner can change.
+
+Not tried yet: this comes from reading the game's code.
+
+### A fifth level
+
+Not a button code: if you beat the highest level (4), the next game is played at level 5, which is not in the menu. Beating that shows an ending.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $D6B4, RESET $8000, IRQ $804E.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 1 $D976. Buttons in `$06`, `$07`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$06`/`$07` held, `$08`/`$09` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Board editor: bank 0 $869A, `$06` = $E0 and `$07` = $81 about 20 frames after the time menu is confirmed. It clears `$0101`; $81FE then calls $9755 instead of putting the four starting discs. With `$0101` = 0 the computer also uses no opening book and there is no congratulation after a win.
+- Slot game after a game: $8A3C, $8B67.
+- Level 5: `$0122` = 5.
+- SLOT mode: the menu part of the Japanese version is still there ($844B, $8475, `$0103`), but the branch to the game was removed: the loop $822C-$823F has no caller. Here it only starts an ordinary game for two without the time menu.
+
+Seen in MesenCE: the editor opened with an empty board and a cursor.

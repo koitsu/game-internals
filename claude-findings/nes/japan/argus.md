@@ -8,17 +8,24 @@ Argus (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### You cannot be killed
+
+Hold **Select** on **controller 2** while you press **Start** on the title screen. It lasts until Reset.
+
+The normal controller 2 of the Famicom has no Select button. You need a console with two full controllers, or a second controller in the expansion port.
+
+Partly confirmed: the game accepted the button in the emulator. The effect comes from reading the code, and there may be ways to die that it does not cover.
 
 ## Technical details
 
 Mapper 87, 2x16K PRG, 2x8K CHR. NMI $82DE, RESET $8000, IRQ $837C.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 0 $87EC. Buttons in `$75`, `$77`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$78` controller 2. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$80AF `lda $78; and #$04` lowers `$B5` to $FF. $97F6 then skips the bit in `$83` that kills you. Bit 1 of $4017 is read too.
+
+Seen in MesenCE: `$B5` = $FF.

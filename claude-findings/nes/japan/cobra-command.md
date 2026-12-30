@@ -8,17 +8,27 @@ Cobra Command (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### 254 continues
+
+You need two controllers.
+
+1. Hold exactly **A + B** on **controller 2** while the helicopter flies in at the beginning. Keep holding.
+2. Press **Start** for the title screen and **Start** again to begin, still holding A + B.
+
+You have 254 continues or more instead of 4.
+
+Confirmed: tried in the emulator. The [American version](../usa/cobra-command.md) wants other buttons (A + B + Left).
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C749, RESET $C000, IRQ $C7D5.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $C466. Buttons in `$10`, `$96`, `$0F`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$00`/`$01` raw. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$C267 copies controller 2 to `$0313`; on the title $C2D5 renews it. Bank 3 $802A `cmp #$C0` stores $FF instead of 4 in the number of continues `$F3`, which is counted down at $81B8 and $821E.
+
+Seen in MesenCE: `$F3` = $FF in the first stage, and 4 without the code.

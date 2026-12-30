@@ -8,21 +8,39 @@ Rockman 3 - Dr. Wily no Saigo! (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw a few places where the game looks at several buttons together. On a short look they are ordinary controls (menus, movement, pause or leaving a screen). There may still be a secret that the script missed.
+### High jumps and safe pits with controller 2
+
+These were test buttons of the developers. Hold them on **controller 2** during play:
+
+| Hold on controller 2 | What happens |
+|---|---|
+| **Right** | Rockman jumps much higher, and falling into a pit does not kill him |
+| **Up** | everything moves its pictures in slow motion |
+| **Up + A** | the pictures stop completely |
+
+**To get out of a pit:** hold **Right** on controller 2 and also hold **A** on controller 1.
+
+Partly confirmed: the higher jump was tried in the emulator. The rest was not tried in this version. The code is the same as in the American version, [Megaman III](../usa/megaman-iii.md), where all of it works.
+
+The passwords of this version were not checked.
 
 ## Technical details
 
 Mapper 4, 16x16K PRG, 16x8K CHR. NMI $C000, RESET $FE00, IRQ $C143.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.** Only the jump was run.
 
-Pad routine: the controllers are read at bank 5 $977B, bank 15 $C550. Buttons in `$14`, `$00`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Pad routine: the controllers are read at bank 15 $C550. Buttons: `$14` controller 1 new, `$16` / `$17` controllers 1 and 2 held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Test buttons
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+`$17` = held buttons of controller 2.
 
-### Places with more than one button
+| Hold | Effect | Code |
+|---|---|---|
+| Right | jump speed $08.00 instead of $04.E5 | $CEA9 |
+| Right | a fall into a pit does not kill | $F0B3 |
+| Up | animation at one eighth of the speed | $F145 |
+| Up + A | animation stops | $F151 |
 
-- bank 13 $9C73: `lda 00; cmp AC00,y; bcc 9C7D; iny; bne 9C6A; sty 9F; rts; tya`
+Seen just after the start of a jump: speed $07.00 with Right held, $03.E5 without. The addresses are a few bytes lower than in the American version; the tests are the same.

@@ -8,17 +8,35 @@ Ganbare Pennant Race! (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+Both are passwords. Choose PENNANT RACE MODE, then CONTINUE. Type the password and choose おわり (end) at the bottom right.
+
+### Sound test
+
+Type only the letter **S**. The screen says SOUND CHECK MODE. Up and Down choose the sound, **B** plays it and **A** stops it. There are 39 sounds. The number of the sound is not shown.
+
+Confirmed: tried in the emulator.
+
+### See the ending
+
+Type **ふらの** (furano). The team celebrates the championship, and then the names of the makers follow.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 22, 8x16K PRG, 16x8K CHR. NMI $CEAC, RESET $CE4D, IRQ $CF37.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 4 $AE72. Buttons in `$F2`, `$F6`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Pad routine: bank 4 $AE72. Buttons: `$F1`/`$F2` held, `$F5`/`$F6` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Bank 1 $AC5E: takes the position of each letter away from its value and puts the result in `$03A0`. Then bank 7 $FF7A looks at the length `$056E`.
+- Length 1 and value 01: state `$2C` = $1E, the sound test (bank 0 $BEA2). `$27` counts from 0 to $26; the sounds are listed at bank 0 $BF24.
+- Length 3 and values 2F 27 7B ($FFA7), typed as 2F 28 7D: state `$2C` = $1D, the ending (bank 1 $BA14).
+- The table at bank 1 $B352 gives the value of each letter on the screen. S is number 73, ふ 102, ら 25 and の 84.
+
+Seen in MesenCE: both passwords typed with the buttons, up to the staff list.
+
+The other lists that the filter found compare teams, players and field positions.

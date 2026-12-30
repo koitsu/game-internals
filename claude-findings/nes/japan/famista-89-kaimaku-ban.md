@@ -8,17 +8,40 @@ Famista '89 - Kaimaku Ban!! (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Hidden page with names
+
+1. Press **Start** on the title, so that the menu with 1P PLAY appears.
+2. Hold **A + B** and press **Start**.
+
+A team photo appears with a few funny names under it, and music plays. **Start** goes back to the title.
+
+Confirmed: tried in the emulator.
+
+### Stop the game and change its memory
+
+This needs a third controller, plugged into the expansion port of the Famicom.
+
+- **Start** on it stops the game and lets it go on again.
+- **Select** on it, during a game or in the menus after the title, stops the game too and shows small numbers at the right edge. They are an address in the memory and what is stored there. **Up** and **Down** choose a number, **Left** and **Right** change it, and **A** writes it into the memory.
+
+Partly confirmed: the numbers appeared when the switch in the memory was set by hand. The buttons of the third controller come from reading the code only.
 
 ## Technical details
 
 Mapper 206, 8x16K PRG, 8x8K CHR. NMI $F06C, RESET $F000, IRQ $F000.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; the page with names was seen in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $FA25. Buttons in `$01C6`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$09` held, `$0B` new; third controller `$01C5`/`$01C6`. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Page with names
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+7:$F5FA `lda $09 / and #$C0 / cmp #$C0` sets `$21` = $0A; 7:$F6A1 calls the page in bank 3 ($B000). The text is めんばあず おぶ やぐち ぴつかりいず / きつしい / くんちやん / ずんこ.
+
+### Third controller
+
+7:$FA5E reads bit 1 of $4016 into `$01C7`; `$01C5` held, `$01C6` new. 4:$BDB0 (every frame): Start toggles `$0110` (stop); 4:$BDD5: Select toggles `$0111` (numbers) when `$21` is 6 or more. 4:$BDF3 handles the numbers: `$12` cursor, `$10`/`$11` address, `$13` value, A writes at $BEC0.
+
+### Test notes
+
+A+B+Start in the menu gave `$21` = $0B and the photo; Start went back to the title. With `$0111` and `$0110` set to 1 by hand the numbers appeared at the right edge.

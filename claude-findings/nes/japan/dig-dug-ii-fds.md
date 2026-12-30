@@ -8,17 +8,30 @@ Dig Dug II (Japan) (Disk Writer).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Lives that never run out
+
+The word HERANAI ("does not go down") from the cartridge version is still here, but it is very hard to reach. This is what the program wants, at the last GAME OVER:
+
+- player 1 has exactly 200 points,
+- the round is 15,
+- **A** is held on controller 1 and **B** on **controller 2**, and nothing else.
+
+It should be possible with two players: player 1 stops at 200 points, and player 2 plays to round 15 and loses the last life there.
+
+Partly confirmed: with the points and the round set by hand, the game accepted the buttons in the emulator. Nobody has done it in a real game.
+
+The round select of the cartridge version is not here.
 
 ## Technical details
 
 Famicom Disk System image, 1 side. No mapper.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at file 0 $029A, file 0 $0521. Buttons in `$2D`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$2E`/`$2F` held. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+File 2 $C703, in the state `$0243` = 5: `$04` = 2, `$05`-`$09` = 0, `$0259` = $0E, `$2E` = $01, `$2F` = $02. It raises `$05F4`; $9DC2, $A688 and $B08E then do not take a life, and $D5ED prints the word.
+
+Seen in MesenCE: `$05F4` = 1 with the values set by hand.

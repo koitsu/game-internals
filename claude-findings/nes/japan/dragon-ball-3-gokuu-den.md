@@ -14,25 +14,26 @@ Dragon Ball 3 - Gokuu Den (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Fights in the ending
+
+While the ending shows the characters one after the other:
+
+- At the **6th** picture press **A**. A fight begins.
+- At the **17th** picture press **A**. Another fight begins.
+- At the **11th** picture hold **A** or **B** on **controller 2** and blow into the microphone. Another picture is shown.
+
+Not tried yet: this comes from reading the game's code. Who the enemies are and what the other picture shows is not known.
 
 ## Technical details
 
 Mapper 16, 8x16K PRG, 32x8K CHR. NMI $C1AE, RESET $C0D8, IRQ $C233.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 5 $BB44, bank 7 $DBAA. Buttons in `$4C`, `$4A`, `$0583`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$4A`/`$4B` held, `$4C`/`$4D` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 5 $B90B, picture `$054C` (from 0). Picture 5: enemy $46 ($B9BA). Picture $10: enemy 6 ($B9F5). Picture $0A: $B9E3. Read in the first release; Rev 1 has the same bytes.
 
-### Version: first release
-
-Mapper 16, 8x16K PRG, 32x8K CHR. NMI $C1AE, RESET $C0D8, IRQ $C233.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Dragon Ball 3 - Gokuu Den (Japan) (Rev 1).nes`.
+Leftovers that the byte $FFF0 switches off: $C122, bank 4 $889C, $CA95.

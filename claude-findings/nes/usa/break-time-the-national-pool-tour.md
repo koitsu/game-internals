@@ -8,17 +8,34 @@ Break Time - The National Pool Tour (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Skip a match
+
+In the NATIONAL POOL TOUR hold **A + B + Select** on controller 1, without Start, while you leave the screen of the city. The match counts as won. After the fifth city comes the ending.
+
+Not tried yet: this comes from reading the game's code.
+
+### Weaker computer
+
+You need two controllers. While the computer thinks, hold exactly **Select + Up** on controller 1 and **A + Down + Left** on **controller 2**. The computer then does not look for a good shot.
+
+Not tried yet: this comes from reading the game's code. How badly it plays then is not known.
+
+### No music
+
+Hold **Select** when you leave the title screen. Some or all of the music stays off.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 4x8K CHR. NMI $C571, RESET $8000, IRQ $C5EE.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $C4C9. Buttons in `$36`, `$37`, `$56`, `$57`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$58`/`$59` held, `$56`/`$57` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Match: $C216 `and #$0F; cmp #$07`, then $C2D1.
+- Computer: bank 3 $87FC compares `$58` with $14 and `$59` with $61, then jumps over the search ($88B3).
+- Music: $C1B6 stores $FF in `$C5`; bank 6 $8057 then ignores sound numbers below $10.

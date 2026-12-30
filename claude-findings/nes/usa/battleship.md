@@ -8,17 +8,36 @@ Battleship (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Special codes
+
+Choose **CODE** in the menu, enter the four digits and press **Start**.
+
+- **0914**: special weapons never run out, also for the opponent. You stay in the menu; now start a game or enter the code of a level.
+- **0528**: in your turn press **Start**, then **Start** again. An extra screen shows a map with ships, very probably those of the enemy.
+- **1992**: goes to the last screen of the game at once.
+
+Partly confirmed: in the emulator the game accepted 0914 and 0528, and 1992 showed a ship at night with fireworks and GAME OVER. (The digits were put into memory, not entered with the buttons.) What 0914 and 0528 do in a battle comes from reading the code.
+
+### Music test
+
+You need two controllers. In the same menu press **Select** on **controller 2**. Each press plays the next of 6 tunes.
+
+Confirmed: tried in the emulator. (The tune number changed; nobody listened to it.)
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $8000, RESET $8003, IRQ $8006.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 0 $80D2. Buttons in `$04`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$04`/`$05` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Codes: menu at bank 0 $B2F3, entry at $B445 (digits `$0661`-`$0664`), compared at $B4EF with 43 codes at $BFDD. The first 40 are ordinary level codes.
+- 0914: `$065A` = 1; $A089 and $A767 then do not lower `$A8`/`$C1`.
+- 0528: `$065B` = 1; $9FAA, $A5E7, $A538 draw the ships of list `$0616` and the shots of `$0460`.
+- 1992: $8C66, then $8CC2.
+- Music: $B3D8 `lda $05; cmp #$20`, tune `$06B1`.
+
+Seen in MesenCE: `$065A` = 1, `$065B` = 1, the night screen, and `$06B1` from 1 to 2.

@@ -8,23 +8,33 @@ Clu Clu Land (Japan) (En) (Disk Writer).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### 9 lives
 
-The game's text contains the words SECRET. They may belong to an ordinary menu; no button code that leads to them was found.
+You need two controllers.
+
+1. On the title screen hold exactly **A + B + Right** on **controller 2**.
+2. Press **A** on controller 1 to start. You have 9 lives instead of 3.
+
+Confirmed: tried in the emulator.
+
+### Erase the best score
+
+Hold exactly **Right** on both controllers while you press **Reset**.
+
+Not tried yet: this comes from reading the game's code.
+
+The cartridge version has neither of these.
 
 ## Technical details
 
 Famicom Disk System image, 1 side. No mapper.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at file 0 $9BBE, file 0 $A35B. Buttons in `$06`, `$44`, `$00`, `$46`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$44`/`$45` held, `$46`/`$47` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Lives: file 1 $8B66 `ldx $45; cpx #$C1` stores 9 in `$80` and `$81`. Best score: $A2DF-$A32F, `$44` = 1 and `$45` = 1 is treated like switching on.
 
-### Words in the program
-
-These words were found as text: SECRET. They can be part of an ordinary menu; no button code that leads to them was found.
+Seen in MesenCE: 9 lives.

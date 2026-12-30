@@ -14,25 +14,40 @@ Tetris 2 + Bombliss (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Clear the whole memory
+
+This deletes all names and records from the battery memory at once. **It cannot be undone.**
+
+1. You need at least one name. On the screen Select Player, choose **Eliminate Name**. The screen turns red.
+2. Hold **A + B + Down** on **controller 2**.
+3. Press **B** on controller 1.
+4. A box says MEMORY CLEAR. Choose **OK** with Right and press **A**. With CANCEL nothing is deleted.
+
+Confirmed: tried in the emulator.
+
+### Back to the title screen
+
+Hold **A + B + Select + Start** on controller 1. The game starts again, as with Reset.
+
+Confirmed: tried in the emulator, on the screen Select Player.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, no CHR ROM. NMI $C8E9, RESET $FFD8, IRQ $CF2C.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $C982, bank 7 $CE98. Buttons in `$14`, `$15`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Pad routine: bank 7 $CE98. Buttons: `$14` controller 1, `$15` controller 2. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code (Rev 1)
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Bank 4 $A515: the Eliminate Name screen. B, or A on Exit with no name marked, goes to $A542. There the pads are read again and `$15` (controller 2) must have bits $23 set: A + B + Down.
+- Bank 4 $A919 draws the box. $A92A makes the same test and draws MEMORY CLEAR (text at $AA5F) instead of ELIMINATION; `$05` = $FF marks the full clear. So the code also works when names are marked and A is pressed on the last line.
+- Bank 4 $A97F: OK destroys the signature at $6000 and $7F54, so that the game sets up the memory again.
+- Bank 7 $C976: in the interrupt, the first four buttons (A, B, Select, Start) held together jump through the reset vector.
+
+Seen in MesenCE: the box appears, and after OK the name AAA is gone (Rev 1). The box also appears in the first release. The restart was seen in the first release.
 
 ### Version: first release
 
-Mapper 1, 8x16K PRG, no CHR ROM. NMI $C8E9, RESET $FFD8, IRQ $CF2C.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Tetris 2 + Bombliss (Japan) (Rev 1).nes`.
+The same code; the two tests are at bank 4 $A53C and $A921.

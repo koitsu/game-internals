@@ -8,21 +8,26 @@ Blodia Land - Puzzle Quest (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw a few places where the game looks at several buttons together. On a short look they are ordinary controls (menus, movement, pause or leaving a screen). There may still be a secret that the script missed.
+### Choose the world
+
+You need two controllers.
+
+1. Hold **A + B** on **both controllers** and press **Reset**. Keep holding until the picture appears.
+2. On the map hold **B** and press **Up** or **Down**: another world.
+3. In a puzzle, **Up** and **Down** alone go to another stage. **B** skips the screen between two worlds.
+
+Confirmed: another world was reached in the emulator. The other two come from reading the code; on the map **Up** alone did nothing.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C000, RESET $FFB0, IRQ $FFB0.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $ECEC. Buttons in `$EF`, `$EE`, `$EC`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$EA`/`$EB` held at the start, `$EE` held and `$EF` new in the game. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$E306 and $E30E compare `$EA` and `$EB` with $C0 and set `$F9` = $80. $E4A3 changes the stage `$5C` and the level `$5B`; bank 2 $9A53 skips the screen with `$54` = $0D.
 
-### Places with more than one button
-
-- bank 7 $E4AF: `lda EE; and #40; beq E4D0; lda EF; and #08; bne E508; lda EF; and #04`
+Seen in MesenCE: `$F9` = $80, `$5B` from 0 to 1 and another map.

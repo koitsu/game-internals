@@ -8,17 +8,47 @@ Sherlock Holmes - Hakushaku Reijou Yuukai Jiken (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Continue after GAME OVER
+
+The words GAME OVER stay for about 8 seconds, then the title screen comes back. During that time you can go on with the same game. Hold one of these:
+
+- **Select + Start** on controller 1: you go on with almost no energy.
+- **A + B + Right** on controller 2: you go on with full energy.
+
+Hold exactly these buttons and no others on that controller. In both cases you lose half of your money.
+
+Confirmed: tried in the emulator.
+
+### Keep all your money
+
+When you continue with controller 2, also hold **A + B + Left** on controller 1. You go on with full energy and lose no money.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C981, RESET $D3C0, IRQ $D3C0.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $C954. Buttons in `$08`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Pad routine: bank 7 $C954. Buttons: `$08` controller 1, `$09` controller 2, `$81` for play. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 4 $80FD, after the words GAME OVER, for about 510 frames:
+
+- $810B: `$09` = $C1 (A + B + Right on controller 2): energy `$0306` = $10.
+- $8111: `$08` = $30 (Select + Start on controller 1): energy `$0306` = 1.
+- $812E: when continuing, `$08` = $C2 (A + B + Left on controller 1) returns at once. Otherwise the money (`$030B` hundreds, `$030A` the rest) is halved.
+- With nothing held, the game jumps through the reset vector.
+
+Seen in MesenCE. The energy was set below zero by hand to get to GAME OVER, and the money was set to `$030B`/`$030A` = 01/80:
+
+| Held | Energy | Money after |
+|---|---|---|
+| nothing | back to the title screen | |
+| Select + Start | 1 | 00/72 |
+| A + B + Right on 2 | $10 | 00/72 |
+| A + B + Right on 2, A + B + Left on 1 | $10 | 01/80 |
+
+Bank 0 $B73E compares the name that you type with the right one of each town (`$19`). In the last town, another name (bank 0 $B975) is accepted only when all the clue bits in `$034B`-`$034D` are set. This is part of the normal story.

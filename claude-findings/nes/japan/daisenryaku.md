@@ -8,17 +8,42 @@ Daisenryaku (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Sound test
+
+1. In the first menu move the arrow of the first box to its third line, the money.
+2. Hold **Select** and press **B**. A list of sounds appears.
+3. **A** plays the sound, **B** goes back.
+
+Confirmed: tried in the emulator.
+
+### The Corsair always wins
+
+1. Attack with a Corsair. The game asks for the direction.
+2. Hold **Select + Start** and press **B** last. A sound answers.
+3. Choose the direction with **A** as usual. There is no battle: the target explodes and is gone.
+
+Not tried yet: this comes from reading the game's code.
+
+### Pause in a fight
+
+Hold **Select** and press **B** while the fight is shown. The same again goes on.
+
+Not tried yet: this comes from reading the game's code.
+
+The American version, [Desert Commander](../usa/desert-commander.md), does not have the first two.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 4x8K CHR. NMI $C009, RESET $C073, IRQ $C0F7.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code; checked in MesenCE in December 2026.**
 
-Pad routine: the controllers are read at bank 7 $C726. Buttons in `$F5`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$86` new, `$87` held, both controllers together. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Sound test: bank 6 $94D0 `cmp #$60` with `$7A` = 2, screen $95FB.
+- Corsair: bank 6 $A017 (unit type 3 in `$03FA`), `cmp #$70`, `$5F` = 1; $D3D1 then calls $9137.
+- Pause: $E1BE.
+
+Seen in MesenCE: the list of sounds.

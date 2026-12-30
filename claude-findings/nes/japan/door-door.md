@@ -8,17 +8,23 @@ Door Door (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Jump to round 25
+
+1. In the first round of a game wait for the second, bad item. It comes to the same place as the good one before it, later in the round.
+2. Hold **A** and **B** (you jump), land, and walk onto the item while you still hold both.
+
+You are hit, but you lose no life, and the game goes on in round 25.
+
+Not tried yet: this comes from reading the game's code. What the bad item looks like is not known.
 
 ## Technical details
 
 Mapper 0, 1x16K PRG, 1x8K CHR. NMI $C000, RESET $C3B5, IRQ $EF25.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **from code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $C761, bank 0 $DE37. Buttons in `$E7`, `$E6`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$E7` held, `$E6` previous. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+$DC50 (only with the round `$F3` = 0): `lda $E7; and #$03; cmp #$03` stores $19 in `$F3` and gives the life back. The item is at `$B7`/`$B8`; its timer `$B9`/`$BA` shows the bad one from $01B8 to $01FF ($DBAE). In the demo `$F3` is 1.

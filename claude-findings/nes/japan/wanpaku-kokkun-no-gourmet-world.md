@@ -8,21 +8,41 @@ Wanpaku Kokkun no Gourmet World (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw a few places where the game looks at several buttons together. On a short look they are ordinary controls (menus, movement, pause or leaving a screen). There may still be a secret that the script missed.
+### Extra life on the pause screen
+
+You get one more life, but only if all of this is true:
+
+- You are on your **last life**: the number at LEFT is **0**.
+- The number at TIME is exactly **50**.
+- The **hundreds digit of your score is even** (0, 2, 4, 6 or 8). For example 200 is right and 300 is wrong.
+
+1. Press **Start** at the moment TIME shows 50, so that the game is paused.
+2. Hold **A + B**. LEFT changes from 0 to 1.
+3. Press **Start** to go on.
+
+You can do it again when you are back on your last life.
+
+Confirmed: tried in the emulator. With a score of 300, with TIME at 49 and with LEFT at 1 nothing happened, as the code says. For the test the lives, the score and the time were set by hand.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $FABA, RESET $FF70, IRQ $F26A.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $F8A8. Buttons in `$00`, `$0B`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Pad routine: the controllers are read at bank 7 $F8A8. Buttons: `$08` new, `$0B` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Extra life
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 7 $F5AD, state `$19` = $0E (pause): `$0B` and #$C0 = $C0 (A + B held), `$D6` (lives) = 0, bit 0 of `$D9` (score in hundreds, low byte) = 0, `$DE` (time) = $32. Then $E5FB adds 1 to `$D6`, plays sound $1F and sets bit 4 of `$D5` to draw the number again.
 
-### Places with more than one button
+| `$D6` | `$D9` | `$DE` | `$D6` after A + B |
+|---|---|---|---|
+| 0 | 2 | 50 | 1 |
+| 0 | 3 | 50 | 0 |
+| 0 | 2 | 49 | 0 |
+| 1 | 2 | 50 | 1 |
 
-- bank 7 $F65F: `lda 0B; and #10; beq F68B; lda 0B; and #0F; bne F67C; inc 94; lda 94`
+### Leftover: a stage select
+
+Bank 7 $F635-$F68A changes `$94` (0-6) and `$DF` (0-4) with Start, Select and the directions, probably to choose a stage. No jump to it was found.
