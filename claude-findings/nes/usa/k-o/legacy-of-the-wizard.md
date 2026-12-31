@@ -16,13 +16,15 @@ Your life is filled up again when you die, up to three times. You need two contr
 2. Use the wings or the suit of armor when you have **no magic left**. A sound plays. The three rescues are now ready.
 3. When you run out of life, it is filled up again. Press a direction to go on. This works 3 times, but not in the last fight.
 
-Confirmed in the emulator: the code starts the help mode, and the three rescues work (they were switched on there by hand). Step 2 comes from reading the game's code.
+Confirmed in the emulator: the code starts the help mode, step 2 makes the rescues ready, and the three rescues work. (The magic and the life were set to 0 there by hand.)
+
+The Japanese version, [Dragon Slayer IV - Drasle Family](../../japan/a-e/dragon-slayer-iv-drasle-family.md), has the same help mode.
 
 #### More in the help mode
 
 - **Music:** in the family's house, put the hand on the lower right part of the small picture on the wall and press **A**. Each press plays the next of 16 pieces. Confirmed in the emulator.
 - **Items, gold and keys:** while the rescues are ready, put the hand on the same spot and press **A + B + Left + Right** together, again shared between two controllers. You get 16 of each of 14 items, and as much gold and as many keys as you can carry. Confirmed in the emulator. (The rescues were switched on there by hand.)
-- **Shop:** if you cannot pay for the round crystal, you get one suit of armor instead. Not tried yet: this comes from reading the game's code.
+- **Shop:** if you cannot pay for the round crystal, you get one suit of armor instead, and it costs nothing. Confirmed in the emulator. (The shop was opened there by hand.)
 
 ### Leftover
 
@@ -32,7 +34,7 @@ A code that shows the ending is still in the game, but it cannot be entered with
 
 Mapper 4, 8x16K PRG, 8x8K CHR. NMI $D1FE, RESET $FFE0.
 
-Status: **from code; the help mode, the music spot, the 16 items and the rescues were run in MesenCE; the shop gift was not.**
+Status: **from code; the help mode, the music spot, the 16 items, the rescues and the shop gift were run in MesenCE.**
 
 Pad routine: $CC43. `$20` both controllers together, `$21` the second data line of the controller ports.
 A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -65,6 +67,10 @@ A + B + Left + Right there fills the item counters I looked at (`$60`, `$61`, `$
 
 The rescues, also with `$37` set by hand, and the life set to 0 by hand each time: three times the life bar fills up again and the game goes on once you press a
 direction; the fourth time it is GAME OVER. Without the help mode the first time is already GAME OVER.
+
+30 December 2026: with item 0 in the hand and `$59` (magic) = 0 by hand, pressing B in front of the house changed `$37` from $1A to $FD, so step 2 works.
+
+30 December 2026, the shop: the shop was opened by hand (the jump at $D43F changed in the emulator's memory to $E424) and sold item 13 for 10 gold (`$80` = $0D, `$81` = 10 by hand). Help mode and 5 gold (`$5A`): A gave `$61` = 1, and the gold stayed 5. Without the help mode `$61` stayed 0. With 32 gold the crystal was bought as usual (`$6D` = 1, 22 gold left) and `$61` stayed 0.
 
 ### Leftover: the ending, only for Famicom controllers
 

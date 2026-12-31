@@ -17,7 +17,7 @@ Fuzzical Fighter (Japan).nes
 
 If the sound number is **0B** when you press Start, you also get very strong values.
 
-Confirmed: tried in the emulator. (Stage 2 was started. The sound number 0B was not tried.)
+Confirmed: tried in the emulator. (Stage 2 was started. With the sound number 0B the game began with HP and MP 224 of 224.)
 
 ### Special passwords
 
@@ -27,23 +27,23 @@ Choose PASSWORD on the title screen.
 |---|---|
 | **1214** | stage 1 with the best equipment |
 | **2082** | the last stage with nearly the best equipment |
-| **7240** | stage 1 with a different value; what it means is not known |
+| **7240** | stage 1 with the ordinary equipment and one different value; what it means is not known |
 | 9290, 8009, 0720, 9025, 0127, 7013, 0926, 3280 | stages 1 to 8 (probably the normal passwords of the game) |
 
-Not tried yet: this comes from reading the game's code.
+Partly confirmed: 1214, 2082 and 7240 were tried in the emulator. 1214 gave the best shot, engine and shield, 2082 the same engine and shield with the ordinary shot. The stage of 2082 and the other passwords come from reading the code.
 
 ### Enter the stage from anywhere on the map
 
 On the map hold exactly **B + Select**. You go into the current stage without walking there.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: tried in the emulator, from the castle at the start.
 
 ### Colour editor
 
-1. During play press **Up** on controller 2. The game waits.
-2. Press **A, B, Up, Down** on controller 1. An editor for the colours opens.
+1. In a stage, while you fly, press **Up** on controller 2. The game waits.
+2. Press **A, B, Up, Down** on controller 1. An editor for the colours opens: a table of numbers in place of the status line.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: tried in the emulator. In the castle the buttons did nothing.
 
 ## Technical details
 
@@ -59,3 +59,5 @@ Buttons: `$F8`/`$F9` new, `$F6`/`$F7` held. Bits: A=01 B=02 Select=04 Start=08 U
 - Colour editor: bank 7 $F1AB, list $F220 = `01 02 10 20`, editor $FA60. With `$2B` = `$2C` and `$27` = $E0, leaving it with Down held raises values and money to the maximum.
 
 Seen in MesenCE (26 December 2026): the menu "Hyper Debuggers Mode" opened, stage 02 was set and the game began at STAGE 2.
+
+Seen in MesenCE (30 December 2026): sound number 0B and Start: `$27`, `$28` and `$0450` = $E0; with 00 they were $20, $00 and $20.

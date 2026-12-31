@@ -26,14 +26,14 @@ Confirmed: tried in the emulator. (The lane was seen, and a ball was rolled. Ste
 
 ### Special ways for the pins to fall
 
-In a normal game:
+In a normal game, while the second ball rolls:
 
-- Hold **B + Up** when the ball hits the middle exactly.
+- Hold **B + Up**. If the ball hits the middle exactly, all pins that are left can fall.
 - Hold **B + Down** when only two pins are left, probably the two at the far corners.
 
-The pins then fall in a special way, probably more of them.
+It does not work every time: it also depends on how the first ball went.
 
-Not tried yet: this comes from reading the game's code.
+Partly confirmed: with the exact hit set by hand in the emulator, B + Up threw down the four pins that were left (a spare), and without the buttons all four stayed. B + Down comes from reading the code.
 
 ## Technical details
 
@@ -51,3 +51,5 @@ Buttons: `$0404` A, `$0405` B, `$0401` Select, `$0400` Start, `$0402`/`$0403` di
 Leftover: an editor for the patterns (bank 1 $EB6D) with no caller.
 
 Seen in MesenCE (first release): the lane, and CONGRATULATIONS after a ball. Rev 1 has the same bytes.
+
+Seen in MesenCE (30 December 2026): second ball, four pins left, `$05A9` = $FF, `$0458` = 3, `$042D` = $30 and `$0536` = 0 written by hand at $E5D1. With B + Up $E635 ran and `$0536` was $15; without them `$0536` stayed 0. `$05A9` is only set to $FF at $E517 (`$0536` = $0A and `$041A` even). In the space lane this place was not reached.

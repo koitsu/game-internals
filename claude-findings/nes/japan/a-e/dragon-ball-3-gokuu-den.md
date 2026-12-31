@@ -18,22 +18,24 @@ Dragon Ball 3 - Gokuu Den (Japan).nes
 
 While the ending shows the characters one after the other:
 
-- At the **6th** picture press **A**. A fight begins.
-- At the **17th** picture press **A**. Another fight begins.
-- At the **11th** picture hold **A** or **B** on **controller 2** and blow into the microphone. Another picture is shown.
+- At the **6th** picture press **A**. A small character with pink hair, a cap and glasses challenges you to a match with four cards.
+- At the **17th** picture press **A**. Another match begins, against a fighter with black hair. You choose the number of cards, 1 to 5.
+- At the **11th** picture hold **A** or **B** on **controller 2** and blow into the microphone. The person with long hair now has short hair.
 
-Not tried yet: this comes from reading the game's code. Who the enemies are and what the other picture shows is not known.
+Confirmed in the emulator, with the ending started by hand. The fights were not played to the end.
 
 ## Technical details
 
 Mapper 16, 8x16K PRG, 32x8K CHR. NMI $C1AE, RESET $C0D8, IRQ $C233.
 
-Status: **from code.** Nothing was run.
+Status: **from code; run in MesenCE.**
 
 Buttons: `$4A`/`$4B` held, `$4C`/`$4D` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
 ### Code
 
 Bank 5 $B90B, picture `$054C` (from 0). Picture 5: enemy $46 ($B9BA). Picture $10: enemy 6 ($B9F5). Picture $0A: $B9E3. Read in the first release; Rev 1 has the same bytes.
+
+Seen in MesenCE (30 December 2026, first release): the ending was started by writing $15 to `$3E` at $C19D. A at $B9BA gave `$0329` = $46, at $B9F5 `$0329` = 6, and both matches opened. A noise with A held on controller 2 changed picture $0A; the noise without A did not.
 
 Leftovers that the byte $FFF0 switches off: $C122, bank 4 $889C, $CA95.

@@ -23,13 +23,13 @@ Partly confirmed: the game accepted the buttons in the emulator. In FREE RUN the
 
 In the pause hold **B + Select** and press **A** many times. About one press in eight counts and makes the three values one better, up to 20.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: tried in the emulator in the GRAND PRIX. The values were set to 5 by hand; after about 30 presses they were 20.
 
 ### Top speed at once
 
 In the pause hold **A + Up** and press **Start** to go on.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: tried in the emulator. A car that stood still drove at 278 km/h at once; without Up it stayed at 0.
 
 ### The Konami code
 
@@ -53,3 +53,5 @@ Buttons: `$4A` held, `$48` new, `$F8` new for the codes. Bits: A=80 B=40 Select=
 - A + Up: $D99D, `$B2` = $FF.
 
 Seen in MesenCE: `$7A5B` = 3 in FREE RUN.
+
+Seen in MesenCE (30 December 2026): GRAND PRIX, round 1, qualifying. `$AC`-`$AE` are $14 there also without a code, so the code A, B, A, A, A, B, A, A can only matter in the race itself. A + Up + Start: `$B2` = $D5 shortly after; with A alone $0A.

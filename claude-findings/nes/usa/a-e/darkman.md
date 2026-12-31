@@ -12,10 +12,10 @@ Darkman (USA).nes
 
 1. In the menu of the title go to **HI SCORE**. Hold **Right** and press **A**.
 2. A computer appears: DARKMAN CONTROL SCREEN, ENTER PASSWORD. Write **DERM** and one more letter; any letter will do.
-3. A list of letters appears. Enter one of them, for example **A** to **C** for the warehouse, **E** to **G** for the park, **J** to **L** for the funhouse, **N** to **P** for Chinatown, **S** to **V** for the girders, or **W** for the last messages.
-4. Back in the menu choose **CONTINUE**.
+3. Wait until the whole list of stages is written. Enter one of them, for example **A** to **C** for the warehouse, **E** to **G** for the park, **J** to **L** for the funhouse, **N** to **P** for Chinatown, **S** to **V** for the girders, or **W** for the last messages.
+4. Back in the menu the hand already points at **CONTINUE**. Press **A**.
 
-Partly confirmed: the password screen was opened in the emulator. The password and the list come from reading the code.
+Confirmed: tried in the emulator with E (the park) and J (the funhouse). The other letters come from the list on the screen and the code.
 
 ## Technical details
 
@@ -29,4 +29,4 @@ Buttons: `$17`/`$18` raw, `$03F4`/`$03F5` held, `$15` held and `$16` new of the 
 
 $F2BB: Right in `$03F4` or `$03F5` gives screen 7 instead of the scores. Bank 0 $8F44 compares four letters with $8EDC (derm), but the screen waits for five. $8F5E stores the letter as the stage `$04A6`/`$04B3`. D, I, M and R are the photo stages, H and Q the helicopter games.
 
-Seen in MesenCE: the control screen.
+Seen in MesenCE: the control screen. On 30 December 2026: DERM and M, then J: `$04A6` = 9, and CONTINUE started the funhouse. With E: `$04A6` = 4, the park. Buttons pressed while the list is still being written are lost.

@@ -13,7 +13,7 @@ None that can be used. Some keys for the makers are still in the program, but th
 - **A on controller 2** would let you walk through walls, and pressing it again would switch this off.
 - **Up on controller 2** would set a counter to 0.
 
-They would only work if one byte of the cartridge were different. Not tried; this comes from reading the code.
+No button can switch them on in the released game. Not tried; this comes from reading the code.
 
 ## Technical details
 

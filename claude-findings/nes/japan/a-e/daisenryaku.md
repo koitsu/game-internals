@@ -22,13 +22,13 @@ Confirmed: tried in the emulator.
 2. Hold **Select + Start** and press **B** last. A sound answers.
 3. Choose the direction with **A** as usual. There is no battle: the target explodes and is gone.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed in the emulator, with the attacking unit turned into a Corsair by hand.
 
 ### Pause in a fight
 
 Hold **Select** and press **B** while the fight is shown. The same again goes on.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: tried in the emulator.
 
 The American version, [Desert Commander](../../usa/a-e/desert-commander.md), does not have the first two.
 
@@ -47,3 +47,8 @@ Buttons: `$86` new, `$87` held, both controllers together. Bits: A=80 B=40 Selec
 - Pause: $E1BE.
 
 Seen in MesenCE: the list of sounds.
+
+Seen in MesenCE (30 December 2026), on the second map after two computers had played for a while, with one side taken over by a player:
+
+- Corsair: `$03FA` was set to $20 by hand at $A017, because no Corsair was next to an enemy. With the buttons `$5F` = 1, $9137 ran once, an explosion was shown and the target was gone. The same attack without the buttons gave the usual fight.
+- Pause: Select + B stopped the fight; the picture stayed the same for 200 frames and the fight went on after the same buttons.

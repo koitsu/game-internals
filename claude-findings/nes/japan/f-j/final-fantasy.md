@@ -23,22 +23,24 @@ Final Fantasy (Japan).nes
 
 If you lose count, open and close the menu and begin again.
 
-Not tried yet in this version: the same code is in the game, and it works in the American version.
+Confirmed: the puzzle opened in the emulator and the tiles could be moved. The test for the ship was switched off by hand, and the puzzle was not solved.
 
 ### Map of the whole world
 
 1. On the world map hold **B** and press **Select**.
 2. **A** or **B** closes the map.
 
-Not tried yet in this version: the same code is in the game, and it works in the American version.
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $FECF, RESET $FE2E, IRQ $FEEE.
 
-Status: **from code, compared with the American version.**
+Status: **from code, compared with the American version; run in MesenCE.**
 
 Pad routine: the controllers are read at bank 11 $9A11, bank 12 $97D5. Buttons in `$20`, `$11`.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
 Bank 15 $C267: `$25` (B presses) = $37 (55), `$42` = 4 (ship), A and B held; the puzzle is at bank 13 $AE10, the prize at $C8A6. Bank 15 $C1A6: Select with B held shows the map. See the [American version](../../usa/f-j/final-fantasy.md).
+
+Seen in MesenCE (30 December 2026): the branch $C273 was replaced by `nop nop`, so that the puzzle opens on foot; A held and B 55 times opened it. B + Select opened the map.

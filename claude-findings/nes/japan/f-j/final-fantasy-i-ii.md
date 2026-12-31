@@ -21,14 +21,14 @@ The cartridge holds both games.
 
 If you lose count, open and close the menu and begin again.
 
-Not tried yet in this version: the same code is in the game, and it works in the American version.
+Confirmed: the puzzle opened in the emulator and the tiles could be moved. The test for the ship was switched off by hand, and the puzzle was not solved.
 
 #### Map of the whole world
 
 1. On the world map hold **B** and press **Select**.
 2. **A** or **B** closes the map.
 
-Not tried yet in this version: the same code is in the game, and it works in the American version.
+Confirmed: tried in the emulator.
 
 ### Final Fantasy II
 
@@ -50,9 +50,11 @@ Not tried yet: this comes from reading the game's code.
 
 Mapper 1, 32x16K PRG, no CHR ROM. NMI $0100, RESET $FE2E, IRQ $FEBC.
 
-Status: **from code.** Nothing was run.
+Status: **from code; Final Fantasy I was run in MesenCE, Final Fantasy II was not.**
 
 Pad routine: the controllers are read at bank 6 $AE68, bank 11 $9A11. Buttons in `$20`, `$03`, `$80`, `$10`, `$00`, `$11`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 Final Fantasy I: bank 15 $8267-$8297, the same as in the [single cartridge](final-fantasy.md). Final Fantasy II: bank 31 $D47D/$D48F. `$25` counts the presses of B; when (`$25` + 1) and $1F is 0, bit 0 of `$601A` is set. With it, an even or odd count gives the speed 4 or 8. Map: bank 31 $C18D.
+
+Seen in MesenCE (30 December 2026): the branch at bank 15 $8273 was replaced by `nop nop`, so that the puzzle opens on foot; A held and B 55 times opened it. B + Select opened the map. (Final Fantasy I.)

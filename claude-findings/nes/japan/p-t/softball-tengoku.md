@@ -16,7 +16,7 @@ You need two controllers. Be quick; the title screen does not stay long.
 2. Press **Select** on controller 1.
 3. In the game hold **Start** on controller 1. The **D-pad** moves the camera.
 
-Partly confirmed: the game accepted the code in the emulator. The camera comes from reading the code.
+Confirmed: tried in the emulator. The camera moves only while the whole field is shown, that is after the ball was hit.
 
 ### Hidden picture
 
@@ -43,3 +43,5 @@ Buttons: `$2E`/`$30` held, `$2F`/`$31` new. Bits: A=01 B=02 Select=04 Start=08 U
 - Picture: bank 6 $B824, `$29` = 0 and `$28` = $0E.
 
 Seen in MesenCE: `$06DE` = 1.
+
+Seen in MesenCE (30 December 2026): after a hit, with Start held, $821F ran 49 times.
