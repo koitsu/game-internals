@@ -18,6 +18,7 @@ engineering efforts on my part.  Some of the tools used were as follows:
   - [BizHawk](https://github.com/TASVideos/BizHawk)
 - SNES / SFC
   - [bsnes-plus](https://github.com/devinacker/bsnes-plus)
+  - [MesenCE](https://github.com/nesdev-org/MesenCE)
 
 Documents in the `claude-findings/` directory were achieved using Opus 5.6.
 Claude was told to focus on finding cheats or secrets involving joypad input or
