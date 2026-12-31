@@ -20,10 +20,10 @@ engineering efforts on my part.  Some of the tools used were as follows:
   - [bsnes-plus](https://github.com/devinacker/bsnes-plus)
   - [MesenCE](https://github.com/nesdev-org/MesenCE)
 
-Documents in the `claude-findings/` directory were achieved using Opus 5.6.
+Documents in `claude-findings/` were achieved using Opus 5.6 (Medium effort).
 Claude was told to focus on finding cheats or secrets involving joypad input or
-press of the Reset button, and was explicitly told not to access the Internet
-or any websites for information (especially TCRF).
+press of the Reset button, and was explicitly told not to access the Internet or
+any websites for information (especially TCRF).
 
 Some "secrets" discovered by AI are well-understood features of the game (e.g.
 the ability to leave a stage early in Bionic Command), while others are
