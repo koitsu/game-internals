@@ -12,7 +12,7 @@ Namco Classic II (Japan).nes
 
 When the golfer stands at the ball, before you swing, press **A + B + Select** at the same moment. The hole starts again from the first shot, and the shots that you already made do not count.
 
-Confirmed: tried in the emulator. Tried in the practice game (れんしゅう): shot 2 became shot 1. The other kinds of game have the same check, but there is a condition that can switch it off; what it stands for was not found out.
+Confirmed: tried in the emulator. It worked in the practice game (れんしゅう) and in a real round of stroke play (ラウンドプレイ): there shot 3 became shot 1. The wind can be different after it.
 
 ## Technical details
 
@@ -26,3 +26,7 @@ Buttons: `$16` held, `$17` the ones before. Bits: A=01 B=02 Select=04 Start=08 U
 
 - Bank 15 $E464: when Select is new, `$83` is 0, bit 0 of `$3C` is 1 and `$45` is 0, the game compares `$16` with 07 (A + B + Select). If it is the same, `$3C` = $CB.
 - $F808 sees $CB and jumps to $F619, the start of a hole.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): in a round for one player, A + B + Select at the third shot changed `$3C` from 01 to 00, and the hole began again. A + Select did nothing. `$83` and `$45` were 0 in the round. By the code ($E48A) the player has no control at all while `$83` is not 0, so this condition does not get in the way.

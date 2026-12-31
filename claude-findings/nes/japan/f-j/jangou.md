@@ -14,18 +14,24 @@ Hold **Start** and one of these buttons on controller 1 while you switch the con
 
 | Button | What you get |
 |---|---|
-| **A** | the computer seems to play for you |
-| **B** | messages and waiting times are skipped |
+| **A** | nothing in a new game (see below) |
+| **B** | the computer players take much longer for each tile, and they can choose another one |
 | **Up** | **erases the saved game** |
 
-Not tried yet: this comes from reading the game's code.
+The **A** option is meant to let the computer play your tiles too. But the game switches it off again as soon as a new game starts, so it has no use there. When it was switched on by changing memory during a game, the computer did play for the player.
+
+A and B were tried in the emulator. Whether the opponents also play better with B was not found out. Up was not tried: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $C003, RESET $FFD0, IRQ $FFD0.
 
-Status: **from code.** Nothing was run.
+Status: **read in the code; A and B tried in MesenCE.**
 
 Buttons: `$3A`/`$3B`, copy `$3C`. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-Bank 15 $F9E1: with bit 3 of `$3C` (Start) set, Up calls $C878 (new save data), A sets `$6022`, B sets `$6020`. Where the two are used was only followed in part.
+Bank 15 $F9E1: with bit 3 of `$3C` (Start) set, Up calls $C878 (new save data), A sets `$6022`, B sets `$6020`. Bank 15 $F718, at the start of a new game, sets `$6022` back to 0; `$6020` stays.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): Start + A held through Reset gave `$6022` = 1, and it was 0 again when the tiles were dealt. The game then waited for the player as usual. With `$6022` = 1 written during the game, tiles were discarded for the player without any button. Start + B gave `$6020` = 1, which stayed. From the same deal the first opponent discarded another tile, and the second one needed more than 500 frames instead of less.

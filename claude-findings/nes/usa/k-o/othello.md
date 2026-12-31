@@ -22,14 +22,14 @@ Confirmed: tried in the emulator.
 
 ### Slot game after a two-player game
 
-A last chance for the loser.
+A last chance for the one who is behind.
 
 1. Play a game for two players (MANUAL) to the end.
-2. While the result is shown, hold **Select** on controller 1 and press **A** on controller 1 or 2.
+2. The game says GAME END, PUSH START BUTTON. Do not press Start: the discs must not be counted yet. Hold **Select** on controller 1 and press **A** on controller 1 or 2.
 3. SLOT GAME appears. Each player gets one turn; the one who pressed A goes first. **B** stops the reels, which choose the colour of a disc and its square.
-4. The discs are counted again, so the winner can change.
+4. Then the discs are counted, so the winner can change.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed in the emulator up to the reels. The end of it comes from reading the code.
 
 ### A fifth level
 
@@ -53,3 +53,5 @@ Buttons: `$06`/`$07` held, `$08`/`$09` new. Bits: A=80 B=40 Select=20 Start=10 U
 - SLOT mode: the menu part of the Japanese version is still there ($844B, $8475, `$0103`), but the branch to the game was removed: the loop $822C-$823F has no caller. Here it only starts an ordinary game for two without the time menu.
 
 Seen in MesenCE: the editor opened with an empty board and a cursor.
+
+Seen in MesenCE (31 December 2026): the slot game. A game for two players was ended quickly with the board editor (one disc). With Select + A at GAME END, PUSH START BUTTON the reels appeared (for example "E" and "7", a square of the board) with PUSH 'B'.

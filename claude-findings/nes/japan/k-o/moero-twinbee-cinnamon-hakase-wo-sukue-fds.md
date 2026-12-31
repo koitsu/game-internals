@@ -24,11 +24,11 @@ Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).fds
 
 The player comes back with 2 ships and a score of 0.
 
-On the disk this comes from reading the code only. The [cartridge](moero-twinbee-cinnamon-hakase-o-sukue.md) has the same code, and there it worked in the emulator.
+Confirmed in the emulator with player 1. The moment after GAME OVER was set up by hand. The [cartridge](moero-twinbee-cinnamon-hakase-o-sukue.md) has the same code, and it worked there too.
 
 ## Technical details
 
-Status: **read in the code.** The disk was run in MesenCE only up to the story; the trick was not reached.
+Status: **read in the code; confirmed in MesenCE.**
 
 Buttons: `$F1` held, `$F5` new, one byte for each player. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
@@ -36,3 +36,7 @@ Buttons: `$F1` held, `$F5` new, one byte for each player. Bits: A=80 B=40 Select
 
 - File 5 $86BB: `$56`,x counts 255 frames. Then, when at least two players have ships (`$64`), the held buttons `$F1`,x are compared with C8 C2 C1 at $86E4.
 - If they are the same, the player's state `$3B`,x = 0 and $73D0 sets the ships `$38`,x = 2 and clears the score. If not, the state becomes 6: out.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): the disk without "Rev 1", a game for 3 players in the first stage. `$38` = 0, `$3B` = 5 and `$56` = 6 were written by hand for player 1. With A + B + Up held, `$38` became 2 and `$3B` 2 (playing). Without the buttons `$38` stayed 0 and `$3B` became 6 (out).

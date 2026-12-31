@@ -8,17 +8,17 @@ Musashi no Ken - Tadaima Shugyou Chuu (Japan).nes
 
 ## Secrets
 
-### Shout to strike
+### Shout instead of pressing B
 
-Noise in the **microphone** of controller 2 counts as the **B** button of controller 2. So player 2 can shout instead of pressing B.
+Noise in the **microphone** of controller 2 counts as the **B** button of controller 2. So player 2 can shout instead of pressing B, for example to choose a fighter for the match of two players. The sword strike is on A, so shouting does not strike.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: tried in the emulator with noise in the microphone.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $80A2, RESET $8000, IRQ $80A2.
 
-Status: **read in the code.** Nothing was run.
+Status: **read in the code; confirmed in MesenCE.**
 
 Pad routine: the controllers are read at bank 0 $80EE, bank 0 $86A0. Buttons in `$02`, `$10`, `$C0`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -26,3 +26,7 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 ### Code
 
 Bank 0 $80EE looks if bit 2 of $4016 has changed; then `$1A` = 1. $86B3: when the buttons of controller 2 are ready and `$1A` is set, 40 (B) is added to them; `$19` keeps it for a moment.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): on the screen where two players choose their fighters, noise chose one for player 2 exactly as B did; without noise nothing was chosen. In the match, the pictures after a noise while walking were the same as with B, and different from those without either.

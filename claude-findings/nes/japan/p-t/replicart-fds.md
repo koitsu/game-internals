@@ -10,17 +10,21 @@ Replicart (Japan).fds
 
 ### Test mode
 
-Hold exactly **A + B + Select + Start** while a game begins. By the code these then work during the game:
+1. Go to the screen AREA SELECT.
+2. Press **A + B + Select + Start** at the same moment and hold them.
+3. Turn the disk over when the game asks for side B. Keep holding until the train is on the screen.
 
-- **Select + Right**: probably finish this stage;
-- **Select + Left**: switch something on and off (what was not found out);
-- **Select + Down**: probably switch a protection of the player on and off.
+Now these work while you play:
 
-Not tried yet: this comes from reading the game's code.
+- **Select + Right**: go to the next stage;
+- **Select + Down**: you cannot be hurt; the same buttons switch it off again;
+- **Select + Left**: probably switches your shots on and off, which normally need an item.
+
+Confirmed in the emulator, except what Select + Left does: that comes from reading the code. It does not protect you.
 
 ## Technical details
 
-Status: **read in the code.** Nothing was run.
+Status: **read in the code; confirmed in MesenCE.**
 
 `$56` held, `$59` the buttons of the game. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
@@ -32,4 +36,8 @@ $6208: `$56` = $F0 is stored in `$EF`. $6D90, only with `$EF` set:
 - `$59` = $22 changes `$7F` over and calls $970E;
 - `$59` = $21 sets `$4C` = $F0, or `$40` = $0D when `$40` is $0C.
 
-That `$4D` protects the player and `$4C` ends the stage is concluded from the code only.
+$6D90 is not run during the opening scene with the train. `$7F` is also set to 1 at $7396 when the thing with the number $CB is touched; $7351 makes shots ($970E) only while it is 1.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): with the four buttons pressed on AREA SELECT `$EF` was F0; when they were pressed only after the disk was turned, it stayed 0. Select + Right: `$40` from 1 to 2 and the next stage. Select + Down: `$4D` = 1, and after three times 400 frames of driving against the walls the lives `$5B` were still 3. In the same drive without it one life was lost, with Select + Left two.

@@ -24,7 +24,7 @@ Build your own position and play on from there. You need two controllers.
 4. The board is empty and has a cursor. The **D-pad** moves it, **A** puts a disc of one colour and **B** one of the other.
 5. **Start** begins the game from your position.
 
-Not tried yet: this comes from reading the game's code. It works in the cartridge versions.
+Confirmed: tried in the emulator with the version DV 3, 5.
 
 ### SLOT mode
 
@@ -39,14 +39,14 @@ Not tried yet: this comes from reading the game's code. The menu was tried in th
 
 ### Slot game after a two-player game
 
-A last chance for the loser.
+A last chance for the one who is behind.
 
 1. Play a game for two players (MANUAL) to the end.
-2. While the result is shown, hold **Select** on controller 1 and press **A** on controller 1 or 2.
+2. The game says GAME END, PUSH START BUTTON. Do not press Start: the discs must not be counted yet. Hold **Select** on controller 1 and press **A** on controller 1 or 2.
 3. SLOT GAME appears. Each player gets one turn; the one who pressed A goes first. **B** stops the reels, which choose the colour of a disc and its square.
-4. The discs are counted again, so the winner can change.
+4. Then the discs are counted, so the winner can change.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed in the emulator up to the reels. The end of it comes from reading the code.
 
 ### A fifth level
 
@@ -58,7 +58,7 @@ Not tried yet: this comes from reading the game's code.
 
 Famicom Disk System image, 1 side. No mapper.
 
-Status: **from code.** Nothing was run.
+Status: **from code; the board editor and the slot game after a game confirmed in MesenCE (DV 3, 5).**
 
 Buttons: `$06`/`$07` held, `$08`/`$09` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
@@ -67,3 +67,7 @@ Buttons: `$06`/`$07` held, `$08`/`$09` new. Bits: A=80 B=40 Select=20 Start=10 U
 - Board editor: file 2 $7626 (DV 2) or $7630 (DV 3, 5); the flag is `$6009` instead of `$0101`. The empty board is drawn at $8776 (DV 2) or $8787 (DV 3, 5).
 - SLOT mode: $73D3, $73FE, flag `$600B`, branch at $7185.
 - Slot game after a game: $7A10, $7B3D (DV 3, 5). In DV 2 this place was not read; it is assumed to be the same.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): the slot game. A game for two players was ended quickly with the board editor (one disc). With Select + A at GAME END, PUSH START BUTTON the reels appeared (for example "E" and "7", a square of the board) with PUSH 'B'.

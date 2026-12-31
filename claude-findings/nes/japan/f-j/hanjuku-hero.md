@@ -10,7 +10,7 @@ Hanjuku Hero (Japan).nes
 
 ### Four hidden modes on controller 2
 
-On the title screen (NEW, CONTINUE) use controller 2. Two buttons are held and let go in turn:
+Do this on controller 2 **in the game**, on the map. It also works on the title screen (NEW, CONTINUE), but there only the sound test is of use: when a new game starts, the modes are switched off again. Two buttons are held and let go in turn:
 
 1. Hold **A**. 2. Press **B** too. 3. Let go of B. 4. Press **B** again. 5. Let go of **A** (B stays down). 6. Press **A** again. 7. Let go of B. 8. Press **B** again. 9. Let go of **A**.
 10. Now B alone is down. Let go of it and press **one direction** in the same moment.
@@ -20,13 +20,13 @@ The direction chooses the mode:
 | Direction | Mode |
 |---|---|
 | **Right** | sound test: Up and Down on controller 2 change the music, Left and Right the sounds |
-| **Left** | in the game, noise in the **microphone** deals out something by chance to the twelve kings, by the look of it their castles |
-| **Down** | time runs six times as fast, and after the last month the calendar begins again instead of ending the game |
+| **Left** | on the map of the whole country (press **Select** on the near map), one noise in the **microphone** deals out the castles again by chance, and the modes Down and Up are switched on too. After that, A no longer opened the own castle in the test |
+| **Down** | the months go by without a stop: each has only 10 days, the show at the end of the month does not come, and month 1 follows month 12 |
 | **Up** | you can look into the castles of your enemies |
 
 You can enter the code again for another mode; the same direction again switches it off.
 
-Partly confirmed: in the emulator the code was accepted with Right, Down and Up, and the sound test worked. What Left, Down and Up do comes from the code only.
+Confirmed in the emulator: the sound test, Left and Down. Up was accepted too, but its effect was not seen; it comes from reading the code.
 
 ## Technical details
 
@@ -49,3 +49,5 @@ Bank 7 $D4ED, on the title: `$45` is compared with the list at $D578, 00 80 C0 8
 ### Test notes
 
 With 6 frames for each step `$C5` became 10, 40 and 80. With Right, Down twice gave `$C6` = 2 and `$E0` = 10. The list was not looked at any more after the title.
+
+Seen in MesenCE (30 December 2026): bank 7 $C1C7 clears `$C5` when a game starts. Code typed on the map of the country: `$C5` = $20; one noise: $A8CB ran, `$C5` = $E0, `$74FC` A1 to A8, `$7506` 00 to 0B; without the code nothing changed. The loop with $A985 runs only on that map. Down: `$C5` = $40 with `$B9` = 1 by hand: `$BA` went 4, 5, 7, 8 and `$B9` began again at 10; without the code the show 今月のイベント came. `$BA` = 12 went to 1. The days ran at the same speed in both, so `$9B` / `$9C` is not the calendar.

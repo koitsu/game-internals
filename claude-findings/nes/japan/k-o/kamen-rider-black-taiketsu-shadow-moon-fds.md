@@ -8,19 +8,33 @@ Kamen Rider Black - Taiketsu Shadow Moon (Japan).fds
 
 ## Secrets
 
-### Look at later scenes
+### See the endings
 
-During a story scene hold **A + B + Down** or **A + B + Up**. By the code the scene is left at once for another one, number 4 (Down) or number 5 (Up). Which scenes these are was not found out.
+You need two controllers. Leave side A of the disk in the drive.
 
-Not tried yet: this comes from reading the game's code.
+1. Wait for the title screen with START and CONTINUE.
+2. On **controller 2** hold **A + B** and one direction:
+
+| Direction | What you see |
+|---|---|
+| **Up** | the good ending: Rider on his motorcycle at the sea, and the text RIDER TRIUMPHED OVER HIM, BUT ... |
+| **Down** | the bad ending: a sword goes through the earth, and the text THE EARTH WAS KNOCKED DOWN TO GORGOM |
+
+3. Keep holding them and press **Start** on controller 1.
+
+Confirmed in the emulator. Only the beginning of the good ending was watched.
 
 ## Technical details
 
-Status: **read in the code.** Nothing was run. In MesenCE only the opening and the title were seen; there the buttons did nothing.
+Status: **read in the code; confirmed in MesenCE.**
 
 Pad routine: the controllers are read at file 6 $83AA. Buttons in `$55`, `$03`, `$56`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Code
 
-File 11 $A6BA, in a scene that waits: `$56` with both bits of $C0 and Up or Down put 5 or 4 in `$E4` (the number of the scene) and 6 in `$6B`. $A310 chooses between the same two numbers, by the counter `$70`.
+File 11 $A6BA, when Start is pressed on the title screen: `$56` (controller 2) with both bits of $C0 and Up or Down put 5 or 4 in `$E4` (the number of the scene) and 6 in `$6B`. $A310 chooses between the same two numbers, by the counter `$70`.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): with A + B + Up on controller 2 `$E4` = 5, with A + B + Down 4, and `$6B` = 6. Without them the normal game starts with `$E4` = 3. The same buttons on controller 1 did nothing. When the disk was turned to side B, the game stopped with "A.B SIDE ERR 07".

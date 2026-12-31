@@ -17,11 +17,15 @@ Golgo 13 - Daiisshou - Kamigami no Tasogare (Japan).nes
 
 Confirmed: tried in the emulator. (32 was tried.)
 
-### Something with the microphone
+### Karaoke in the pause
 
-On one long screen (about four minutes) the game counts how often you make noise into the microphone of controller 2. At the end it shows a line of text if you did it at least 20 times. Which screen this is, and what the text says, is not known yet. In the American version this part is switched off.
+1. Pause the game with **Start** in a stage where the pause shows Golgo 13's eyes, for example under water (number 40 of the act select). Where he walks through a street, Start does not open this screen.
+2. The lines of a song appear one after the other. Sing into the **microphone** of controller 2. The song takes a little less than four minutes.
+3. At the end you get points: **30 てん** means 30 points. Two noises are one point, and 100 is the most. With fewer than 20 noises there are no points.
 
-Not tried yet: this comes from reading the game's code.
+In the American version this part is switched off.
+
+Confirmed: tried in the emulator. 60 noises gave 30 points, and without a noise no points came. The most and the least number come from reading the code.
 
 ## Technical details
 
@@ -37,3 +41,5 @@ Pad routine details and the act numbers: see the [American version](../../usa/f-
 Microphone: bank 1 $8101 counts changes of bit 2 of $4016 in `$0552` (up to 200) on every second frame. $83D8 sets the time `$0550`/`$0551` to $34/$34. When it runs out, $8084 calls $85BB: with `$0552` at 20 or more it prepares a number and text pointer $92AB. The American version calls an empty routine there. The code does not run during the opening (counted in the emulator).
 
 Seen in MesenCE (26 December 2026): act select: number 32 shown, and A began at another place.
+
+Seen in MesenCE (30 December 2026): act select, number 40 (`$14` = 5), Start: bank 7 $E620 opens the screen with `$FB` = 1 while `$14` is 3 to 6. 60 noises of 8 frames: `$0552` = $3C, $85BB and $85F0 ran at the end of the song and the text was 30 てん. Without noise $85BB ran, but not $85F0. $92AB is no text pointer: $92 and $AB are the two letters てん, put behind the number, which is `$0552` / 2. Numbers 32 and 38 have `$14` = 7 and no such screen.

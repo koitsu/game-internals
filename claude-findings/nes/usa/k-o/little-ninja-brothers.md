@@ -12,11 +12,11 @@ Little Ninja Brothers (USA).nes
 
 Hold exactly **A + Select + Start + Right** and press **Reset**; keep holding for a second or two. Nothing is shown, but until the next Reset:
 
-- while you hold **Select** you walk through houses, trees and walls;
+- while you hold **Select** you walk through houses, trees and walls, and over the sea;
 - while you hold **Start**, by the code, the things that normally happen where you walk do not happen;
 - by the code you begin the action scenes with a protection against enemies; how long it lasts was not checked.
 
-Partly confirmed: the emulator showed that this version accepts the buttons. Walking through walls was seen only in the Japanese version (Super Chinese 2), which has the same code.
+Confirmed in the emulator: with Select held the player walked from the shore straight out over the sea. What Start does and the protection were not tried. The Japanese version (Super Chinese 2) has the same code.
 
 ### Leftover: SOUND TEST MODE
 
@@ -35,7 +35,7 @@ Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
 Bank 5 $80AE, right after Reset: `$28` = $8D is stored in `$7C`. $8A48: Select held makes the test for solid ground always pass. $B4C9: Start held skips the routine for the events of the map. $93BD: `$7C` is copied to `$04B4` and `$04BC`. $B55E: one more way to leave is open. Super Chinese 2 has the same code ($80AE, $8A67, $B50F, $9404, $B5A4).
 
-Test: after Reset with the buttons `$7C` = 8D; without Right it was 0.
+Test: after Reset with the buttons `$7C` = 8D; without Right it was 0. On the world map, walking right with Select held, the player went over the sea with `$7C` = 8D. With `$7C` = 8D but no Select, and with Select but `$7C` = 0, the player stopped at the shore.
 
 ### The words SOUND TEST MODE
 

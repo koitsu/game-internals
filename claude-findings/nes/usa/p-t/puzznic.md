@@ -13,13 +13,13 @@ Puzznic (USA).nes
 1. Enter the password **FCPZ** for the ordinary game (160 levels), or **ZZ1C** for the Gravnic game (80 levels).
 2. At the beginning of a level press **A** for the next level and **B** for the one before. **Start** plays it.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: both passwords were tried in the emulator with A and B.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $8681, RESET $8000, IRQ $86CF.
 
-Status: **from code.** Nothing was run.
+Status: **read in the code; confirmed in MesenCE.**
 
 Buttons: `$F5`/`$F6` new, `$F7`/`$F8` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
@@ -28,3 +28,7 @@ Buttons: `$F5`/`$F6` new, `$F7`/`$F8` held. Bits: A=80 B=40 Select=20 Start=10 U
 Passwords: $E56D-$E5A3, `$06FA` = 1; the level select is at $9F56.
 
 Leftover: a sound test at $8442 with no caller. It is not in the Japanese version.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): both passwords typed with the buttons. `$06FA` became 1. A went from level 1-2 to 1-3, and B back to 1-2.

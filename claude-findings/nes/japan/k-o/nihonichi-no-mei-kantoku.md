@@ -20,9 +20,18 @@ Enter one of these as your own name when you register a team:
 
 The normal abilities are 450 and 500, and the normal bonus is random, about 100.
 
-きんたろう and the six equal letters: confirmed, the effect was seen in the emulator. あるふぉんす: not seen yet; it comes from the game's code, and works only after the bonus points have been given out.
+Confirmed: all three were tried in the emulator. The values of あるふぉんす do not show on the screen for the bonus points; they are set when you have chosen the six teams and answered はい.
 
-Two more names, **おふじやん** (written お ふ し ゛ や ん) and **とーいず**, are checked later in the game, when a saved team is loaded. They copy one value of the team over another. What the player gains was not found out, and it was not tried.
+### Names that win the lottery
+
+During the season you can buy a lottery ticket (たからくじ). Later the game shows your number and the winning number.
+
+- With the name **おふじやん** (written お ふ し ゛ や ん) your number always wins.
+- With the name **とーいず** it wins only at certain times, by the code when the number of games played can be divided by 7.
+
+A winning ticket gives 5000.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
@@ -37,9 +46,11 @@ Buttons: `$F5` pressed. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02
 - 9:$B3D8 looks at the name `$0300`: six equal letters give the bonus `$031A` = 28 (40); the list $B501 (C6 ED CF EA C2 2F) gives the bonus 1 and copies ten bytes from $B50D over the abilities `$0310`.
 - 9:$B428, called at $8E96 after the bonus screen: the list $B507 (C0 E8 DB BF ED CC) sets the words `$0306`-`$030A` and `$030E`-`$0316` to 03E7 (999) and `$030C` to 7FFF.
 - 15:$D2E9 tests あるふぉんす again in the saved name `$6BB7` (0:$819E, 3:$8DEF, 3:$8E3B, 10:$81BC).
-- 0:$8731: the list $8F46 (C4 DB CB F4 E3 ED) always, the list $8F4C (D3 F9 C1 CC F4 2F) only when a remainder of `$6B8F` is 0: `$6BA3` / `$6BA4` go to `$6BA5` / `$6BA6`.
+- 0:$8731: the list $8F46 (C4 DB CB F4 E3 ED) always, the list $8F4C (D3 F9 C1 CC F4 2F) only when a remainder of `$6B8F` is 0: `$6BA3` / `$6BA4` (your lottery number) go to `$6BA5` / `$6BA6` (the winning number). 0:$8E76 compares the two; if they are the same, $8EDA adds $1388 (5000) to `$6BC4`. The texts at 0:$AB57 are はずれだよーん, あなたのばんごう, とうせんばんごう and あたりー. The ticket is bought at 3:$8A61.
 - Letters: C0 = あ and then in the usual order to EA = ろ, EB わ, EC を, ED ん, BF small ぉ, EE small ゃ, F4 ゛, F9 ー, 2F empty.
 
 ### Seen in MesenCE
 
 The letters were written to `$0300` by hand after typing ああああああ. きんたろう: bonus 1, abilities 998. ああああああ typed: bonus 40. あるふぉんす: a normal bonus (109) and normal abilities on that screen.
+
+Seen in MesenCE (31 December 2026): あるふぉんす was written to `$0300` by hand. After the six teams were chosen, `$0306` and `$0310` were 03E7 (999) and `$030C` was 7FFF.

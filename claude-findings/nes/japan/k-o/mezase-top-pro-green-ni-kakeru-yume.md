@@ -20,7 +20,7 @@ A page with a drawing and the words "でばっぐ もーど" (debug mode) betwee
 
 In a round, press **Start** on the course map before a stroke: hole-in-one. Confirmed: tried in the emulator.
 
-**Select** alone is also checked on some screens and counts from 0 to 3. What this changes was not seen.
+On the course map after you have chosen a club, **Select** counts from 0 to 3 and shows a few small white figures on the map (for example 1A, 1A, F and 3), at another place for another count. They are for the programmers; what they mean was not found out.
 
 ### See the ending
 
@@ -28,7 +28,15 @@ In a round, press **Start** on the course map before a stroke: hole-in-one. Conf
 2. Controller 2: hold **A + B**.
 3. Switch the console on.
 
-The story of the champion plays at once. Confirmed: tried in the emulator. With Start, with Select, with both and with neither the game remembers a different number (1, 2, 3 or 0) and later chooses between three versions with it. The first pictures were the same each time; the difference was not seen.
+The story of the champion plays at once. Confirmed: tried in the emulator. The button that you add changes only the last photo, about 40 seconds after the start:
+
+| Added button | Person in the last photo |
+|---|---|
+| none | a girl with long hair and a skirt |
+| **Start** | a girl with glasses and a sun visor |
+| **Select** | a man with a cap |
+
+By the code, Start and Select together give the same photo as Select.
 
 ### Erase the saved game
 
@@ -53,3 +61,5 @@ Buttons: `$F5` pressed, `$F7` / `$F8` held on controllers 1 and 2. Bits: A=80 B=
 ### Seen in MesenCE
 
 Debug code: `$F7` = 78, `$F8` = C0 at $8C22, the page, `$718B` = 01 afterwards; Start on the first tee: "hole-in-one". Ending code with nothing, Start, Select and both: `$0578` = 00, 01, 02 and 03, the trophy and the text every time.
+
+Seen in MesenCE (31 December 2026): the last photo, about 2400 frames after the start of the ending, with `$0578` = 0, 1 and 2. In the debug mode Select counted `$F4`; the figures were seen at 1 and 2.

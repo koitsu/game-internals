@@ -10,21 +10,38 @@ Hyokkori Hyoutan-jima - Nazo no Kaizokusen (Japan).nes
 
 ### Sound test on the password screen
 
-On the password screen (あいことば) press **A**: the game plays a sound. The first two letters of the password that stands there decide which one. **B** stops it.
+1. On the password screen (あいことば) choose the number of the sound with the first two letters. These letters stand for digits:
 
-Not tried yet: this comes from reading the game's code.
+| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|---|
+| げ | ご | ざ | じ | ず | ぜ | ぞ | だ | ぢ | づ |
+
+2. Press **A on controller 2** to play it. **B on controller 2** stops it.
+
+Do not press A while あ stands in both places, as at the beginning: the game stops and the picture breaks, and only **Reset** helps.
+
+Confirmed: tried in the emulator with げご (1) and ごご (11), and the game also broke there with ああ. The sounds were not listened to, and which numbers are good was not checked.
 
 ### Passwords
 
-These four words are in the game; they start it at a later chapter: a blank and then うしはあかいよ, きんのねじはなし, らいおんがんばる, はらはらどきどき.
+Down and Up on controller 1 change the letter, Right goes to the next one, and A confirms.
 
-Not tried yet: this comes from reading the game's code. They are probably the ordinary passwords that the game gives you.
+| Password | Start |
+|---|---|
+| **ぼうしはあかいよ** | chapter 2 |
+| **きんのねじはなし** | chapter 3 |
+| **らいおんがんばる** | chapter 4 |
+| **はらはらどきどき** | chapter 5 |
+
+These are the ordinary passwords: the game shows each one at the start of its chapter.
+
+Confirmed: all four were tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $E0E5, RESET $FFD8, IRQ $C0C0.
 
-Status: **read in the code.** Nothing was run.
+Status: **read in the code; run in MesenCE.**
 
 Pad routine: the controllers are read at bank 7 $E73F. Buttons in `$26`, `$28`, `$05EA`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -33,3 +50,5 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 - Bank 7 $D585: A plays the sound (first letter and 0F) x 10 + second letter - 48, B stops it.
 - The four words are at $D63C, 8 letters each. They set `$81` to 16, 2D, 46 or 5E.
+
+Seen in MesenCE (30 December 2026): $27 is controller 2 (new), $28 controller 1. With A on controller 2 $D599 ran, with B $D59F; with A and B on controller 1 neither did. The letters げ to づ are the values $30 to $39. With ああ the number is $D0, far behind the table at $F74A, and the program does not come back. The four words were typed with the controller; the value $40 is the letter ぼ.

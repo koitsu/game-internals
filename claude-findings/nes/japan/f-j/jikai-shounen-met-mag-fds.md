@@ -16,14 +16,18 @@ You need two controllers.
 
 **Select + Down** on controller 1 gives up a stage. With A + B held on controller 2 that costs nothing.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed in the emulator by giving up the first stage: one life less without controller 2, none with it.
 
 ## Technical details
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code.** Nothing was run.
+Status: **read in the code; confirmed in MesenCE.**
 
 Buttons: `$F7`/`$F8` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 File 4 $B02E: `$F8` and $C0 = $C0 skips `dec $80` (lives). $B14B: Select + Down.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): Select + Down in stage 001. Without controller 2 `$80` went from 5 to 4 and the screen from x4 to x3; $B036 (`dec $80`) ran. With A + B held on controller 2 `$80` stayed 5, the screen stayed at x4, and $B036 did not run.

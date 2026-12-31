@@ -14,9 +14,16 @@ Little Magic (Japan).nes
 2. Keep holding them for about seven seconds, until the title picture appears. Then let go.
 
 The settings screen of the two-player mode is also used in story mode, where the cursor can only go to the battle mode and END. With this trick the cursor can go to every line in every mode: the kind of match, the money of both players and the sound.
-The first line also gets a fourth value that you cannot choose otherwise.
+The first line also gets a fourth value that you cannot choose otherwise: **CPU たい CPU**, the computer against itself.
 
-The emulator showed that the switch is set and that the cursor can reach the extra lines. To get to the screen quickly, the test opened it by changing memory, not by playing up to it. What the extra settings do in a story game was not tried.
+### Let the computer play against itself
+
+1. Do the trick above.
+2. Start a game and choose **対戦モード**, then a scenario.
+3. On the settings screen go up to the first line and press **A** until it says **CPU たい CPU**.
+4. Go to **END** and press **A**. Now both sides play without you.
+
+The emulator showed the switch, the fourth value (without the trick there are only three) and a game in which the computer also played for player 1. In that last test the fourth value was written into memory. What the extra settings do in story mode was not tried; there the test opened the screen by changing memory, not by playing up to it.
 
 ## Technical details
 
@@ -37,3 +44,7 @@ Buttons: `$2D`/`$2E` held, `$33`/`$34` new, `$32` new of the current player. Bit
 ### Seen in MesenCE
 
 `$0303` = 01 with the buttons held, 00 without. State 17 was forced by writing `$43`. With the switch the cursor went 7, 6, 5, 1, 0, 4, 3; without it only 7 and 3.
+
+Seen in MesenCE (31 December 2026): in 対戦モード the first line changes with A: 1P たい 2P (`$6D84` = 0), 1P たい CPU (1), CPU たい 2P (2) and, only with `$0303` = 1, CPU たい CPU (3). With `$6D84` = 3 written on the settings screen the first side bought units and ended its turn with no button pressed. With 1 the game waited for player 1 for more than 1500 frames.
+
+Bank 5 $B0EC puts bit 0 of `$6D84` in `$6D93` (player 2 is the computer) and bit 1 in `$6D92` (player 1 is the computer).

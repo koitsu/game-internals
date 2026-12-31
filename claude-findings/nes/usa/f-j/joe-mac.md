@@ -22,7 +22,7 @@ Partly confirmed: the name was not typed in the emulator, but with the same swit
 
 Type the name **DATABUNNY**. The game changes it to YO DUDES. In the next game you never run out of lives: each time that you lose a life, the game first sets the lives back to 4.
 
-Not tried yet: this comes from reading the game's code. An attempt to lose a life in the emulator did not work.
+Partly confirmed: the name was not typed in the emulator, but with the same switch set by hand the last life could be lost again and again, and the game went on.
 
 ### A name for the lazy
 
@@ -51,3 +51,5 @@ Buttons: `$03C4`, `$03C6`. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left
 ### Seen in MesenCE
 
 `$03CA` = 2 was written by hand in stage 1: Select went to stage 2 and then further.
+
+Seen in MesenCE (31 December 2026): with `$03CA` = 1 written by hand, losing a life with 1 left gave `$047E` = 3, twice in a row. Without it `$047E` went to 0 and the game went back to the title. `$0499` is the energy; it was set to 0 by hand to lose a life.

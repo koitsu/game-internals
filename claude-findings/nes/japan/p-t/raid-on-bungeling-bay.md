@@ -27,9 +27,11 @@ Confirmed: tried in the emulator.
 
 ### Make noise at the enemy
 
-With two players, a loud noise in the microphone of controller 2 lets the guns on the ground fire at once.
+With two players (2 PLAY), noise in the **microphone** of controller 2 helps the enemy. A small picture of a microphone appears at the top, and when the noise goes on, the guns on the ground fire all the time.
 
-Not tried yet: this comes from reading the game's code.
+There are no such guns in the first round; they come later.
+
+Confirmed in the emulator. The guns were put into the first round by hand.
 
 ## Technical details
 
@@ -45,3 +47,7 @@ Buttons: `$50`/`$51` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left
 - Microphone: $D03A reads bit 2 of $4016 and raises `$DF`; from $40 on $DC8A lets the guns fire.
 
 Seen in MesenCE: BY KIKU in both releases.
+
+- `$BE` is the lowest place in the list for these guns ($CA72, up to $6E). It is $6E at the start, so there is none; $D876 changes it later.
+
+Seen in MesenCE (31 December 2026): over an island with `$BE` = $60 written by hand. With noise `$DF` rose to 81, the part at $DCAE ran 60 times and shots were made 30 times ($DC39). Without noise neither ran in the same time.

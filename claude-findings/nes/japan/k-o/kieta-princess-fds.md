@@ -10,7 +10,7 @@ Kieta Princess (Japan).fds
 
 None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
 
-The game listens to the microphone somewhere. Where, and what it does, is still open.
+The game listens to the microphone at one place, in the second of its groups of scenes: for one second it waits for a noise. What happens in the scene there, and what a noise changes, is still open.
 
 ## Technical details
 
@@ -19,4 +19,4 @@ Status: **the unusual places were read in the code, the rest was only scanned au
 Pad routine: the controllers are read at file 0 $CF0C. Buttons in `$F5`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-File 5 $CEF1 waits up to 60 frames for noise in the microphone. Only a table at $CB16 points to it; at which place in the game it is used was not found out.
+File 5 $CEF1 waits up to 60 frames for noise in the microphone. It is number 2 in the table at $CB12, which the scene script uses: byte $6A, then the number (file 5 $B176 to $B17C, then $CB0F). `6A 02` is only once in the scripts, in file 13 at $8C46. File 13 is loaded together with files 12 and 14.

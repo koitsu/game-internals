@@ -14,7 +14,7 @@ Choose **あいことば** on the title screen and enter one of these words.
 
 **むてきさ** ("invincible"). The game starts at the first stage, and touching things does not hurt you.
 
-The word was tried in the emulator: the game started. That you are not hurt comes from reading the code.
+Confirmed: tried in the emulator.
 
 ### Play the small games
 
@@ -24,11 +24,13 @@ The word was tried in the emulator: the game started. That you are not hurt come
 
 Confirmed: tried in the emulator.
 
-### Three words that do nothing visible
+### Three words that send you back
 
-**としひこ**, **もとひろ** and **しんんん** are accepted too. In the emulator the first and the third went back to the title screen. What they are for is not known; the first two are first names.
+**としひこ**, **もとひろ** and **しんんん** are accepted too, but they only show またがんばって くだちゃい! ("do your best again!") and go back to the title screen. The first two are first names, perhaps of people who made the game.
 
-For all words: The letters were written into the memory by hand; the last step was done with the buttons.
+Confirmed: tried in the emulator.
+
+むてきさ was typed with the buttons. For the other words the letters were written into the memory by hand; the last step was done with the buttons.
 
 ## Technical details
 
@@ -44,3 +46,7 @@ Buttons: `$36` held, `$3C` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20
 - Most words are the normal ones that the game gives. The special ones: word 24 (25 30 10 1E) has $FF as the stage and sets `$011C` = 1; words 21-23 go to world 8, 9, 10; words 25-27 to world 11.
 - `$011C` is tested at bank 3 $AFAE and bank 5 $87EE before damage is counted (`$0110`), and at $E19D.
 - Letters: あ-お 00-04, な-の 05-09, る-を 0A-0E, か-こ 0F-13, は-ほ 14-18, ん 19, さ-そ 1E-22, ま-も 23-27, た-と 2D-31, や-り 32-36.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): むてきさ, then the same walk through the first stage twice. With the word the energy `$0110` stayed at 5. With `$011C` set back to 0 by hand it fell to 3. The words 25-27 set `$78` to 0B; it was 0 again after the title.

@@ -28,7 +28,7 @@ The names of the makers appear. Confirmed: tried in the emulator. (Again with th
 
 ### 64 times Left
 
-Under LEVEL SELECT press **Left 64 to 67 times**, then Start without holding Select. This needs no record. The game plays a sound and remembers the code; this part was seen in the emulator. From the code, some kinds of pipe should then come about four times as often. Which ones they are was not seen.
+Under LEVEL SELECT press **Left 64 to 67 times**, then Start without holding Select. This needs no record. The game plays a sound and remembers the code; this part was seen in the emulator. The straight upright pipe and the pieces from the same list then come every time instead of one time in four: in the emulator all 11 pieces of a game came from this list, and none of the first 9 without the code.
 
 ## Technical details
 
@@ -50,3 +50,5 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 ### Seen in MesenCE
 
 `$055D` and `$055E` were written at $A8C8, everything else was typed. SDT: `$056B`-`$056D` = 44 26 46, the sound test opened and the number changed. STF: `$0568`-`$056A` = 44 46 2A, `$0583` = 1D, the staff screen opened. 64 times Left: `$0583` = 40, `$0586` = 01.
+
+Seen in MesenCE (30 December 2026): 64 times Left: $85B5 ran 11 times and $85C4 (list $8667) 11 times. Without the code: 9 and 0 times. The list has only the values 20, 22 and 24; 20 is the most frequent. 71 presses did not set `$0586`.

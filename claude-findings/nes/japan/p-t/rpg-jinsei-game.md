@@ -26,7 +26,9 @@ A portrait appears, with a message that names the programmer and gives the date 
 
 Right 5 times, Left 3 times, Select twice, Up 3 times, then **A**. Then press **A** once more to go on.
 
-By the code, the meetings that start by chance while you walk around no longer happen. If you press any other button instead of the second A, the code is switched off again. The emulator showed that the switch is set and stays set; the effect while walking was not tried.
+The things that happen by chance while you walk around, for example catching a cold, no longer happen. If you press any other button instead of the second A, the code is switched off again.
+
+Confirmed: tried in the emulator with the same walk through the first town.
 
 ### Message test
 
@@ -67,3 +69,5 @@ Buttons: `$68` controller 1, `$69` controller 2. Bits: A=01 B=02 Select=04 Start
 ### Seen in MesenCE
 
 All five codes were typed on the title screen and gave the screens above. `$0793` = 01 after the third code and the second A.
+
+Seen in MesenCE (31 December 2026): the third code was typed and a new game was started. The routine $E99E was called 882 times while walking and never counted a step (`$0792` = 0). Without the code the same walk gave a meeting after 23 counted steps ("I feel cold... have I caught a cold?").
