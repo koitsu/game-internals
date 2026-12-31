@@ -8,17 +8,24 @@ Rokudenashi Blues (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+None that works.
+
+### Leftover: test buttons
+
+The program still has test buttons that use **Up** and controller 2, but one value in the cartridge switches them off.
 
 ## Technical details
 
 Mapper 16, 16x16K PRG, 32x8K CHR. NMI $CA00, RESET $C2D4, IRQ $CC1C.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 15 $C797. Buttons in `$22`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+`$22`/`$25` held on controllers 1 and 2, `$24`/`$27` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+The byte $FFF9 is $FF; all of these need a value below $80.
+
+- Bank 9 $B750 and $B788: in a fight Up held on controller 1 with A or B on controller 2 calls $C0E3 with $30 or $32; B on controller 2 alone goes to $B935.
+- Bank 8 $9D11 and bank 14 $9BB9: skip or change the first scenes.
+- The letters RB93 at `$036A` only show whether the machine was just switched on. The counter at bank 14 $9C19 (up to $7C) is the menu of the same test.

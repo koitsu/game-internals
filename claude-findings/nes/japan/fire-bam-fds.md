@@ -8,17 +8,21 @@ Fire Bam (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+None that a normal controller can do.
+
+### Leftover: test codes of the makers
+
+Two combinations are still checked, one for a test mode whose effect was not worked out, and one that by the code gives all items. A normal controller cannot do this, because it needs opposite directions pressed together.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
-Famicom Disk System image, 2 sides. No mapper.
+Status: **read in the code.** Nothing was run.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+`$1C` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-Pad routine: the controllers are read at file 0 $C4A1. Buttons in `$1C`, `$20`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+### Code (file 2)
 
-### Result: no secret button code found
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- $83A1: `$1C` = $FC (A + B + Select + Start + Up + Down) sets `$DF94` = 1. It is looked at in files 2, 12 and 13, for example at file 13 $8666, where a table is then not used.
+- $906A: `$1C` = $F3 (A + B + Select + Start + Left + Right) goes to $91E1: `$DFD1` = 0, `$DFCA` to `$DFCD` = $FF, `$DFAC` = 4.

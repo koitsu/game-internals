@@ -8,17 +8,43 @@ Over Horizon (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+All of these are done while the game starts: hold the buttons, press **Reset**, and keep holding for about a second.
+
+### Sound test
+
+Hold **Up + Select + Start** on controller 1 at Reset. When the title menu appears, a menu with BGM, S E, FADE OUT and EXIT takes its place, and you can listen to the music and the sounds. **Left** and **Right** change the number.
+
+Confirmed: tried in the emulator.
+
+### Strange pictures
+
+Hold **A + B** on controller 1 at Reset. The letters of the score screen change into a wavy script, and the first enemies look different (round heads instead of machines).
+
+Confirmed: tried in the emulator.
+
+### Skip to the next stage
+
+Hold **A + B + Right** on controller 2 at Reset. In the game, hold **A** on controller 2 and press **Select** on controller 1 to go straight to the next stage, as often as you like.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $C006, RESET $FFB0, IRQ $C003.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; all three tried in MesenCE.**
 
 Pad routine: the controllers are read at bank 7 $CE5C. Buttons in `$8A`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+The buttons are read once at boot, at bank 7 $D6A6. `$8A`/`$8D` = buttons held on controllers 1 and 2, `$89`/`$8C` = their direction as a number (table $CE72: 0 up, 2 right, 4 down, 6 left, FF none).
+
+- $D6AD `and #$C0; cmp #$C0` sets `$E1` = 1. At $D495 that adds $50 to the first four picture banks of a stage.
+- $D6B5 Select + Start with direction 0 sets `$6C9E` = $0D; bank 0 $B936 turns this into the sound menu (state $0E, `$E7` music 0 to 13, `$E8` sound 0 to 29).
+- $D6C4 A + B with direction 2 on controller 2 sets `$E1` = 2. $DA7C: Select on controller 1 together with A on controller 2 takes the next stage from the list at $DAAB.
+
+### Test notes
+
+`$E1` became 1 and 2, `$6C9E` became $0E. With the stage skip `$74` went from 00 to 0C and the next stage was shown. Select + Start without Up does nothing.

@@ -8,17 +8,35 @@ Super Chinese 2 - Dragon Kid (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Test mode: walk through walls, no harm
+
+Hold exactly **A + Select + Start + Right** and press **Reset**; keep holding for a second or two. Nothing is shown, but until the next Reset:
+
+- while you hold **Select** you walk through houses, trees and walls;
+- while you hold **Start**, by the code, the things that normally happen where you walk do not happen;
+- by the code you begin the action scenes with a protection against enemies; how long it lasts was not checked.
+
+Partly confirmed: in the emulator the mode was on, and with Select held the hero walked on where he otherwise stops. The other points come from the code only.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $ED6E, RESET $E307, IRQ $EC7C.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $F65E. Buttons in `$0130`, `$0131`, `$32`, `$33`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+`$28` held. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 5 $80AE, right after Reset: `$28` = $8D is stored in `$7C`. Nothing clears it but Reset.
+
+- $8A67: with `$7C` set, Select held makes the test for solid ground always pass.
+- $B50F: with `$7C` set, Start held skips the routine for the events of the map.
+- $9404: `$7C` is copied to `$04B4` and `$04BC`, taken for the protection of players 1 and 2.
+- $B5A4: with `$7C` set, one more way to leave is open.
+
+The American version (Little Ninja Brothers) has the same mode at slightly other addresses. Super Chinese 3 does not have it.
+
+### Test notes
+
+After Reset with the buttons `$7C` = 8D, also later in the game; without Right it was 0. Two runs with the same steps, Select held in both: with the mode the hero passed the houses and left the town.

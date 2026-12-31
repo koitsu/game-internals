@@ -8,17 +8,30 @@ Jajamaru Gekimaden - Maboroshi no Kinmajou (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Three hidden button codes on controller 2
+
+There is one hidden place where the game listens to controller 2. Enter one of these there, ten buttons without a mistake:
+
+| Code | What it does by the code |
+|---|---|
+| **Up, Down, Up, Down, B, Left, Right, Right, Left, A** | touching things there changes the music, through 28 pieces: a music test |
+| **Down, Down, Up, Up, Right, Left, A, Right, B, Left** | touching things there fills up the second gauge |
+| **A, Up, Up, Down, Right, B, Down, Left, Right, Left** | touching things there fills up the first gauge |
+
+A wrong button starts the list again. Which place on the map this is, was not found out.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 18, 8x16K PRG, 16x8K CHR. NMI $F6C0, RESET $FB71, IRQ $F6E9.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $F2BC. Buttons in `$86`, `$84`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+`$85` new on controller 2. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Bank 6 $A2CF, called from bank 7 $DF51, only with `$05A7` = 4 and `$0455` = $19: `$85` is compared with one of three lists; the first button (Up, Down or A) picks it. The lists are in 8K bank 6 at $9FD3, $9FBF and $9FC9 (pointers at $A330), the position is `$062F`, the result (1, 2 or 3) goes to `$0630`.
+- Bank 3 $A624: 1 = next number of `$BA`, 0 to $1B, played through $FAF4; 2 = $DECD, which counts `$0411` up to `$0410`; 3 = $DEB2, which counts `$040F` up to `$040E`.
+- Bank 3 $A83C to $A850: each code makes only its own things in that place react.

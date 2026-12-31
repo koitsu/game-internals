@@ -8,27 +8,30 @@ Stanley - The Search for Dr. Livingston (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw a few places where the game looks at several buttons together. On a short look they are ordinary controls (menus, movement, pause or leaving a screen). There may still be a secret that the script missed.
+### See the ending at once
 
-The game's text contains the words SECRET. They may belong to an ordinary menu; no button code that leads to them was found.
+1. Start a game and wait until you are in a level.
+2. Press **Select**. A box opens with the word NEW LEVEL and eight letters.
+3. Set the eight letters to **BCKPQRLC**. **Up / Down** changes a letter, **Left / Right** goes to the next one.
+4. Press **A**.
+
+The balloon rises, and you meet Dr. Livingston.
+
+Confirmed: tried in the emulator. The letters were written into the memory by hand; the last step was done with the buttons.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $C81A, RESET $FFA6, IRQ $C819.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $C774. Buttons in `$13`, `$15`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$13` held, `$15` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Select during play (bank 7 $C9AD) opens the password box (bank 1 $B2A7). The letters are `$04D1`-`$04D8`, values 0-15 = B C D F G H J K L M N P Q R S T.
+- A password that is not valid goes to bank 1 $B4CB. There it is compared with 00 01 07 0B 0C 0D 08 01 at $B4E7. If it is the same, the game jumps to $C929, the place where the balloon flight at the end also arrives ($D9F3).
 
-### Places with more than one button
+### Seen in MesenCE
 
-- bank 7 $DA4A: `lda B513,x; cmp 13; bne DA5D; lda #05; jsr C6B4; jsr B004; lda #01; sta D6`
-
-### Words in the program
-
-These words were found as text: SECRET. They can be part of an ordinary menu; no button code that leads to them was found.
+With the eight values in place, A showed the balloon and then the screen DOCTOR LIVINGSTON I PRESUME?

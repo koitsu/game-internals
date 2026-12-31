@@ -8,17 +8,19 @@ Family Composer (Japan) (Disk Writer).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Test of the Disk System
+
+Hold **Select + Start** and press **Reset**. Instead of the game a test page appears: "PRAM CRAM OK" and "PORT" with a row of digits. This is not a secret of this game but the test of the Disk System itself. The disk only holds a copy of the same program.
+
+Confirmed in the emulator: the page was seen.
 
 ## Technical details
 
-Famicom Disk System image, 2 sides. No mapper.
-
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
 Pad routine: the controllers are read at file 0 $E9F7, file 0 $EB35. Buttons in `$00`, `$01`, `$F5`, `$F6`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+File 1 is a copy of the system program of the Disk System; $EEBB there compares `$F7` with $30 and jumps to $F4CC. Nothing else in the game asks for two buttons together.

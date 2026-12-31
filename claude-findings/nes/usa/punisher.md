@@ -8,17 +8,53 @@ Punisher, The (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+All five codes are for **controller 2**. Enter them on the **SELECT MISSION** screen, before you choose a mission with controller 1. A sound plays after a right code. You can enter several, one after the other.
+
+### Double health
+
+**Left, Right, A, Right, B, Up, Up, A**. You start with twice the health. It can be entered up to 4 times.
+
+Confirmed: tried in the emulator.
+
+### 999 bullets
+
+**Right, A, B, B, B, A, Left, A**. You start with 999 bullets, not 250. It can be entered up to 2 times.
+
+Confirmed: tried in the emulator.
+
+### Second extra weapon
+
+**A, B, B, Up, Up, Left, Down, A**. You start with the second extra weapon and 25 shots for it. Up to 2 times.
+
+Confirmed: tried in the emulator.
+
+### First extra weapon with 999 shots
+
+**Up, A, A, A, A, Left, Left, Down**. You start with the first extra weapon and 999 shots for it. Up to 2 times.
+
+Confirmed: tried in the emulator.
+
+### Finish a level with Select
+
+**Down, B, A, B, Up, Down, Down, Right**. Then press **Select** during a level to finish it. Only once.
+
+The game accepted the code in the emulator. That Select finishes the level comes from reading the code only.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $E6E6, RESET $E54A, IRQ $E712.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $E83D. Buttons in `$93`, `$94`, `$02E9`, `$02EA`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$02F7` / `$02F8` held (controller 1 / 2), `$02FB` / `$02FC` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Bank 7 $FF16 (called from the mission screen, $D9B0) compares `$02FC`, the new buttons of controller 2, with five lists of 8 at $FF90. `$0132` counts the right presses, `$0131` is the list.
+- $FF63 allows list 0 four times, 1-3 twice and 4 once (`$0133`-`$0137`, limits at $FF83), and sets bits 01, 02, 04, 08, 10 of `$0130`.
+- 01: $E6D3 health `$0312` = $40, not $20. 02: bank 1 $9946 bullets `$0316`-`$0314` = 999. 08: $995A weapon `$0313` = 1, `$0319`-`$0317` = 999. 04: $997C weapon 2, `$031B`, `$031A` = 25.
+- 10: $C9CD and $E2D4 look at Select on either controller and set `$030C` = 1.
+
+### Seen in MesenCE
+
+Without a code: health $20, bullets 250, no weapon. With the codes the values were as above. For the fifth code only `$0130` = $10 was seen.

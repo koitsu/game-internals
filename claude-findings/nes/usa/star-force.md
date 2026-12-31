@@ -29,3 +29,7 @@ Bits: A 01, B 02, Select 04, Start 08, Up 10, Down 20, Left 40, Right 80.
 | $8B91 | Start | starts the game |
 | $8EE1, $8F46 | A, B | shoots, with auto-repeat while held |
 | $8EFB, $8F60 | D-pad | moves the ship |
+
+### Japanese version
+
+The Japanese version (`japan/star-force.md`) has an invincibility code for two controllers. This version does not contain its comparison ($DA with `cmp #`) anywhere in the program.

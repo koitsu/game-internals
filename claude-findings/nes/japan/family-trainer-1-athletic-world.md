@@ -14,25 +14,29 @@ Family Trainer 1 - Athletic World (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Start at any course
+
+1. On the title screen choose the second or third line (ビギナー or エキスパート). A screen for your name opens.
+2. As the name enter **はたなかまさこ!!!** (seven letters and three exclamation marks; they fill all ten places). **Select** takes a letter, **A** skips a place.
+3. Press **A** until you are at the year **19__**. Enter two digits: the first is the number of rounds that you have already done, the second (**0-4**) is the course where you start.
+4. Press **Start**.
+
+The game begins at that course. はたなかまさこ (Hatanaka Masako) looks like the name of a person who worked on the game.
+
+Confirmed: tried in the emulator. Tried with 32: the game began at the third course. In one test the name was entered with the buttons; in the test that started the game, the name and the year were written into the memory by hand.
+
+The American version, [Athletic World](../usa/athletic-world.md), does not have this check.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $FB43, RESET $F9C8, IRQ $FFF0.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 0 $802D. Buttons in `$0315`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$0314` held, `$0315` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Version: first release
-
-Mapper 3, 2x16K PRG, 4x8K CHR. NMI $FB43, RESET $F9C8, IRQ $FFF0.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Family Trainer 1 - Athletic World (Japan) (Rev 1).nes`.
+- When Start leaves the name screen, bank 0 $8AC7 calls $8BD8. It compares the name `$05EB`-`$05F4` with 29 1F 24 15 2E 1A 19 84 84 84 at $8BF7. The letters on the screen are in the table at $92DD; 84 is the exclamation mark.
+- If it is the same, the two digits of the year (`$05FD`, `$05FE`) go to `$B3` (rounds done) and `$032C` (course).
+- Rev 1 was read and run; the same bytes are in the other dump.

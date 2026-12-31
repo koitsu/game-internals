@@ -8,17 +8,37 @@ Hokuto no Ken (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Player 2 is turned around
+
+1. On the title screen hold **A + B + Down + Left** on controller 2.
+2. Make noise in the microphone of controller 2 until it was heard at least **10** times.
+3. Press **Start** on controller 1.
+
+In a game for two, the second player's directions are then turned around: up is down and left is right.
+
+Confirmed in the emulator: the game accepts the code. The turned directions come from the code.
+
+### Doors
+
+Stand at one of the hidden or open doors and hold **A + B + Up**. The hero goes in and comes out in another part of the stage. The four stages with doors (1, 2, 3 and 5) have 44 of them.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $8E03, RESET $8106, IRQ $8E53.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 0 $91F2. Buttons in `$02`, `$04`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+`$02` held on controller 1, `$03` on controller 2, `$04`/`$05` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Bank 0 $BDAA counts microphone pulses in `$E2` (`$07` & 4). $BE00: `$03` & $63 = $63 and `$E2` at least 10 copy it to `$0F`. With `$0F` set, $920D turns the directions of controller 2 around with the table at $91CE, and $91B5 lets player 2 play with these alone.
+- Doors: $9AC0 compares the place with a list of the stage (pointers at $9B0D; screen, X, room; 5, 10, 14 and 15 places) and sets bit 7 of `$4A`; $8BA1 then wants `$02` & $13 = $13.
+
+The American version (Fist of the North Star) has the same doors with A + B + Right, and the first code only as a dead leftover: the NES has no microphone, and the part that uses it is skipped.
+
+### Test notes
+
+With 11 noises `$E2` = 0B, and after Start `$0F` = 0B.

@@ -8,17 +8,21 @@ Kamen Rider Club (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Change the tint of the screen
+
+Hold **A** on controller 2 and press **Start** on controller 1. By the code the whole picture gets a red, a green or a blue tint, one after another, and at last none. It works in one scene of the game; which one was not found out.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 70, 8x16K PRG, 16x8K CHR. NMI $F0CE, RESET $EF0D, IRQ $F1A3.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $C5DB, bank 7 $C686. Buttons in `$32`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+`$32`/`$33` held on controllers 1 and 2, `$34` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Bank 0 $B0A0 (called from $A8E2): `$33` bit 0 with Start in `$34` steps `$39` and sets the three colour bits of $2001 through `$FF` ($B0DF).
+- The microphone (`$38`, bank 7 $C5DB) is a normal control: noise makes figures move on at bank 6 $82C5 and makes a wheel turn at bank 4 $95ED.

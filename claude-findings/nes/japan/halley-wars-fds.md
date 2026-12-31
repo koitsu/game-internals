@@ -8,17 +8,31 @@ Halley Wars (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+Both use controller 2 and the bomb.
+
+### No damage
+
+1. While flying, press **A** on controller 1 to drop a bomb.
+2. Hold exactly **A + B** on controller 2 until the screen stops shaking.
+
+The ship starts to blink and hits no longer hurt it. The same again switches it off.
+
+Not tried yet: this comes from reading the game's code.
+
+### Best weapons at once
+
+Do the same, but hold exactly **Up + Right** on controller 2 while the bomb explodes. The weapons go to their highest level.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
-Famicom Disk System image, 2 sides. No mapper.
+Status: **read in the code.** Nothing was run. MesenCE was tried four times, but the game always went back to the title before the flight began.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+`$10` held on controller 1, `$16` held on controller 2, `$14` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-Pad routine: the controllers are read at file 2 $D738, file 2 $D934. Buttons in `$14`, `$15`, `$10`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+### Code
 
-### Result: no secret button code found
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- File 15 $93C0 sets the counter of the shaking screen, `$0597`, to $10 when the bomb explodes, if `$AE` = 0.
+- When `$0597` reaches 0 (file 3 $CE4A) and `$AE` = 0, `$16` = $03 changes `$056E` over (item 9 at file 15 $8778 looks at the same variable), and `$16` = $90 puts 5 in `$0517`. At $872B this becomes `$0550` = 4 and `$0551` = 5.
+- File 4 $91FF: A + B on controller 2 when `$0579` becomes 2 skips one more step of a scene. What is seen then was not checked.

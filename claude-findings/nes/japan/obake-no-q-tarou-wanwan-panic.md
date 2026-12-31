@@ -8,17 +8,22 @@ Obake no Q Tarou - Wanwan Panic (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+None that a normal controller can do.
+
+### Leftover: endless lives
+
+With all four directions and A held on controller 1, together with a signal from the **expansion port** of the Famicom, the lives no longer go down. A normal controller cannot do this, because it needs opposite directions pressed together.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $82B7, RESET $8000, IRQ $8331.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $83B2, bank 0 $84AD. Buttons in `$F0`, `$F2`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+`$F2` held. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 0 $83AC (checked during play, `$02FF`): `$F2` = $F1 and bit 1 of $4016 (the expansion port, not the microphone) put 0 in `$06FF`; at $8202 the lives `$4F` are then left alone.

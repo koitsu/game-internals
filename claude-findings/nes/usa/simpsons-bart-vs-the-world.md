@@ -8,17 +8,29 @@ Simpsons, The - Bart vs. the World (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Hidden names
+
+The very first screen after switching on shows LICENSED BY NINTENDO and the copyright. Be quick; it begins to listen before the text is there:
+
+1. Hold **Select**.
+2. While holding it press **A, B, Up, Down, Left, Right, A, B**.
+
+The first two lines change to CHRISTINE and ROBERT, SCOTT, VICTOR. The screen now stays until you press exactly **A + B** together; then the usual screen comes back and the game goes on.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 4, 16x16K PRG, 16x8K CHR. NMI $D0D7, RESET $FFDB, IRQ $D153.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 15 $D49A. Buttons in `$0474`, `$F4`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+`$0474` held, `$0516` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 3 $AF69 to $AFEC: while Select is held in `$0474`, `$0516` is compared with the list at $AFF3, read from the end ($AFFA down to $AFF3: 80 40 08 04 02 01 80 40); `$075F` is the number of buttons left. A wrong button sets it to 8 again ($AFED). At 0 the text at $AFFB is shown. $AFA6: `$0474` = $C0 leaves.
+
+### Test notes
+
+The names appeared about 100 frames after the start. Beginning 120 frames after the start was too late.

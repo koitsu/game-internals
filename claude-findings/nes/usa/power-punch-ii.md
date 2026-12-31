@@ -8,17 +8,28 @@ Power Punch II (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Skip an opponent
+
+1. Go through the training (choose SKIP WORKOUT to be faster) until the Federation Computer shows the card of your next opponent (PREPARE FOR FIGHT AGAINST...).
+2. Hold **Select** and press **Start** to leave the card.
+
+The fight does not take place. The computer goes on with the next opponent.
+
+Confirmed: tried in the emulator. This is a help for the developers that is still switched on in the finished game.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 32x8K CHR. NMI $E0E0, RESET $E000, IRQ $E0EB.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $CDAF. Buttons in `$69`, `$67`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$69`, `$6C`. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- At power-on and Reset $E0D6 sets `$0441` = 2. After the opponent's card, bank 7 $E756, $E7A4, $E7F2 and $E848 test bit 1 of `$0441` and Select in `$69`. If both are set, the opponent `$02D1` goes up by 1 without the fight ($EA72).
+- Other bits of `$0441` do other things (01: Select in a fight, $C657; 04: $FB73; 08: $F55A). The only place that could change them, $CC3D, is never called.
+
+### Seen in MesenCE
+
+With Select held, `$02D1` went from 1 to 2 and the next card came. Without it the first fight began.

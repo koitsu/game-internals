@@ -8,17 +8,28 @@ Little Mermaid, The (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### No damage
+
+1. On the title screen hold exactly **A + B + Right** on controller 2.
+2. Press **Start** on controller 1.
+3. A menu appears: NORMAL and NO DAMAGE. Choose with **Left** and **Right**, and press **Start**.
+
+The menu and the choice are confirmed in the emulator. That hits really do nothing afterwards was not tested.
 
 ## Technical details
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C000, RESET $FEC0, IRQ $C000.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $C123. Buttons in `$14`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+`$14` new, `$17` held on controller 2. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 7 $F393: with Start new in `$14`, `$17` is compared with $C1; if it is equal, the menu at bank 6 $AC00 follows. The choice is in `$BB` (1 = NO DAMAGE).
+
+The American and the Japanese version have the same code at different addresses.
+
+### Test notes
+
+Seen in both versions: the menu, and `$BB` = 1 after choosing NO DAMAGE.

@@ -8,17 +8,29 @@ Wayne's World (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Skip levels
+
+1. During play press **Start** (pause).
+2. Press **A, B, A, Select**. A sound plays after each right button.
+3. Press **Start** again. The figures do not move now.
+4. Press **B** to go to the next level, as often as you like.
+5. Press **A** to play the level that you see.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $D7E3, RESET $FE47, IRQ $D93F.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $DAED. Buttons in `$0417`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$0417` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- The pause loop, bank 7 $F8E6, compares `$0417` with the list 80 40 80 20 at $F9A2 and counts in `$07DB`. After four `$07DA` = $FF.
+- With `$07DA` set, bank 0 $82F1 jumps to $8BC7 instead of the play: B loads the next of the six levels in the table at $8BF0 (`$07B7`), A clears `$07DA`.
+
+### Seen in MesenCE
+
+`$07DA` became $FF; each B showed another level (donuts, club, alley, studio). After A the level could be played.

@@ -8,17 +8,35 @@ Namida no Soukoban Special (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+These use **B + Up** held on controller 2, and nothing else on it.
+
+### Back to the stage played last
+
+On the screen where you choose the stage number, hold **B + Up** on controller 2. The game goes straight to the stage that was played last. It works only when there is one.
+
+Not tried yet: this comes from reading the game's code.
+
+### Repeat your moves
+
+In the puzzle mode, when the game asks after giving up whether you want to try again, hold **B + Up** on controller 2 instead of answering. By the code the stage starts again and the game plays the moves that it has recorded.
+
+Not tried yet: this comes from reading the game's code.
+
+### Hidden question about saving
+
+In the puzzle mode, on the pages with a choice of A and B after a stage, hold **B + Up** on controller 2. A page with a number of three digits and the choice A or B appears; A writes to the disk.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
-Famicom Disk System image, 2 sides. No mapper.
+Status: **read in the code.** Nothing was run. The game was only started in MesenCE; a saved player is needed to get further.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+`$F5`/`$F6` new, `$F7`/`$F8` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-Pad routine: the disk system BIOS reads the controllers. Buttons in `$F7`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+### Code (file SOKO.PRG)
 
-### Result: no secret button code found
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- $AE58 `lda $F8; cmp #$48` in the stage choice: takes the stage number from `$9100`, unless it is 0.
+- $B24F: sets the read pointer back to the start of the recorded moves ($A876) and `$8B` = 1; with `$8B` set the controller is ignored ($A5B9).
+- $AFB1, $B03D (only with `$34` = 1, the puzzle mode): go to $B08B, which shows `$A0` as three digits and asks A or B ($B30A); after A it writes with $B4F5.
+- $CD66: all four directions held on controller 2 before the title set `$D464` = 1, skip a wait and replace a piece of text. A normal controller cannot do that.

@@ -8,18 +8,34 @@ Little Ninja Brothers (USA).nes
 
 ## Secrets
 
-None found. The game's text contains SOUND TEST MODE, but it is a leftover: no part of the game that we found ever shows it.
+### Test mode: walk through walls
 
-This comes from reading the game's code; nothing was tried in the emulator.
+Hold exactly **A + Select + Start + Right** and press **Reset**; keep holding for a second or two. Nothing is shown, but until the next Reset:
+
+- while you hold **Select** you walk through houses, trees and walls;
+- while you hold **Start**, by the code, the things that normally happen where you walk do not happen;
+- by the code you begin the action scenes with a protection against enemies; how long it lasts was not checked.
+
+Partly confirmed: the emulator showed that this version accepts the buttons. Walking through walls was seen only in the Japanese version (Super Chinese 2), which has the same code.
+
+### Leftover: SOUND TEST MODE
+
+The game's text contains SOUND TEST MODE, but no part of the game that we found ever shows it.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $ED87, RESET $E307, IRQ $EC95.
 
-Status: **scanned automatically; the message SOUND TEST MODE was then traced by hand.** Nothing was run.
+Status: **scanned automatically; the message SOUND TEST MODE and the test mode were then read by hand.** Only the test mode was tried in MesenCE.
 
 Pad routine: the controllers are read at bank 7 $F665. Buttons in `$0130`, `$0131`, `$32`, `$33`.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+
+### Test mode
+
+Bank 5 $80AE, right after Reset: `$28` = $8D is stored in `$7C`. $8A48: Select held makes the test for solid ground always pass. $B4C9: Start held skips the routine for the events of the map. $93BD: `$7C` is copied to `$04B4` and `$04BC`. $B55E: one more way to leave is open. Super Chinese 2 has the same code ($80AE, $8A67, $B50F, $9404, $B5A4).
+
+Test: after Reset with the buttons `$7C` = 8D; without Right it was 0.
 
 ### The words SOUND TEST MODE
 
@@ -35,9 +51,9 @@ The text is at bank 1 $BEA2. It is message 2 of the table at bank 1 $BDAC (3 byt
 
 So the text is an unused leftover. A jump that is calculated in another way was not seen, but cannot be ruled out completely. No sound test routine was looked for behind it.
 
-### Result: no secret button code found
+### Automatic scan
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons, and missed the test mode above. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Words in the program
 

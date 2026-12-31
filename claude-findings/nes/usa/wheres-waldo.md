@@ -8,17 +8,31 @@ Where's Waldo (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Extra special thanks
+
+The first screen after switching on shows the copyright and the makers. While it is there:
+
+1. Hold exactly **A + B + Select + Up + Left**.
+2. Let go, then hold exactly **A + B + Start + Down + Right**.
+
+A second page appears: EXTRA SPECIAL THANKS TO THE FOLLOWING, with ten names and "AND OF COURSE CRICKET". It works on controller 1 or 2. You have only as long as the first page stays, a few seconds.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $E237, RESET $E000, IRQ $E468.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $E522. Buttons in `$0203`, `$0204`, `$06`, `$07`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+`$06` held on controller 1, `$07` on controller 2. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 1 $A06F waits for `$06` or `$07` = $57, $A086 for $AB; `$02` is the time left. The two texts are at $A10B and $A21E.
+
+At Reset `$06FC` to `$06FF` are compared with the letters RAND; this only decides whether the memory is cleared.
+
+### Test notes
+
+$57 was held for 30 frames at frame 100 and $AB after it; the second page appeared.

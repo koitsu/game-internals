@@ -8,21 +8,30 @@ Taito Chase H.Q. (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw a few places where the game looks at several buttons together. On a short look they are ordinary controls (menus, movement, pause or leaving a screen). There may still be a secret that the script missed.
+### Stage select
+
+1. On the title screen hold exactly **A + B + Start + Down**, then let go. The words PUSH START BUTTON go away, and a number with two digits stands where the score is.
+2. **A** changes the right digit (1 to 7), **B** the left digit (1 to 3).
+3. **Start** goes back to the title with these numbers. Press **Start** again to begin.
+
+Confirmed in the emulator: the numbers changed, and the game began with other radio messages and another car. Which numbers belong to which stage was not worked out.
+
+### Leftover: sound test
+
+A second code, exactly **A + B + Start**, belongs to a sound test, but it is switched off in this version.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $C713, RESET $FFE0, IRQ $C7EC.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $C869, bank 7 $DFC9. Buttons in `$20`, `$22`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+`$20` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 6 $A000, called from the title: `$20` is compared with the list at $A02C (D4, D0). $D4 goes to $A02E, where `$3F` and `$40` are chosen; $D0 goes to $A09E, the sound test with names from $9A90. The byte $EBDE says if both are looked at; it is 0, so only $D4 counts. `$40` becomes the stage number `$1D` at bank 7 $E3D5.
 
-### Places with more than one button
+### Test notes
 
-- bank 6 $A00B: `lda 20; cmp A02C,x; beq A018; inx; dey; bne A00D; tya; rts`
+With A twice and with B twice the digits changed on the screen; the radio then showed channels 162 and 138 instead of 143.

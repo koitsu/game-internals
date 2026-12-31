@@ -14,25 +14,16 @@ Hunt for Red October, The (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+None found. A script searched the game's code for unusual button checks, and the places that it found were read. The rest of the code was not read, so there may still be a secret. Nothing was tried in the emulator.
+
+The program still holds a screen to choose one of the seven missions, but no code leads to it.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $EB91, RESET $EAFF, IRQ $EDF7.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **the unusual button checks that the script found were read in the code; no secret found.** Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $DF86. Buttons in `$47`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$47`. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Version: first release
-
-Mapper 4, 8x16K PRG, 16x8K CHR. NMI $EB8C, RESET $EAFF, IRQ $EDF2.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Hunt for Red October, The (USA) (Rev 1).nes`.
+Bank 4 $A0D5 is a screen where A chooses one of the seven missions (1 Dock, 2 Ice, 3 First Battle, 4 Trench, 5 Crystal, 6 Tropic, 7 Sabotage) and Start begins. Nothing reaches it: the only jump, `bne $A0D5` at $A0C2, comes right after `bne $A0AE` with the same condition.

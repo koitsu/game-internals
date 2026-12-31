@@ -8,17 +8,24 @@ Titanic Mystery - Ao no Senritsu (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Test mode
+
+Hold exactly **A + B + Select + Start** on controller 1 and exactly **A + B** on controller 2 while a new game begins. By the code a number is then shown (probably that of the place where you are), and a few checks are skipped.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
-Famicom Disk System image, 2 sides. No mapper.
+Status: **read in the code.** Nothing was run.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+`$11` new, `$12`/`$13` held on controllers 1 and 2. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-Pad routine: the controllers are read at file 0 $A075, file 1 $62B8. Buttons in `$11`, `$13`, `$14`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+### Code (file 8)
 
-### Result: no secret button code found
+$77C4: `$12` = $F0 and `$13` = $C0 set bit 7 of `$10`.
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- $903E: with it `$0602` is written as a decimal number.
+- $748B: the check for `$0601` = 5 is skipped.
+- $8A02: jumps past the check of `$06E9`,x and `$A2`,x.
+
+What the player sees was not checked.

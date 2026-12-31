@@ -8,17 +8,21 @@ Namco Classic II (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Play the hole again
+
+When the golfer stands at the ball, before you swing, press **A + B + Select** at the same moment. The hole starts again from the first shot, and the shots that you already made do not count.
+
+Confirmed: tried in the emulator. Tried in the practice game (れんしゅう): shot 2 became shot 1. The other kinds of game have the same check, but there is a condition that can switch it off; what it stands for was not found out.
 
 ## Technical details
 
 Mapper 19, 16x16K PRG, 32x8K CHR. NMI $FCFC, RESET $F4A3, IRQ $FFA4.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 3 $8C90, bank 15 $E2A0. Buttons in `$16`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$16` held, `$17` the ones before. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- Bank 15 $E464: when Select is new, `$83` is 0, bit 0 of `$3C` is 1 and `$45` is 0, the game compares `$16` with 07 (A + B + Select). If it is the same, `$3C` = $CB.
+- $F808 sees $CB and jumps to $F619, the start of a hole.

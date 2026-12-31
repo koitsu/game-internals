@@ -8,17 +8,16 @@ Kakefu-kun no Jump Tengoku - Speed Jigoku (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+None found. A script searched the game's code for unusual button checks, and the places that it found were read. The rest of the code was not read, so there may still be a secret. Nothing was tried in the emulator.
+
+The program still holds a stage select screen with 22 places, but no code that leads to it was found.
 
 ## Technical details
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C154, RESET $C000, IRQ $C154.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **the unusual button checks that the script found were read in the code; no secret found.** Nothing was run.
 
-Pad routine: the controllers are read at bank 2 $89C4, bank 3 $849D. Buttons in `$052F`, `$C9`, `$C7`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$C9` new, `$C7` held. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 2 $9F00 is a complete screen that chooses one of 22 places (`$0F`: A + 1, B - 1, Start ends; tables at $9FA0 and $9FCC). No jump to it was found. The bytes read are the same in Kid Kool and Kakefu-kun.

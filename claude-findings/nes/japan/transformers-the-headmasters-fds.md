@@ -8,17 +8,19 @@ Transformers - The Headmasters (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### A name with better values
+
+Enter **N.GOTOH** as the name on the screen NAME ENTRY. The game then gives the five characters of that player other start values.
+
+What the values mean is not known. Not tried yet: this comes from reading the game's code. N. Gotoh is probably somebody who made the game.
 
 ## Technical details
 
-Famicom Disk System image, 2 sides. No mapper.
+Status: **read in the code.** Nothing was run. In MesenCE the name screen was reached, but no letters could be entered.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Buttons: `$C7` held, `$C8` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-Pad routine: the disk system BIOS reads the controllers. Buttons in `$F8`, `$F5`, `$F6`, `$F7`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+### Code
 
-### Result: no secret button code found
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- File 32 $D77D compares the eight letters of the name (`$0700` + place) with 18 26 11 19 1E 19 12 0A at $D79E (space = 0A, A = 0B, ...). If they are the same, it copies the next 20 bytes (five times 01 10 04 04) behind the name.
+- A normal new name gets the 20 bytes at $DC06 ($D886).

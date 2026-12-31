@@ -8,22 +8,22 @@ Bakushou!! Jinsei Gekijou (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw a few places where the game looks at several buttons together. On a short look they are ordinary controls (menus, movement, pause or leaving a screen). There may still be a secret that the script missed.
+### Shout into the microphone
+
+One of the events of the game listens to the microphone of controller 2. While its picture moves, make a noise, for example blow. The event then ends differently, and in the next scene you begin at another place.
+
+Not tried yet: this comes from reading the game's code. Which event it is was not found out.
 
 ## Technical details
 
 Mapper 33, 16x16K PRG, 16x8K CHR. NMI $C613, RESET $C000, IRQ $C000.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code.** Nothing was run.
 
-Pad routine: the controllers are read at bank 15 $C512. Buttons in `$3C`, `$00`, `$3A`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Buttons: `$3A` held, `$3C` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Places with more than one button
-
-- bank 4 $BDAB: `ldx 00; ora B6; cmp B2BE,x; jsr BEBB; cmp 2000,y; and (08,x)`
-- bank 15 $ECD0: `lda 00; cmp ECEE,x; lda 01; sbc ECEF,x; pla; bcc ECBE; bcs ECE4; iny`
+- $C545 reads the microphone (bit 2 of $4016) into `$8F` in every frame.
+- Scene 3, bank 14 $803B: during the animation `$8061` looks at `$8F`. With noise the result `$54` = 1, without 2. The next scene, $8073, tests `$54`: with 1 the list of visited places is cleared and the cursor starts at a fixed place.
+- Scenes are started by codes $60-$7F in the texts ($D1FD).

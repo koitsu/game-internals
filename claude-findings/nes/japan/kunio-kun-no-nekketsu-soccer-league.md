@@ -8,17 +8,30 @@ Kunio-kun no Nekketsu Soccer League (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Super shots for the whole team
+
+1. Play a match in the league (ねっけつりーぐ).
+2. Press **Start** (pause).
+3. Press **A, A, A, B, A, A, A, B, A, A, A, A, A, A, A**.
+4. The box with the time shows **ひっさつOK** ("super shot OK"). Press **Start** to go on.
+
+All six players of your team now have all the special skills, also the super shots.
+
+Confirmed: tried in the emulator. The text and the changed values were seen; the shots themselves were not tried.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $FFF1, RESET $FFF4, IRQ $FFF7.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $EE12. Buttons in `$08`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Buttons: `$08` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- In the pause, bank 7 $CB5F compares `$08` with the 15 bytes at $CBC7 and counts in `$06FD`. It works only when bit 7 of `$57` is set (the league).
+- When complete it writes $FF to the skill bytes of the six players: `$04F1`, `$04F3`, `$04F5`, `$04F7`, `$04F9`, `$04FB`. Bank 3 ($8546, $8581, $8DAC, $926B) tests single bits of them.
+
+### Seen in MesenCE
+
+First match against Korea: before the code the bytes were $40, $04, $20 ..., afterwards $FF.

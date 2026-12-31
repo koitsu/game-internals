@@ -8,17 +8,29 @@ Star Force (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Invincible
+
+1. On the title screen hold **A + B + Up + Right** on controller 2.
+2. On controller 1 hold **A + B + Up + Left**, and press **Start** as well.
+
+The enemies can no longer destroy your ship, for the whole game.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 0, 1x16K PRG, 1x8K CHR. NMI $C012, RESET $C000, IRQ $FFF9.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 0 $C572. Buttons in `$0D`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+`$0D`/`$0E` held on controllers 1 and 2. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 0 $C708: `$0E` at least $C9 and `$0D` = $DA when Start is pressed add one to `$CF`. At $DE93, where the ship was hit, a `$CF` that is not 0 skips `inc $A9`.
+
+The American Star Force has no such comparison anywhere in its program.
+
+### Test notes
+
+`$CF` = 1. A ship that nobody steered was still flying after 1000 frames, when the same ship without the code had been destroyed.

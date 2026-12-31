@@ -12,6 +12,8 @@ No secret button code that works was found. The parts of the game's code that ch
 
 The game notices if **A + B + Select** are held when the title screen ends, but in this version nothing happens. It was a shortcut of the developers, and its other half was removed.
 
+The Japanese version, [Magical Kid's Doropie](../japan/magical-kids-doropie.md), has four working codes on the title screen, among them a stage select. Their button lists are not in this version.
+
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $E11B, RESET $E100, IRQ $E180.

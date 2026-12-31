@@ -8,17 +8,24 @@ Flying Warriors (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Skip the opening
+
+While the stars and the names of the makers are shown before the title, hold exactly **A + Select**. The title appears at once. Start alone does not do this.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $F4CD, RESET $F436, IRQ $F462.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $FBFD. Buttons in `$0130`, `$0134`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+`$28` held, `$2A` new. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 2 $B28C: `$28` = $05 while `$80` is 1 to $0B puts $0C in `$80` (the step of the opening).
+
+### Test notes
+
+`$80` went from 02 to 0D and the title was shown; without the buttons, and with Start and A, it stayed 02.

@@ -77,3 +77,7 @@ The second is the classic Konami code, so here it does nothing.
 | bank 6 $833C-$8386 | D-pad, A | choice of turtle |
 | bank 10 $BC82 | Select, Up, Down, A, Start | continue or end |
 | bank 3 $AE37 onward | D-pad, A, B | moving and fighting |
+
+### Japanese version
+
+The Japanese version (`japan/teenage-mutant-ninja-turtles-2-the-manhattan-project.md`) has three other codes on the title and does not accept the one of this version.

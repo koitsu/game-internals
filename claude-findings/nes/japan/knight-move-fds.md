@@ -14,25 +14,19 @@ Knight Move (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Clear the best scores
+
+On the screen where you enter your name after a high score, put the cursor on the second choice at the end, hold **A + B** and press **Start**. By the code all names and scores in the list go back to nothing.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
-Famicom Disk System image, 1 side. No mapper.
-
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code.** Nothing was run. In MesenCE the first round was started, but no high score was made.
 
 Pad routine: the disk system BIOS reads the controllers. Buttons in `$F5`, `$F7`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Version: first release
-
-Famicom Disk System image, 1 side. No mapper.
-
-Scanned in the same way. Buttons in `$F5`. The addresses can be different from the first ROM.
-
-The addresses above the version sections are those of `Knight Move (Japan) (Rev 1) (Disk Writer).fds`.
+Files 1 and 3, $8D57: with `$7A` = 1 and `$F7` & $C0 = $C0, $8E6A clears $0700 to $07BF and puts blanks in the names; $B006 follows. `$7A` is changed with Left and Right at $8EDD.

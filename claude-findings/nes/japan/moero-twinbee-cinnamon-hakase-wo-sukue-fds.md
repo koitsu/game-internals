@@ -14,25 +14,25 @@ Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Come back after GAME OVER with three players
+
+1. Play the game for **3 players**. One player has lost the last ship, the two others are still flying.
+2. The word for the end of the game stands on the screen for about 4 seconds. The player who is out holds these buttons until it goes away:
+   - player 1: **A + B + Up**
+   - player 2: **A + B + Left**
+   - player 3: **A + B + Right**
+
+The player comes back with 2 ships and a score of 0.
+
+On the disk this comes from reading the code only. The [cartridge](moero-twinbee-cinnamon-hakase-o-sukue.md) has the same code, and there it worked in the emulator.
 
 ## Technical details
 
-Famicom Disk System image, 2 sides. No mapper.
+Status: **read in the code.** The disk was run in MesenCE only up to the story; the trick was not reached.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Buttons: `$F1` held, `$F5` new, one byte for each player. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-Pad routine: the controllers are read at file 0 $75CC. Buttons in `$F5`, `$07`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+### Code
 
-### Result: no secret button code found
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Version: first release
-
-Famicom Disk System image, 2 sides. No mapper.
-
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan) (Rev 1).fds`.
+- File 5 $86BB: `$56`,x counts 255 frames. Then, when at least two players have ships (`$64`), the held buttons `$F1`,x are compared with C8 C2 C1 at $86E4.
+- If they are the same, the player's state `$3B`,x = 0 and $73D0 sets the ships `$38`,x = 2 and clears the score. If not, the state becomes 6: out.

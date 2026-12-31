@@ -32,6 +32,7 @@ The 100 American games with the most complex, obscure or strange secrets. Each g
 - **[The Jungle Book (U)](usa/jungle-book.md)**: Play the sounds 40, 30, 20, 19, 18, 17, 16 and 15 in the sound test. A cheat menu opens.
 - **[The Ren & Stimpy Show - Buckeroo$! (U)](usa/ren-stimpy-show-buckeroo.md)**: Press Up once, Right once, Down 9 times and Left 6 times in about four seconds, in any order, for a hidden screen. Not confirmed: we did not get the exact number of presses in time.
 - **[The Simpsons - Bart vs. the Space Mutants (U)](usa/simpsons-bart-vs-the-space-mutants.md)**: Jump at one exact place in the shopping mall and press Up, B, Down before you land. A hat falls down, and Bart carries the sound test as an item.
+- **[The Simpsons - Bart vs. the World (U)](usa/simpsons-bart-vs-the-world.md)**: Before you can even read the first page, hold Select and press eight buttons. The page changes and shows four first names.
 - **[The Simpsons - Bartman Meets Radioactive Man (U)](usa/simpsons-bartman-meets-radioactive-man.md)**: Hold Select through the first pages at power-on, have exactly 6 special shots left, and run left at full speed on the first screen. The name CHRISTINE flies past.
 - **[Vegas Dream (U)](usa/vegas-dream.md)**: A 13-button code on the casino screen turns the four games into test screens: Keno becomes a sound test, the slot machine shows the faces of the people.
 - **[Wacky Races (U)](usa/wacky-races.md)**: Two codes: one drops you in a cave right in front of a boss, and one, entered in the pause, lets you jump a second time in the air.
@@ -49,7 +50,6 @@ The 100 American games with the most complex, obscure or strange secrets. Each g
 - **[Dragon Spirit - The New Legend (U)](usa/dragon-spirit-the-new-legend.md)**: The stage select is hidden inside the hidden sound test. Another secret gives 20 lives, if you hold A + B on controller 2 after the opening stage, whether you won it or not.
 - **[Dusty Diamond's All-Star Softball (U)](usa/dusty-diamonds-all-star-softball.md)**: During the home run show, a code on controller 2 shows seven cave people with Japanese names, probably the makers. Another code frees the camera. The picture was opened by hand only.
 - **[Golgo 13 - Top Secret Episode (U)](usa/golgo-13-top-secret-episode.md)**: Wait for the picture of Golgo 13's eyes in the opening, then hold seven buttons on two controllers and press Start. You can choose the act.
-- **[Ironsword - Wizards & Warriors II (U)](usa/ironsword-wizards-and-warriors-ii.md)**: Hold Up on both controllers at the start for 255 lives. Hold Up + Select + B instead, and the skull in the shop's bonus game always falls in the same order, so you can bet on it.
 - **[Jaws (U)](usa/jaws.md)**: Buttons held on controller 2 at Reset switch on a test mode. In the pause you can then call Jaws, or take away all its strength.
 - **[Kabuki - Quantum Fighter (U)](usa/kabuki-quantum-fighter.md)**: Press A 8 times, B 4 times and Right 16 times on controller 2, all exactly. You get a level select, and controller 2 can finish a level.
 - **[Legacy of the Wizard (U)](usa/legacy-of-the-wizard.md)**: Hold all eight buttons at once on two controllers, then use the wings or the armor with no magic left. The next three times you run out of life, it is filled up again.
@@ -58,6 +58,7 @@ The 100 American games with the most complex, obscure or strange secrets. Each g
 - **[Might and Magic - Secret of the Inner Sanctum (U)](usa/might-and-magic-secret-of-the-inner-sanctum.md)**: Hold A + B + Down on controller 2 at Reset, let go of Down only, and press four directions on the black screen. **This destroys the saved game.**
 - **[Othello (U)](usa/othello.md)**: Hold five buttons on two controllers while you leave the last menu. The board is empty, and you can build your own position.
 - **[Rampage (U)](usa/rampage.md)**: Press B + Select on controller 1 and B on controller 2 in the very same moment. A screen SECRET COMMAND, DAY SELECT comes later; until then nothing tells you that it worked.
+- **[Rampart (U)](usa/rampart.md)**: In the pause, hold three buttons on controller 1 and tap Select on controller 2. Six taps end the phase, ten taps and Up win the whole battlefield.
 - **[Renegade (U)](usa/renegade.md)**: Hold one direction on controller 2 and press six directions on controller 1. Three different sets lead to three different places. You have only one attempt.
 - **[Ring King (U)](usa/ring-king.md)**: Ten buttons, spread over both controllers, on the screen where you hand out points. Your boxer never gets tired, but the game no longer gives you a real password.
 - **[River City Ransom (U)](usa/river-city-ransom.md)**: In the pause, hold Select + Right on controller 1 and Left on controller 2. Hidden portraits of the heroes appear with their Japanese names.
@@ -88,7 +89,6 @@ The 100 American games with the most complex, obscure or strange secrets. Each g
 - **[Krusty's Fun House (U)](usa/krustys-fun-house.md)**: The password FLAVE fills up your items. The game even types it for you, if you hold four buttons on two controllers at Reset. Not tried yet.
 - **[Low G Man - The Low Gravity Man (U)](usa/low-g-man-the-low-gravity-man.md)**: Words of four letters: shot gives all weapons, lobb 9 lives, song the sound test, and kid, say and yes with a heart show three different endings.
 - **[Magic of Scheherazade, The (U)](usa/magic-of-scheherazade-the.md)**: Enter the wrong password W5 four times in a row. The game gives in and says that it will let you start in that world. Tried only up to that message.
-- **[Metroid (U)](usa/metroid.md)**: NARPAS SWORD0 gives you endless energy, all items and all beams.
 - **[Platoon (U) (PRG1)](usa/platoon.md)**: Three names in the high score list do something: KOMADA opens a music test, SUZUKIKUN and HIROKUN show the ending.
 - **[Star Trek - The Next Generation (U)](usa/star-trek-the-next-generation.md)**: The password OVERRIDE lets you refuse a mission from Picard until you like one. WHOOSH opens a sound test for controller 2.
 - **[The Black Bass (U)](usa/black-bass.md)**: A player with the name HBMAX sees hidden numbers for the line and the fish, and throws with full power.
@@ -119,6 +119,6 @@ The 100 American games with the most complex, obscure or strange secrets. Each g
 - **[Galaxy 5000 - Racing in the 51st Century (U)](usa/galaxy-5000-racing-in-the-51st-century.md)**: A short code on the title opens DR DAVES CHEAT SCREEN, where you choose the planet, the race and the car.
 - **[KlashBall (U)](usa/klashball.md)**: Hold only Right on controller 2 for about 25 seconds after switching on. A drawn face presents the MAKINOTA SHOW, a small music player.
 - **[Megaman II (U)](usa/megaman-ii.md)**: Hold A while a boss is presented. The stars in the background turn into little flapping birds.
+- **[Power Punch II (U)](usa/power-punch-ii.md)**: The makers forgot to switch off their test mode. Hold Select while you leave the card of your next opponent, and the fight does not take place.
 - **[Raid on Bungeling Bay (U)](usa/raid-on-bungeling-bay.md)**: The buttons for the hidden credit of the Japanese version still work here, but the text is missing. The screen turns grey and the game hangs until Reset.
 - **[Swamp Thing (U)](usa/swamp-thing.md)**: Hold A + Select + Left or Right in the pause, and the name ALISON or BRITTANY appears. Nothing else happens.
-- **[Sword Master (U)](usa/sword-master.md)**: Hold Up + Select at the start, and you play a castle with other enemies that the ordinary game never shows.

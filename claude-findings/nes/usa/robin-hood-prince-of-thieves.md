@@ -14,25 +14,26 @@ Robin Hood - Prince of Thieves (USA).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Hidden version page
+
+Hold exactly **A + B + Select + Start + Up** and press **Reset**. Instead of the title a page appears: "Version: Wed Aug 07/91 AM". Press **A** to go on.
+
+Partly confirmed: the page was seen in the emulator, but only after putting the button value into memory by hand; holding the buttons there gave a slightly different value. On a console you may need a few tries.
 
 ## Technical details
 
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $C02F, RESET $BFB0, IRQ $FFDB.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 10 $81E9, bank 15 $E9E7. Buttons in `$07A1`, `$10`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+`$10` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 14 $82A2 reads the controller once at Reset and compares it with $F8.
 
-### Version: first release
+Bank 14 $AE8F: A + Start in a menu goes to entry $95 through $AD68. What it does was not checked.
 
-Mapper 1, 16x16K PRG, no CHR ROM. NMI $C02F, RESET $BFB0, IRQ $FFDB.
+### Test notes
 
-The scan gives the same result as for the first ROM.
-
-The addresses above the version sections are those of `Robin Hood - Prince of Thieves (USA) (Rev 1).nes`.
+The buttons held through Reset gave $7C instead of $F8; why was not found out. With `$10` = $F8 set by hand at $82A2 the page appeared.

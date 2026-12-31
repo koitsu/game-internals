@@ -8,17 +8,33 @@ Golf '92, The (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+Both are done by holding buttons on controller 1 while pressing **Reset**. Keep holding for about a second.
+
+### The game plays by itself
+
+Hold exactly **A + B + Select + Up + Right**. By the code the game then makes the strokes on its own.
+
+### Skip ahead with Select
+
+Hold exactly **A + B + Select + Down + Left**. By the code **Select** then ends what is going on during the round and goes on with the next part.
+
+Partly confirmed: in the emulator both codes were accepted. What they do comes from the code only.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C05C, RESET $FFD0, IRQ $C0A5.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 7 $D577. Buttons in `$30`, `$82`, `$08`, `$09`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+`$08` new, `$0A` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 7 $C04B, once at Reset: `$0A` = $E9 sets `$2A`, $E6 sets `$29`.
+
+- `$2A`: $D76C sets `$B6` = 1; $DEC6 presses A every 64 frames (`$0A` and `$08` = $80) and takes the power from the table at $D703; $D8BD shortens a wait.
+- `$29`: $DF1D, with Select new and `$1F` not $C2, leaves the running part ($DF39), or the one with `$1F` = $A8 through $F94C.
+
+### Test notes
+
+`$2A` = 1 and `$29` = 1 after Reset with the buttons.

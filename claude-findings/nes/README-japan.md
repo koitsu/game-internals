@@ -7,7 +7,6 @@ The 100 Japanese games with the most complex, obscure or strange secrets. Each g
 
 ## Controllers
 
-- **[After Burner (J)](japan/after-burner.md)**: To continue, press B 7 times, A 7 times and Up 7 times on the title picture, in about 15 seconds.
 - **[Akumajou Special - Boku Dracula Kun (J)](japan/akumajou-special-boku-dracula-kun.md)**: The Konami code works, but only to laugh at you: the screen turns black and says "Too bad. There's nothing here!" Only Reset gets you out.
 - **[Battle Stadium - Senbatsu Pro Yakyuu (J)](japan/battle-stadium-senbatsu-pro-yakyuu.md)**: Choose "good night" in the menu. The game says goodbye and asks you to switch off. Don't: an 11-button code on this screen opens the DEBUG MENU.
 - **[Challenger (J)](japan/challenger.md)**: In one scene, press a button exactly on certain notes of the music, four times, and enemies can no longer hurt you there. Not tried yet.
@@ -15,13 +14,11 @@ The 100 Japanese games with the most complex, obscure or strange secrets. Each g
 - **[Daikaijuu Deburas (J)](japan/daikaijuu-deburas.md)**: Three codes of up to 17 direction presses, for the map select and the sound test. They work only after you have finished the game, and only while the first page of the opening story is being written.
 - **[Derby Stallion - Zenkoku Ban (J)](japan/derby-stallion-zenkoku-ban.md)**: Quit the game, press Select on the goodbye picture and enter eight buttons in the menu that comes. You are rich, but the game notes that you have already seen the ending.
 - **[Dragon Quest II - Akuryou no Kamigami (J)](japan/dragon-quest-ii.md)**: Press A, Select and Start together on the last step of the name screen and keep them held. You can now also name your two companions, which the game normally does itself.
-- **[Famista '91 (J)](japan/famista-91.md)**: Press B 9 times and A once on the title screen, in any order, within ten seconds. A test menu opens.
 - **[Final Fantasy II (J)](japan/final-fantasy-ii.md)**: Press B about 31 times while the airship is moving, and it flies twice as fast from then on. If you stand still and press too often, you must go on to 63.
 - **[Final Fantasy III (J)](japan/final-fantasy-iii.md)**: Hold Select + Start + Up + Left while you switch the console on, then let go of Select only. The text BY:NASIR appears. It does not work with Reset.
 - **[Fire Emblem - Ankoku Ryuu to Hikari no Tsurugi (J)](japan/fire-emblem-ankoku-ryuu-to-hikari-no-tsurugi.md)**: After saving, stop playing. When the game waits for you to switch off, press six buttons: a sound test opens, and Start and Select on it lead to a row of fights and the text of the ending. Tried with that screen started by hand.
 - **[Goonies, The (J)](japan/goonies-the.md)**: Invisible bonus objects appear only if you touch the right spot with the right buttons held. The buttons are different in each stage, and change again when you have finished the game. Only the first spot was tried.
 - **[Hi no Tori - Houou Hen - Gaou no Bouken (J)](japan/hi-no-tori-gaou-no-bouken.md)**: 90 lives, if your score is exactly 0023450, the clock shows exactly 100, you stand at one exact place, and you hold A + B + Up + Right, all in the same moment. Tried only with the score, time and place set by hand.
-- **[Highway Star (J)](japan/highway-star.md)**: Wait for the demo and press B while it drives. The number of presses chooses the course, and 60 or more show the ending.
 - **[Hototogisu (J)](japan/hototogisu.md)**: The Konami code, entered in the four seconds of the last page of the trailer, does one thing only: it plays the trailer again.
 - **[Idol Hotline - Nakayama Miho no Tokimeki High School (J) (disk)](japan/idol-hotline-nakayama-miho-no-tokimeki-high-school-fds.md)**: Press Select 164 times on the title screen, and Nakayama Miho introduces the people who are not named in the ending. Not tried yet.
 - **[Jesus - Kyoufu no Bio Monster (J)](japan/jesus-kyoufu-no-bio-monster.md)**: Hold Up + Left while the password page opens, and it speaks like a priest. It asks for your kaimyou, the name that a Buddhist gets after death.
@@ -33,12 +30,13 @@ The 100 Japanese games with the most complex, obscure or strange secrets. Each g
 - **[Minelvaton Saga - Ragon no Fukkatsu (J)](japan/minelvaton-saga-ragon-no-fukkatsu.md)**: A 10-button code on the title turns Start into a switch: you walk about twice as fast, and by the code no new enemies appear.
 - **[President no Sentaku (J)](japan/president-no-sentaku.md)**: The game counts your presses of A and B on the title menu. 2 and 2 open the sound test, 3 and 3 show the makers, 13 and 4 start the last chapter, and other numbers bring extra events.
 - **[Puzslot (J)](japan/puzslot.md)**: Press B five times and A three times, then start with Up held. The picture pages are gone, and at the end a warrior in blue armour says farewell.
+- **[SD Sengoku Bushou Retsuden (J)](japan/sd-sengoku-bushou-retsuden.md)**: The codes on the title are not lists of buttons but sums, so dozens of different sequences open the same secret. One shows the ending.
 - **[Shanghai (J)](japan/shanghai.md)**: A secret inside a secret: open the makers' list with four buttons, then hold five others. The screen says KING FISHERS TOURING CLUB BY DON GAVACYO LUCKY.
 - **[Summer Carnival '92 - Recca (J)](japan/summer-carnival-92-recca.md)**: Press Up, A, B, Select and Start in the same moment on SCORE ATTACK. A hidden game, ZANKI ATTACK, begins with 49 ships in reserve.
 - **[Super Xevious - Gump no Nazo (J)](japan/super-xevious-gump-no-nazo.md)**: Pause in the first seven seconds, before you have scored a single point, and press six buttons. Only then does the game show that it has passwords.
 - **[Takahashi Meijin no Bouken Shima IV (J)](japan/takahashi-meijin-no-bouken-shima-iv.md)**: In the pushing match on the ice, roll the D-pad Down, Down + Left, Left and press B, and you throw the penguin over your shoulder into the water.
+- **[Teenage Mutant Ninja Turtles 2 - The Manhattan Project (J)](japan/teenage-mutant-ninja-turtles-2-the-manhattan-project.md)**: The Konami code gives you nothing but a page that thanks you for buying the game. The code backwards opens the stage select.
 - **[Tenchi o Kurau II - Shokatsu Koumei Den (J)](japan/tenchi-o-kurau-ii-shokatsu-koumei-den.md)**: An enemy strikes your whole party with lightning. Come back with Koumei and press the eight directions of the counterspell in four seconds: he seems to die, and that is the plan. It is a riddle of the story, not a cheat.
-- **[Wagyan Land (J)](japan/wagyan-land.md)**: Three codes on the title: more enemies in every stage, a secret screen to practice the boss games, and a cave where the enemies and objects of the game fly past.
 - **[Wanpaku Kokkun no Gourmet World (J)](japan/wanpaku-kokkun-no-gourmet-world.md)**: Pause on your last life, when the time is exactly 50 and the hundreds digit of your score is even. Then hold A + B for one more life.
 
 ## Multiple controllers
@@ -48,16 +46,18 @@ The 100 Japanese games with the most complex, obscure or strange secrets. Each g
 - **[Battle City (J)](japan/battle-city.md)**: Open and leave the construction screen 7 times. Then hold Down and press A 8 times on controller 2, and hold Right and press B 12 times. The programmer confesses that they love Noriko.
 - **[Binary Land (J)](japan/binary-land.md)**: Hold A + B on both controllers at power-on or Reset. The couple is now called KIKU and MEGU, and the title says LOVE STORY.
 - **[Bomber King (J)](japan/bomber-king.md)**: Have exactly 62 bombs and full energy, wait for the end of the music, kill the right enemy, face down, and hold Up + Left on controller 2. Nothing is ever used up. Tried only with the conditions set by hand.
-- **[Columbus - Ougon no Yoake (J)](japan/columbus-ougon-no-yoake.md)**: Choose a line in the first menu while B + Up is held on controller 2 and B + Select on controller 1. From then on, Start wins every fight.
 - **[Dig Dug II (J) (disk)](japan/dig-dug-ii-fds.md)**: Lives never run out, if the game ends in round 15 while player 1 has exactly 200 points, with A held on one controller and B on the other. Tried only with the points and the round set by hand.
 - **[Doraemon (J)](japan/doraemon.md)**: Hold six buttons on controller 1 and four on controller 2 before the third world. Controller 2 then takes you through the map, one screen at a time.
 - **[Dragon Scroll - Yomigaerishi Maryuu (J)](japan/dragon-scroll.md)**: A farewell letter, hidden three steps deep. Finish the game, hold A + B + Up on controller 2 while a small figure walks through the empty picture, then press A 3, B 9, A 6 and B 9 times and add Select. Nobu says goodbye to Mako.
 - **[Druaga no Tou (J)](japan/druaga-no-tou.md)**: A code of 16 directions, with other buttons held on both controllers at the last press, turns controller 2 into a treasure editor. The screen never shows that it worked.
 - **[Exciting Boxing (J)](japan/exciting-boxing.md)**: You have won all fights and read the ending. Hold A + Up on controller 2 and press a button: an eighth opponent comes, and the card says ALL UNKNOWN. Not tried yet.
+- **[Hanjuku Hero (J)](japan/hanjuku-hero.md)**: A finger exercise on controller 2: hold and let go of A and B in turn, nine steps, and slide to a direction. Each direction opens another hidden mode.
 - **[Hokkaidou Rensa Satsujin - Okhotsk ni Kiyu (J)](japan/hokkaidou-rensa-satsujin.md)**: Hold B on controller 2 while you bet 5 chips at blackjack. Shun says that 5 is the most, but he takes 15.
 - **[Kagerou Densetsu (J)](japan/kagerou-densetsu.md)**: Hold A + Up on controller 2 when you change the person on the map, and choose a dead fighter. He lives again, and the other two give a quarter of their energy for it.
 - **[Lagrange Point (J)](japan/lagrange-point.md)**: Hold two buttons on each controller while you get certain things, and the game uses another list of who can use what. Not tried yet.
+- **[Magical Kid's Doropie (J)](japan/magical-kids-doropie.md)**: Two codes on controller 2, and the button that starts the game on controller 1 decides what you get: a stage select, invincibility, a red hood, or a red-haired woman in place of the witch.
 - **[Meikyuu-jima (J)](japan/meikyuu-jima.md)**: Hold A on controller 2 while the title is built up. In three rooms of the game a hole now opens after 20 seconds, and it leads to a hidden field of vegetables.
+- **[Moero TwinBee - Cinnamon Hakase o Sukue! (J)](japan/moero-twinbee-cinnamon-hakase-o-sukue.md)**: In a game for three, a player who has lost the last ship can come back: hold A + B and a direction, another one for each player, until GAME OVER goes away.
 - **[Nuts & Milk (J)](japan/nuts-milk.md)**: Hold six buttons on two controllers in the pause and tap Start. The game signs itself: VERSION 1 1984 05 29 BY KIKU.
 - **[Pachio-kun 3 (J)](japan/pachio-kun-3.md)**: Hold A on both controllers at power-on and three buttons on the next screen for the makers' mode. You win any machine at once, or jump to the last task.
 - **[Saiyuuki World 2 - Tenjoukai no Majin (J)](japan/saiyuuki-world-2-tenjoukai-no-majin.md)**: 20 buttons on controller 2 in the status screen give all six weapons. By the code, the same 20 buttons a second time lead to the last stage. Not tried in this version.
@@ -66,6 +66,7 @@ The 100 Japanese games with the most complex, obscure or strange secrets. Each g
 - **[Takeda Shingen 2 (J)](japan/takeda-shingen-2.md)**: Ask for soldiers, answer NO with A + Down held on controller 2, change to B + Start + Up on controller 1 and enter the number of a province. Its values become the highest. Not tried yet.
 - **[The Magic Candle (J)](japan/magic-candle.md)**: Hold ten buttons on two controllers at power-on; a friend helps. After this sound test, controller 2 chooses the chapter and gives 1,000 gold for each press.
 - **[Touhou Kenbun Roku (J)](japan/touhou-kenbun-roku.md)**: Hold B on controller 2 at Reset, and there is no game: only a plain and a palace, where day turns into night again and again. B + Up on controller 2 makes the game black and white.
+- **[Volguard II (J)](japan/volguard-ii.md)**: Be the best player of level 2 under the name NUKENIN?, then hold six buttons on two controllers in the pause. The ship takes no more damage.
 - **[Zanac (J) (disk)](japan/zanac-fds.md)**: After the ending, a small star flies around the screen. Hold A + B on both controllers and it writes one more line: SEE YOU AGAIN, IN GUARDIC.
 
 ## Famicom microphone
@@ -74,8 +75,8 @@ The 100 Japanese games with the most complex, obscure or strange secrets. Each g
 - **[Aspic - Majaou no Noroi (J) (disk)](japan/aspic-majaou-no-noroi-fds.md)**: Hold A + B + Select + Start just before the game asks you to turn the disk, then make a noise. The game loads the ending.
 - **[Dragon Ball 3 - Gokuu Den (J)](japan/dragon-ball-3-gokuu-den.md)**: The ending shows the characters one by one. A at the 6th and the 17th picture starts a fight. At the 11th, hold A or B on controller 2 and blow into the microphone for another picture. Not tried yet.
 - **[Hikari Shinwa - Parutena no Kagami (disk)](japan/hikari-shinwa-parutena-no-kagami-fds.md)**: Haggle by voice: hold A on controller 2 in a shop and talk to the shopkeeper. The prices go down if you are strong enough, and up if not.
+- **[Hokuto no Ken (J)](japan/hokuto-no-ken.md)**: Hold four buttons on controller 2 and make ten noises on the title. By the code the directions of player 2 are then turned around.
 - **[Nekketsu Koukou Dodgeball-bu (J)](japan/nekketsu-koukou-dodgeball-bu.md)**: The players in the menus hear you. One looks at you, another falls down. It has no use at all. Not tried in this version.
-- **[Raid on Bungeling Bay (J)](japan/raid-on-bungeling-bay.md)**: With two players, a loud noise makes the guns on the ground fire at once; this was not tried yet. Three buttons in the demo add the line BY KIKU to the title.
 - **[Star Soldier (J)](japan/star-soldier.md)**: For the harder second round, press Select 4 times, then hold five buttons on two controllers, make a noise and press Start within a second.
 - **[Takeshi no Chousenjou (J)](japan/takeshi-no-chousenjou.md)**: The treasure map is a blank piece of paper. Put it in water, touch nothing for 5 minutes, then shout; or leave it in the sun for an hour. Or skip the whole game with 30,720 punches on the title screen.
 - **[Tashiro Masashi no Princess ga Ippai (J)](japan/tashiro-masashi-no-princess-ga-ippai.md)**: Hold A + B on controller 2 and make a noise. The game cheers you on and fills your energy, once per game.
@@ -114,7 +115,6 @@ The 100 Japanese games with the most complex, obscure or strange secrets. Each g
 - **[Gegege no Kitarou - Youkai Dai Makyou (J)](japan/gegege-no-kitarou-youkai-dai-makyou.md)**: Endless lives: six Resets, each with other buttons held. The third needs Up and Down together, which only a modified or worn-out controller can do. The buttons stand for the letters of BANDAI, and nothing tells you that it worked.
 - **[Mashou (J)](japan/mashou.md)**: The makers' test screens are still there: hold A + B and a letter on the Family BASIC keyboard while you press Reset. Not tried yet.
 - **[Pachio-kun 2 (J)](japan/pachio-kun-2.md)**: The makers' buttons were never switched off, but all of them need Up and Down together. One puts another customer at a machine, one opens a special machine.
-- **[Predator (J)](japan/predator.md)**: Up + Down + A held together skip a "big mode" stage. You need a worn or modified controller.
 
 ## Other
 

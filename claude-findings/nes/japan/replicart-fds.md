@@ -8,17 +8,28 @@ Replicart (Japan).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+### Test mode
+
+Hold exactly **A + B + Select + Start** while a game begins. By the code these then work during the game:
+
+- **Select + Right**: probably finish this stage;
+- **Select + Left**: switch something on and off (what was not found out);
+- **Select + Down**: probably switch a protection of the player on and off.
+
+Not tried yet: this comes from reading the game's code.
 
 ## Technical details
 
-Famicom Disk System image, 2 sides. No mapper.
+Status: **read in the code.** Nothing was run.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+`$56` held, `$59` the buttons of the game. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-Pad routine: the controllers are read at file 7 $6590. Buttons in `$F8`, `$F5`, `$56`, `$F6`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+### Code (file 11)
 
-### Result: no secret button code found
+$6208: `$56` = $F0 is stored in `$EF`. $6D90, only with `$EF` set:
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+- `$59` = $24 changes `$4E` over; while it is 1, `$4D` is set to 1 again and again;
+- `$59` = $22 changes `$7F` over and calls $970E;
+- `$59` = $21 sets `$4C` = $F0, or `$40` = $0D when `$40` is $0C.
+
+That `$4D` protects the player and `$4C` ends the stage is concluded from the code only.

@@ -8,21 +8,15 @@ Galaxian (Japan) (Disk Writer).fds
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw only ordinary controls. There may still be a secret that it missed.
+None found. A script searched the game's code for unusual button checks, and the places that it found were read. The rest of the code was not read, so there may still be a secret.
+
+The hidden music of the first cartridge version is still on the disk, but the makers switched it off. This was tried in the emulator.
 
 ## Technical details
 
-Famicom Disk System image, 1 side. No mapper.
+Status: **the unusual button checks that the script found were read in the code; no secret found; the Reset trick was tried in MesenCE.**
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Buttons: `$EF` controller 1, `$F1` controller 2. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-Pad routine: the controllers are read at file 0 $029A, file 0 $0521. Buttons in `$EF`, `$4C`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Reset
-
-The cartridge version has a hidden mode for 45 or 10 Resets ([galaxian.md](galaxian.md)). This disk has the same two tests (`$0115` = 45 and = 10, file offsets $25C6 and $1CAE). Whether they can be reached on the Disk System was not checked.
+The hidden music of the first cartridge version (45 times Reset, see [Galaxian](galaxian.md)) is still in the program of the disk: `$0115` counts the Resets, and file 2 $7E56-$7E94 tests for $2D and A + B on controller 2.
+But the interrupt jumps over it ($7E53: `jmp $7E9A`), as in Rev 1 of the cartridge. In MesenCE the counter was seen counting; at 45 with A + B held the normal title screen came.

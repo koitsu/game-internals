@@ -8,21 +8,44 @@ Hanjuku Hero (Japan).nes
 
 ## Secrets
 
-None found, but the game was only checked by a script; nobody read its code in depth and nothing was tried in the emulator. The script saw a few places where the game looks at several buttons together. On a short look they are ordinary controls (menus, movement, pause or leaving a screen). There may still be a secret that the script missed.
+### Four hidden modes on controller 2
+
+On the title screen (NEW, CONTINUE) use controller 2. Two buttons are held and let go in turn:
+
+1. Hold **A**. 2. Press **B** too. 3. Let go of B. 4. Press **B** again. 5. Let go of **A** (B stays down). 6. Press **A** again. 7. Let go of B. 8. Press **B** again. 9. Let go of **A**.
+10. Now B alone is down. Let go of it and press **one direction** in the same moment.
+
+The direction chooses the mode:
+
+| Direction | Mode |
+|---|---|
+| **Right** | sound test: Up and Down on controller 2 change the music, Left and Right the sounds |
+| **Left** | in the game, noise in the **microphone** deals out something by chance to the twelve kings, by the look of it their castles |
+| **Down** | time runs six times as fast, and after the last month the calendar begins again instead of ending the game |
+| **Up** | you can look into the castles of your enemies |
+
+You can enter the code again for another mode; the same direction again switches it off.
+
+Partly confirmed: in the emulator the code was accepted with Right, Down and Up, and the sound test worked. What Left, Down and Up do comes from the code only.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, no CHR ROM. NMI $FE74, RESET $C05D, IRQ $FEFB.
 
-Status: **scanned automatically, not read in depth.** Nothing was run.
+Status: **read in the code; tried in MesenCE.**
 
-Pad routine: the controllers are read at bank 1 $8104, bank 6 $A991. Buttons in `$42`, `$43`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+`$42`/`$43` new on controllers 1 and 2, `$44`/`$45` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Code
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 7 $D4ED, on the title: `$45` is compared with the list at $D578, 00 80 C0 80 C0 40 C0 80 C0 40; staying in the same state is allowed. After the last one the next value, moved up by four bits, changes `$C5` over: Right = $10, Left = $20, Down = $40, Up = $80.
 
-### Places with more than one button
+- $10: $D529, music `$C6` to `$E0`, sounds `$C7` to `$E1`.
+- $20: bank 6 $A985, a change of the microphone bit while Down on controller 2 is not held calls $A8CB: twelve kings get castles by chance ($D0F1), `$C5` becomes $E0 (modes Left, Down and Up all on) and the program goes on at $CA8D.
+- $40: bank 7 $FD0E, the clock `$9B` is set to 1 instead of 6; bank 6 $A115 changes the number of units handled at once.
+- $20 or $40: $FD26, the month `$BA` goes from 12 back to 1.
+- $80: bank 6 $8E7F, the page opens also for castles from number $0C on.
 
-- bank 6 $989C: `lda 42; cmp #04; bne 98C2; jsr 9964; ldx 0222; inc 0222; lda 0222; cmp 0221`
+### Test notes
+
+With 6 frames for each step `$C5` became 10, 40 and 80. With Right, Down twice gave `$C6` = 2 and `$E0` = 10. The list was not looked at any more after the title.
