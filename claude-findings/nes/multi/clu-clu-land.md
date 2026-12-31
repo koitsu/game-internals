@@ -18,4 +18,4 @@ Status: **the button checks were read in the code; no secret found.** Nothing wa
 
 Buttons: `$44`/`$45` held, `$46`/`$47` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-All uses are ordinary. The code for 9 lives of the [disk version](../japan/clu-clu-land-fds.md) is not in the cartridge.
+All uses are ordinary. The code for 9 lives of the [disk version](../japan/a-e/clu-clu-land-fds.md) is not in the cartridge.

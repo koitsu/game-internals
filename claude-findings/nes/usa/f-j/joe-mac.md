@@ -1,0 +1,53 @@
+# Joe & Mac (U)
+
+Joe & Mac (USA).nes
+
+- MD5: 90540561cb17aaf84957b80fce075581
+- SHA1: cfdfb8398e79162453a790150dc36c211b94b805
+- SHA256: 851a79ac18458d60b85f8ed1027558875fa2cc22a2b3656959cfce73cf366b1e
+
+## Secrets
+
+All three are names for the high-score list. You can type a name after a game with a high score. A name has 10 characters.
+
+### Next stage with Select
+
+Type the name **BUNNYEAST**. The game changes it to EXCELLENT. In the next game **Select** takes you to the next stage.
+
+Lives work as in "Lives that never run out" too.
+
+Partly confirmed: the name was not typed in the emulator, but with the same switch set by hand Select went to the next stage, several times.
+
+### Lives that never run out
+
+Type the name **DATABUNNY**. The game changes it to YO DUDES. In the next game you never run out of lives: each time that you lose a life, the game first sets the lives back to 4.
+
+Not tried yet: this comes from reading the game's code. An attempt to lose a life in the emulator did not work.
+
+### A name for the lazy
+
+Leave the name empty. The game writes LAZY JOE or LAZY MAC.
+
+Not tried yet: this comes from reading the game's code.
+
+Both cheats stay until the game starts anew from the beginning (switch off or Reset).
+
+## Technical details
+
+Mapper 4, 8x16K PRG, 16x8K CHR. NMI $FD5D, RESET $FFD6, IRQ $F649.
+
+Status: **read in the code; tried in MesenCE.**
+
+Buttons: `$03C4`, `$03C6`. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01. Pad routine: bank 5 $89DE; A and B change places at $86EC.
+
+### Code
+
+- The name is typed in bank 3 (from $BB8C on it is checked); the 10 characters are at `$058C`. The words are at bank 3 $BE57 ($9E57 when it runs): LAZY JOE, LAZY MAC, DATABUNNY, YO DUDES, BUNNYEAST, EXCELLENT.
+- DATABUNNY sets `$03CA` = 1, BUNNYEAST sets it to 2.
+- Bank 4 $8074: when `$03CA` is not 0, `$047E` (lives) = 4 before 1 is taken off.
+- Bank 7 $F37E: when `$03CA` = 2 and Select (`$03C6` and 20) is pressed, the stage ends.
+- Bank 4 $A00D clears `$03CA`.
+
+### Seen in MesenCE
+
+`$03CA` = 2 was written by hand in stage 1: Select went to stage 2 and then further.
