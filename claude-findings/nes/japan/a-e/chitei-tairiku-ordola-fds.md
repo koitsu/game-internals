@@ -15,13 +15,13 @@ Chitei Tairiku Ordola (Japan).fds
 3. With these three held, press **Start** to end the pause. From now on enemies and shots do not kill you.
 4. The same again switches it off.
 
-Confirmed: tried in the emulator.
+Confirmed: tried in the emulator, except switching it off, which is from the code.
 
 ## Technical details
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the disk system BIOS reads the controllers. Buttons in `$F5`, `$F8`, `$F6`, `$F7`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.

@@ -28,7 +28,7 @@ Confirmed: tried in the emulator.
 
 Mapper 0, 1x16K PRG, 1x8K CHR. NMI $C02E, RESET $C000, IRQ $C0AA.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 0 $C0DD. Buttons in `$1C`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -49,4 +49,6 @@ To test: power-on with Start + Select (`$00` = 1), let a wing be hit: `$75` and 
 
 Seen in MesenCE (26 December 2026): Start + Select at power-on, then 5,100 frames of scene 1 without touching the controller: `$75` and `$76` stayed 0 and the plane was still flying. Without the switch the same flight ended with GAME OVER (`$75` = 2, `$76` = 1).
 
-Seen in MesenCE (26 December 2026): scene 1, A held for 5 seconds. Without the switch a shot leaves every 8 frames until three are in the air (`$62` = 7). With A + B at power-on (`$00` = 2) `$62` starts at $14, and there was never more than one shot in the air. All four buttons together were not tried.
+Seen in MesenCE (26 December 2026): scene 1, A held for 5 seconds. Without the switch a shot leaves every 8 frames until three are in the air (`$62` = 7). With A + B at power-on (`$00` = 2) `$62` starts at $14, and there was never more than one shot in the air. All four buttons together: see below.
+
+Seen in MesenCE (31 December 2026): all four buttons at power-on: `$00` = 3. With A held `$62` started at $14, and after 4,000 frames of scene 1 `$75` and `$76` were still 0. The other button tests are title, pause, steering, A and B.

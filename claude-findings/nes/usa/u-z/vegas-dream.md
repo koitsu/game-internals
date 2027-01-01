@@ -28,9 +28,9 @@ Confirmed: tried in the emulator. The Japanese version, [Viva! Las Vegas](../../
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C401, RESET $FF00, IRQ $C4B4.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $C537. Buttons in `$02`.
+Pad routine: the controllers are read at bank 7 $C537. `$9B` = held buttons of both controllers together, `$9C` = new.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Result: no secret button code found
@@ -50,3 +50,5 @@ Bank 7 $C1C0-$C201 writes the first 13 presses (all buttons except Start) to `$0
 To test: watch `$C8` = $0D, then `$4F`.
 
 Seen in MesenCE (26 December 2026): The code does not belong to the title screen, as this file said before, but to the casino screen GAME SELECT (`$4F` = 3; bank 7 $C134 is its start). For the test that screen was opened by writing 3 to `$4F`; the code and the choices were then typed with the controller. `$C8` = $0D, and `$4F` became $0B (SOUND TEST), $0A (FACE TEST), 8 (slot machine), 7 (swimming pool) and $0C (MESSAGE). The list at $C1F5 is 08 04 01 02 08 04 01 02 80 40 80 40 40, so Right comes before Left; this file had them the wrong way round.
+
+Read again on 31 December 2026: the other places with `$9B` and `$9C` are the menus, the names and the four games, each for one button. The words EPIC/SONY RECORDS at bank 7 $CD69 are only the mark that shows if the saved games are still good. Reset looks at no buttons.

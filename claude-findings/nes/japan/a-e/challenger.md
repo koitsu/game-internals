@@ -18,15 +18,15 @@ This works in scene 1, on the train (STOP THE EXPRESS!).
 
 You need four presses on the right notes with no wrong one between them. A wrong press sets the count back to nothing. Four very fast presses during one long note work too.
 
-The word BONUS! appears next to you and you get 10000 points. From the code, enemies that touch you are then destroyed until the scene ends.
+The word BONUS! appears next to you and you get 10000 points. Enemies that touch you are then destroyed (100 points each) and you live on, until the scene ends.
 
-Partly confirmed: the presses, BONUS! and the points were seen in the emulator, but the hero was protected by hand until then. No enemy touched him afterwards, so that part was not seen.
+Confirmed in two parts in the emulator. The presses, BONUS! and the points were seen with a hero who was protected by hand until then. That an enemy no longer hurts you was seen in a second test, with the switch of the bonus set by hand. That it lasts until the end of the scene comes from reading the code.
 
 ## Technical details
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $8004, RESET $8000, IRQ $8003.
 
-Status: **from code; the bonus was run in MesenCE with help.**
+Status: **read in the code; confirmed in MesenCE, with help.**
 
 Buttons: `$10` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
@@ -42,3 +42,5 @@ The hero was kept alive by changing $8E0B from `clc` to `sec` in the emulator's 
 - Two presses at `$C3` = $4C in two phrases: `$C0` = 1, BONUS!, score 10000. Four presses, one every 8 frames, in one long note: also `$C0` = 1. One every 12 frames is too slow.
 - A press between the notes set `$7D` back to 0.
 - After the bonus the hero lived for 2700 frames more without protection, but $8E06 (enemy destroyed) never ran.
+
+Seen in MesenCE (31 December 2026): `$C0` = 1 set by hand, no protection, the hero stood still: an enemy touched him, $8DFC and $8E06 ran, the score rose by 100 and he lived on. With `$C0` = 0 $8E0B ran and he died.

@@ -29,14 +29,14 @@ Confirmed: tried in the emulator.
 
 Famicom Disk System image, 1 side. No mapper.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
 Pad routine: the disk system BIOS reads the controllers. Buttons in `$F5`, `$F7`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Continue
 
-On the Game Over screen hold **A + B on controller 1 and on controller 2**: you go on instead of starting again. The Zanac cartridge write-up has the other secrets of the game; they were not compared one by one with this disk.
+This section was wrong: A + B on both controllers belongs to the ending (see the next section).
 
 ### Read again: A + B on both controllers belongs to the ending
 
@@ -53,3 +53,7 @@ Seen in MesenCE (26 December 2026): `$77` was set to 5 by hand on the title. Sel
 Seen in MesenCE (26 December 2026): the ending was started by hand (JMP $80D8 written to $CE6F, then a new game) and the wait was cut short by setting `$6E` to 0. A + B on both controllers: `$6F` from $FE to $FD and the line SEE YOU AGAIN,IN GUARDIC. appeared; without the buttons it did not.
 
 Compared with the American cartridge: the button test and the text are the same there ($E5EA, text $E749). Only the wait differs: the counter starts at $28 here ($80FA, 40 x 256 frames, about 170 seconds) and at 12 on the cartridge (about 51 seconds).
+
+### The other secrets of the cartridge
+
+The [American cartridge](../../usa/u-z/zanac.md) also has an area select, a sound test, another ship, hidden music and a debug mode. All uses of `$F5`, `$F7` and `$F8` on this disk were read: none of them is a test for these.

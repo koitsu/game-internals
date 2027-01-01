@@ -27,24 +27,10 @@ Confirmed: tried in the emulator. The [Japanese version](../../japan/p-t/tecmo-s
 
 Mapper 4, 16x16K PRG, 16x8K CHR. NMI $C130, RESET $FFF0, IRQ $C2C2.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
-Pad routine: the controllers are read at bank 13 $9B42. Buttons in `$88`, `$45`.
+Pad routine: the controllers are read at bank 15 $C255. Held buttons in `$35` and `$36`, new ones in `$38` and `$39` (controllers 1 and 2), both together in `$37` and `$3A`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Places with more than one button
-
-- bank 8 $8E54: `lda 66D0,x; cmp 45; bne 8E62; lda 66D1,x; cmp 44; beq 8E69; inx; inx`
-
-### Words in the program
-
-These words were found as text: SOUND MODE. They can be part of an ordinary menu; no button code that leads to them was found.
 
 ### Words compared with memory
 
@@ -64,4 +50,6 @@ To test: watch `$06F6` = 7.
 
 Seen in MesenCE (26 December 2026): SOUND MODE opened with B + Left on the title.
 
-Seen in MesenCE (26 December 2026): `$06F6` = 7 after seven presses on TECMO PRESENTS (from frame 60). At the coin toss Select + A held for 3 seconds stopped the game; without the code it went on in the same time. Slow motion was not tried.
+Seen in MesenCE (26 December 2026): `$06F6` = 7 after seven presses on TECMO PRESENTS (from frame 60). At the coin toss Select + A held for 3 seconds stopped the game; without the code it went on in the same time. Slow motion: see below.
+
+Seen in MesenCE (31 December 2026): slow motion. Down 7 times, then on the title Select + B held for 4 seconds: of 246 frames 212 were skipped ($C2BC) and 34 were played ($C2BF), about one in eight. After only 6 presses of Down all 246 were played.

@@ -16,13 +16,22 @@ Hissatsu Doujou Yaburi (Japan).nes
 
 Confirmed: tried in the emulator.
 
+### Sound test
+
+1. Wait for the title screen with かいし and ぞっこう.
+2. Hold **B**, then press **A** as well. The picture does not change, but you are in the sound test now.
+3. **A** goes through 20 numbers for the music, **B** through 12 sounds. After the last one it begins again. Even a short press jumps over several numbers.
+4. **Start** goes back to the title.
+
+Confirmed: tried in the emulator. With A alone the sound test did not open. We saw the numbers change in the game's memory, but did not listen.
+
 ## Technical details
 
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $FEFA, RESET $FEFD, IRQ $8000.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 15 $CE24. Buttons in `$62`, `$01`.
+Pad routine: the controllers are read at bank 15 $CE24. `$62` = held buttons of controller 1. Controller 2 is not read.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### You cannot be hurt
@@ -46,3 +55,11 @@ To test: story text, buttons: `$0420` = 1. In a fight let the enemy hit you: `$7
 Seen in MesenCE (26 December 2026): the four buttons held from power-on: `$0420` = 1. No fight was played.
 
 Seen in MesenCE (26 December 2026): a street fight right of the dojo, twice with the same buttons, without fighting back. Without the switch the energy `$7E` went from 12 to 5 to 0 and the hero fell down. With `$0420` = 1 (written by hand, the value the code gives) the hit routine ran 6 times and `$7E` stayed at 12. The buttons themselves were tried again: `$0420` = 1, and it was still 1 much later in the game.
+
+### Sound test
+
+Bank 14 $B42E: on the title menu `$62` = $80 (A alone) takes the line of the menu, $C0 (A + B, exactly) goes to $B442. There `$10` is the music (0 to $13, played by $C32F) and `$11` the sound (0 to $0B, played by $C342). $10 (Start) goes to $B2F1, which builds the title again.
+
+Seen in MesenCE (31 December 2026): B, then A + B on the title: $B442 ran. Two short presses of A: `$10` = 8, then $0F. Two of B: `$11` = 8, then 0 (past the end). Start: $B45C ran and the title was drawn again. Control run with A alone: $B442 did not run.
+
+Read again on 31 December 2026: the other places are walking, the fights, the menus and the text (A makes it faster, bank 15 $CA54). Reset ($C000) looks at no buttons.

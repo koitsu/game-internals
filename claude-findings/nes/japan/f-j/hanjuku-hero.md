@@ -22,11 +22,11 @@ The direction chooses the mode:
 | **Right** | sound test: Up and Down on controller 2 change the music, Left and Right the sounds |
 | **Left** | on the map of the whole country (press **Select** on the near map), one noise in the **microphone** deals out the castles again by chance, and the modes Down and Up are switched on too. After that, A no longer opened the own castle in the test |
 | **Down** | the months go by without a stop: each has only 10 days, the show at the end of the month does not come, and month 1 follows month 12 |
-| **Up** | you can look into the castles of your enemies |
+| **Up** | four special castles (the last four of the sixteen, each with its own lord, for example ゴブリン) can be used like any other castle once they are yours: **A** opens the menu with しゅつげき (attack). Without the mode you only get the page with information. The castles of your enemies stay closed |
 
 You can enter the code again for another mode; the same direction again switches it off.
 
-Confirmed in the emulator: the sound test, Left and Down. Up was accepted too, but its effect was not seen; it comes from reading the code.
+Confirmed in the emulator: all four. For Up, one of the special castles was given to the player by hand; whether you can conquer one in a normal game was not tried.
 
 ## Technical details
 
@@ -44,10 +44,12 @@ Bank 7 $D4ED, on the title: `$45` is compared with the list at $D578, 00 80 C0 8
 - $20: bank 6 $A985, a change of the microphone bit while Down on controller 2 is not held calls $A8CB: twelve kings get castles by chance ($D0F1), `$C5` becomes $E0 (modes Left, Down and Up all on) and the program goes on at $CA8D.
 - $40: bank 7 $FD0E, the clock `$9B` is set to 1 instead of 6; bank 6 $A115 changes the number of units handled at once.
 - $20 or $40: $FD26, the month `$BA` goes from 12 back to 1.
-- $80: bank 6 $8E7F, the page opens also for castles from number $0C on.
+- $80: bank 6 $8E7F, the menu opens also for castles from number $0C on. The castles are `$74FB` to `$750A`, the owner in the low four bits; bit 6 must be set (your own castle, $8E78), with the mode too.
 
 ### Test notes
 
 With 6 frames for each step `$C5` became 10, 40 and 80. With Right, Down twice gave `$C6` = 2 and `$E0` = 10. The list was not looked at any more after the title.
 
 Seen in MesenCE (30 December 2026): bank 7 $C1C7 clears `$C5` when a game starts. Code typed on the map of the country: `$C5` = $20; one noise: $A8CB ran, `$C5` = $E0, `$74FC` A1 to A8, `$7506` 00 to 0B; without the code nothing changed. The loop with $A985 runs only on that map. Down: `$C5` = $40 with `$B9` = 1 by hand: `$BA` went 4, 5, 7, 8 and `$B9` began again at 10; without the code the show 今月のイベント came. `$BA` = 12 went to 1. The days ran at the same speed in both, so `$9B` / `$9C` is not the calendar.
+
+Seen in MesenCE (31 December 2026): the castle under the cursor was changed to number $0C by hand at $8E73. Your own castle (EC) without the mode: $9134, only the information page of ゴブリン. With `$C5` = $80: $8E83 and the menu しゅつげき / ステータス. Not your own (AC) with `$C5` = $80: only the information page.

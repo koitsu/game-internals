@@ -28,7 +28,7 @@ Confirmed: tried in the emulator.
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $0100, RESET $FE50, IRQ $0103.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $C3A3. Buttons in `$8A`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -36,11 +36,6 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 ### Stage skip with a name
 
 When the three letters in `$0400` have the tile numbers $22, $20 and $1B and you hold **A + B + Up** (`$C8`), bank 7 $C253 moves the stage number `$AA` on. The Japanese version has the same code. The letters were not read as pictures here.
-
-### Other places with more than one button
-
-- bank 1 $8BD5: `lda 8A; and #44; cmp #44; bne 8BE7; lda C4; beq 8BEE; lda B0; cmp #80` (B + Down)
-- bank 7 $C253: `lda 8A; cmp #C8; bne C29F; ldx #03; lda 0400,x; cmp #22; bne C296; lda 0401,x` (A + B + Up)
 
 ### Version: first release
 
@@ -62,3 +57,5 @@ The addresses above the version sections are those of `Untouchables, The (USA) (
 To test: put $22 $20 $1B into `$0403`-`$0405`, go to the page before a scene, hold A + B + Up: `$AA` goes up by 2.
 
 Seen in MesenCE (26 December 2026): `$0403`-`$0405` were set to 22 20 1B (XVQ) by hand. On the page SCENE 1 A + B + Up were held: the title came back (`$AA` = 0), and the next Start led to SCENE 2 THE WAREHOUSE. Without the buttons SCENE 1 began. The same in all three versions (first, Rev 1; in Rev 2 only `$AA` = 0 was checked).
+
+B + Down at bank 1 $8BD5 is an ordinary move of the game.

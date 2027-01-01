@@ -8,20 +8,20 @@ F-1 Sensation (Japan) (En).nes
 
 ## Secrets
 
-Some of these change three values of the car, probably its condition. What they are called is not known.
+Some of these change the three bars **E**, **T** and **W** on the dashboard (probably engine, tyres and wing). They show how good the car still is.
 
-### A better car
+### A car that never breaks
 
-1. In a race press **Start** to pause.
+1. When the start lights are out, press **Start** to pause.
 2. Press **A, B, A, A, A, B, A, A**.
 
-From the next race on the three values begin at 20. In the GRAND PRIX they are 10 or less. **A, B, A, B** in the pause switches it off. The name **BEST** for the player does the same.
+The three bars are full at once and stay full, however often you hit the wall. **A, B, A, B** in the pause switches it off. The name **BEST** for the player does the same.
 
-Partly confirmed: the game accepted the buttons in the emulator. In FREE RUN the values are 20 anyway; the difference in the GRAND PRIX comes from reading the code.
+Confirmed: tried in the emulator in the qualifying of the GRAND PRIX. After the same drive along the wall the bars were still full; without the code E fell to half and T to nothing, and the car smoked. The name BEST comes from reading the code.
 
-### Better during the race
+### Repair the car during the race
 
-In the pause hold **B + Select** and press **A** many times. About one press in eight counts and makes the three values one better, up to 20.
+In the pause hold **B + Select** and press **A** many times. About one press in eight counts and makes the bars E, T and W one step better, up to 20.
 
 Confirmed: tried in the emulator in the GRAND PRIX. The values were set to 5 by hand; after about 30 presses they were 20.
 
@@ -54,4 +54,6 @@ Buttons: `$4A` held, `$48` new, `$F8` new for the codes. Bits: A=80 B=40 Select=
 
 Seen in MesenCE: `$7A5B` = 3 in FREE RUN.
 
-Seen in MesenCE (30 December 2026): GRAND PRIX, round 1, qualifying. `$AC`-`$AE` are $14 there also without a code, so the code A, B, A, A, A, B, A, A can only matter in the race itself. A + Up + Start: `$B2` = $D5 shortly after; with A alone $0A.
+Seen in MesenCE (30 December 2026): GRAND PRIX, round 1, qualifying. `$AC`-`$AE` begin at $14 there also without a code. A + Up + Start: `$B2` = $D5 shortly after; with A alone $0A.
+
+Seen in MesenCE (31 December 2026): GRAND PRIX, qualifying, A held along the edge of the track. With the code `$7A5B` = 3 and $DAE9 put `$AC`, `$AD`, `$AE` (E, T, W) back to $14 all the time. Without it they were 0F, 09, 14 after 900 frames and 0A, 00, 14 later; another run ended with RETIRE. Entered before the start lights were out, the code was not accepted. From the code only: with `$7A5B` = 3 bank 3 $BC64 also gives the highest value (0A) for `$062E`-`$0633` when the next race is prepared.

@@ -26,32 +26,10 @@ Confirmed: tried in the emulator with ENTER AIR GAME.
 
 Mapper 4, 16x16K PRG, 32x8K CHR. NMI $E0F8, RESET $E03F, IRQ $E137.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 1 $B48C, bank 9 $B7B5. Buttons in `$A4`, `$A2`, `$A3`, `$13`.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
-
-### Two controllers
-
-**A + B on both controllers** at the same time sets `$05AE`. What it is for was not worked out. The word CHEATING in bank 10 is part of an ordinary text.
-
-### Words in the program
-
-These words were found as text: CHEAT. They can be part of an ordinary menu; see above.
-
-### Read again: what the four buttons do
-
-The buttons here are the ones read at bank 15 $D4BB, with A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01 (other order than above): `$A2` and `$A3` = controller 1 and 2 held.
-
-Bank 8 $B468 is called at the end of $B168, and only when the four places `$0341` to `$0344` are $FF (none of your shots in the air); $B168 itself is called at $A164 in the main loop of the fight. With A + B held on both: the top bit of `$05AE` is set. If `$023F` = 0 only sound $12 comes. If not, `$023F` goes down by 1, sound $0B, and for the objects 4 to 15 whose kind has an entry in the table $BD83 the routine $B537 is called, which finds the targets.
-
-`$023F` begins at $13 ($C885) and is also used as an index into many tables, so using this may change more than the enemies. That is still open.
-
-To test: in an air fight hold A + B on both controllers: `$023F` goes down by 1 and enemies explode.
-
-### Correction: no secret with controller 2
-
-`$A3` is not controller 2 but the new presses of controller 1 ($D4BB works on both pads and the second pass writes over the first). So A + B at $B46A is a normal button: it throws out a decoy (`$023F` is how many are left), and rockets fly to it ($B537). The secret "shoot down everything" that stood here does not exist.
 
 ### Secret: password S3CR3T
 
@@ -60,3 +38,10 @@ Bank 10 $A99D compares the word at `$0399` with $AB20 `6E 77 61 6D 77 6F 4D` (ke
 $ADA3 makes `$0212` = $01, or $81 with INVULNERABLE. With bit 7 the fuel `$0242` does not go down ($9C03), the weapons are filled up ($C865) and the damage routine is left out ($8E13). $A0ED then writes CHEATING in place of the password. ENTER SHELL 0 goes to bank 9 $B920, which clears `$0200`-`$023F`.
 
 Seen in MesenCE (26 December 2026): the six key codes were put in by hand, then Start: the cheat screen came. Steps as above: `$0212` = $81 in the air and `$0242` stayed at $B0 for 600 frames. Without INVULNERABLE: `$0212` = $01 and `$0242` went from $AD to $AA. Start at ENTER SHELL 0: `$0212` = 0 and the game started again.
+
+### Read in the code
+
+- Bank 15 $D4BB reads the pads for the fight: `$A2` = held, `$A3` = new presses of controller 1 (A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01). The second pass of the loop writes over the values of controller 2, so controller 2 does nothing here.
+- A + B (bank 8 $B46A, and bank 0 $8000) throws out a decoy; `$023F` and `$0384` are how many are left. It is a normal function.
+- S3CR3T is the only word that the password screen compares with ($A9D2).
+- CHEATING, TRICHERIE and BETRUG (bank 10 $A17A) are the same word in three languages, for the line that replaces the password.

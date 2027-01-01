@@ -16,22 +16,43 @@ Youkai Douchuuki (Japan).nes
 
 Confirmed: tried in the emulator.
 
+### Another title
+
+1. Hold **Select** on controller 1.
+2. Switch the game on or press Reset, and keep holding until the title appears.
+
+The title now reads 妖艶道中記 instead of 妖怪道中記: "the bewitching" instead of "the ghosts'" travel diary. Nothing else was seen to change.
+
+Confirmed: tried in the emulator.
+
+### A guest at the inn
+
+1. Go to an inn that asks for 5000 a night (ひとばん5000ですが とまりますか?) and stay there.
+2. While Tarosuke sleeps, press **A 20 times** as fast as you can, before he wakes up. Press no other button together with A.
+
+A woman appears, lying next to him. By the code this works only in the last three of the five stages.
+
+Confirmed for the third stage: tried in the emulator, with the inn and the stage set by hand. Without the presses he sleeps alone. The other two stages come from reading the code; in the last one the text and the money also change there, which was not tried.
+
+### The cook in hell
+
+1. Get the worst ending: Tarosuke falls into hell and is boiled in a pot.
+2. While the text is being written, press **B 20 times**.
+
+After the text the demon no longer stirs the pot. He shakes seasoning into it.
+
+Confirmed: tried in the emulator, with the ending started by hand. Without the presses he stirs.
+
 SCENE SELECT MODE is the second line of the ordinary continue menu, not a secret.
 
 ## Technical details
 
 Mapper 19, 8x16K PRG, 16x8K CHR. NMI $E0A5, RESET $E010, IRQ $E170.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; confirmed in MesenCE, the inn and the ending with the place set by hand.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $E215. Buttons in `$8D`, `$0620`, `$B6`.
+Pad routine: the controllers are read at bank 7 $E215. `$65` / `$66` = new buttons of controller 1 / 2, `$67` / `$68` = held.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Places with more than one button
 
@@ -43,16 +64,27 @@ A script looked at every place in the program that uses the button variables abo
 
 These words were found as text: SCENE SELECT, TEST MODE. They can be part of an ordinary menu; no button code that leads to them was found.
 
-### Secret: test menu
+### Test menu
 
-Correction: the real button variables are `$65` (new, controller 1), `$66` (new, controller 2), `$67` (held, controller 1) and `$68` (held, controller 2), written at bank 7 $E236. `$8D`/`$8E` are values of the movement scripts, not buttons.
+The button variables are written at bank 7 $E236. `$8D`/`$8E` are values of the movement scripts, not buttons.
 
 The first step of the title (bank 0 $8886) looks once at controller 2: `lda 68; cmp #C8` (A+B+Up). Then `$70` = $0C and `$71` = 8: TEST MODE (start bank 0 $9970, controls $9A19; text bank 6 $A4AC: OBJ, BGM, EFFECT and colours).
 
-The same step looks for Select held on controller 1 ($88CD) and then puts $3C into `$07D1` (a graphics bank). What changes on the screen is not known.
+The same step looks for Select held on controller 1 ($88CD) and then puts $3C into `$07D1` (a graphics bank, normally $21): the other title.
+
+### The inn and the ending
+
+Half of bank 5 runs at $C000: add $2000 to the addresses here.
+
+- Inn, bank 5 $AE50 (scene `$F9` = 8, step `$0101` = 2): each `$65` = exactly $80 adds 1 to `$0103`. At $14 an object from the table at $AEC4 (`00 00 27 28 29`, by the stage `$D0`) is made. For `$D0` = 4 also `$FA` = $23, `$048D` = $7F, `$0480` = 7. The time is over when `$06AF` reaches $0E.
+- Ending, bank 5 $BE20: each `$65` = exactly $40 adds 1 to `$0103`. From $14 on, if `$F9` = $15 (the ending in hell), `$07E2` = $62, otherwise $73.
 
 SCENE SELECT MODE is a line of the continue menu (bank 0 $9514-$955A, marker `$0622` = $8A or $9A).
 
 To test: watch `$70` = $0C and `$71` = 8.
 
 Seen in MesenCE (26 December 2026): TEST MODE with OBJ, BGM and EFFECT opened; `$70` = $0C.
+
+Seen in MesenCE (31 December 2026): Select held at the start: `$07D1` = $3C and the other title; without it $21.
+- Inn: `$D0` = 2, `$03DC` = 90, `$F9` = 8, `$A2` = 2, `$A3` = 5, `$71` = 0, `$70` = 4 by hand. 40 presses of A: `$0103` = $80 and the woman. No presses: only the hero. 24 slower presses: only 15 were counted, nothing came.
+- Ending: `$DC` = 0, `$71` = 0, `$70` = 5 by hand. With the presses of B `$07E2` = $62 and the seasoning; without them $73 and the stirring.

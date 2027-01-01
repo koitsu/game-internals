@@ -13,9 +13,11 @@ All of these work while you watch the house. "Microphone" is the one in controll
 ### Two more commands
 
 1. When you see the inside of the house, press on controller 2: **Up 20 times, Down 20 times**.
-2. The menu opens, and its last two pictures, the heart and the note, have changed into **!** and **?**. By the code, one makes the colours flash and the other makes the person and the pet do a show with music.
+2. The menu opens, and its last two pictures, the heart and the note, have changed into **!** and **?**. Go there with **Right** and press **A**.
+   - **!** haunts the house: doors open and shut by themselves, and notes sound by chance.
+   - **?** makes the girl and her pet walk through the whole house side by side, with music. It begins only when the girl has nothing else to do. In the first minutes of the morning she is busy, so you may have to wait.
 
-Partly confirmed: in the emulator the menu changed as described. Choosing ! and ? with A showed nothing, so what they do comes only from reading the code.
+Confirmed: in the emulator the menu changed and both commands worked. For ? the girl was made free by hand; how long you have to wait in a normal game was not measured.
 
 ### Small surprises
 
@@ -35,7 +37,7 @@ Partly confirmed: in the emulator a second rabbit appeared after the first two, 
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code; the menu code and two of the small surprises were run in MesenCE.**
+Status: **read in the code; the menu code, its two commands and two of the small surprises were run in MesenCE.**
 
 Buttons: `$FE` controller 1, `$FF` controller 2, `$FD` microphone. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
@@ -46,5 +48,7 @@ File BANZAI: $820D (`$7DC9` = 1, icons $81FD and $771A), $84B1, $8487, $8514, $8
 - To get into the house: start with side A, wait for the speech bubble that asks for side B, turn the disk. It takes about two minutes.
 - Up x20, Down x20 on controller 2: `$7DC9` goes to 1 and the menu code raises it to 3; the icons change.
 - A x15: `$8511` = 0F. A second rabbit stood on the left. Select x13, Right: the flower was in the frame, which is empty otherwise.
-- ! and ? chosen with A: `$855E` and `$D13D` stayed 0 and nothing was seen for 1,100 frames. Perhaps the person must be in a certain place.
+- In the first test of ! and ? another picture of the menu was chosen, so nothing happened.
 - 8 noises 40 frames apart: `$D124` reached only 7 when it was read; nothing was seen.
+
+Seen in MesenCE (31 December 2026): right after the code, Right six times and A: $81FD ran, `$855E` = 1. $8560 then opened and shut doors (25 and 20 times in about 660 frames) and $85D0 played 67 notes; without choosing ! neither ran. Right seven times and A: $7718 ran, `$D13D` = 1, and it stayed 1 while `$85` was not 0. $6545 is called only from $8942, when `$85` is 0 and `$27` is 0, $52 or $60. With `$85` = 0 and `$27` = $60 set by hand for 100 frames `$D13D` went from 2 to 6 in the time we watched; the girl and the pet walked side by side through the kitchen, up the stairs and into the living room. By the code it ends at 9.

@@ -74,7 +74,7 @@ Confirmed: tried in the emulator. Your character says "もしもし" when the ga
 
 If you stay silent, or are still loud at the end, you nearly always hear "へたくそ" (you are awful). One time in eight it passes anyway.
 
-Confirmed: tried in the emulator up to the start of the fight. That the old man comes after the fight is from the game's code only.
+Confirmed: tried in the emulator. The gangsters were beaten by setting their energy to zero by hand. The old man comes by himself; you do not have to do anything. He says that you have backbone for a young person, and that he will give you a treasure map.
 
 ### Make the map appear on the blank paper
 
@@ -119,19 +119,27 @@ They had 5000 balls, and now they are yours. That is enough for the most expensi
 
 Confirmed: tried in the emulator. The thugs were beaten by setting their energy to zero by hand.
 
+### The high jump
+
+Duck first (**Down**), then press **B** while you still hold Down. You jump twice as high as usual. You can add Left or Right.
+
+You need it to climb the mountain and to get through the second cave.
+
+Confirmed: tried in the emulator.
+
 ### The hidden ways down to the treasure
 
 All of them open when you duck (**Down**) in the right place.
 
-1. The way in: on top of the mountain, above the small purple heap. You need the holy stone (せいなる いし). Two parts of the island look alike and both have this place.
+1. The way in: on top of the mountain, above the small purple heap. You need the holy stone (せいなる いし). Two parts of the island look alike and both have this place. To get up there, stand on the ground to the left of the mountain and do a high jump to the right. A small foothold in the slope, which you cannot see, stops you halfway. From there one short jump to the right brings you to the top. Take one or two steps to the right and duck.
 2. First cave: walk left from the start, past the low ground, and duck on the raised rock at the left side.
-3. Second cave: duck at the place under the rocks.
+3. Second cave: go a little to the left to drop to the ground, then go right, below the big rock wall. Jump over the first low rock. In front of the second one, do a high jump onto the thin ledge above it and walk on to the right. Duck on the ground below the three small single rocks.
 4. Third cave: go left from the start and duck on the ground.
 5. Last cave: the treasure is on the left.
 
 People on the island give the hints: "the heap shows the way underground", "floor 1: on the big rock", "floor 2: under the three rocks", "floor 3: in front of the magnetic rock".
 
-Confirmed: ways 1, 2, 4 and 5 were tried in the emulator with the character put near the place by hand, so the climb up the mountain was not tried. Without the holy stone, way 1 does nothing. Way 3 is not tried yet: it comes from reading the game's code.
+Confirmed: all five were tried in the emulator. For ways 1 and 3 the whole way was walked, with the enemies removed by hand. Without the holy stone, way 1 does nothing.
 
 ### Hidden hearts
 
@@ -183,6 +191,8 @@ All addresses are in bank 7 unless another bank is named.
 
 - Run in MesenCE: the title counter (from $77F0 by hand; also 100 presses at 4 and at 8 frames each, all counted), revival, the controller 2 switch, a noise on the real microphone bit, all paper results named above, the old man, both endings at the treasure, karaoke with good, silent and never-ending singing, pachinko with and without a shout, the desk, the heart in room $59, the password.
 - Rooms were reached by changing the room number of the title code in memory, not by playing through the city.
-- Mountain (rooms $48 and $55): the character fell through the mountain when put on top, so the test for ducking at $CB21 was changed in memory. The place and the need for item $52 are confirmed, the climb is not.
-- Room $57: the place for action $7F was not reached by the script.
+- Mountain, room $48, walked on 31 December 2026: a tile is solid if its number is below the value in `$EE` (9 in this room; the tile is looked up at $D456). The slope has only four solid spots, 8 pixels wide: at height 88, 72 and twice 56. High jump to the first (`$E3` = $38), short jump to the third (`$E3` = $18), duck at `$E1` = $22: room $51 with item $52, nothing without it. An earlier test put the character on top, where there is no other floor.
+- Jump: `$E0` starts at $11, after ducking (`$E5` = 9) at $18 ($D095); the heights are 64 and 132 pixels.
+- Room $57, walked the same way: duck at `$E1` = $E2 (`$E2` = 1) gave room $58; at $D6, $DA and $DE nothing happened.
+- After the fight, room $26: the event was started as at $ED29 (`$1B`, `$1C`, `$1D`, `$1E`, `$1F`, `$48`), the energy of the gangsters (`$0548`, `$0568`, `$0588`) was 0. The old man ($20) came, $ED77 ran with his text, and in another run the blank paper ($E8BA).
 - Set by hand: long waits, enemy energy, and the 255 rounds before the last words (4 instead).

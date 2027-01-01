@@ -31,7 +31,7 @@ Confirmed: tried in the emulator.
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $E1DE, RESET $E000, IRQ $D79B.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. The passwords were not read for special ones.
 
 Pad routine: the controllers are read at bank 7 $E1A2. Buttons in `$36`, `$05`, `$37`, `$67`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -41,14 +41,6 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 On the map (while `$03DD` = $4D) the presses are counted in `$05FC`: **Up + A** adds 1 and **B** adds 16. When the count is $FF - for example B 15 times and Up + A 15 times - bank 7 $DF9D sets `$05FB`, `$03D7` and `$03D8` to 3 and all places can be reached. (Wrong, see below: these are the levels of the heroes.)
 
 If you do it again while `$03DE` = 7, `$E1` becomes $FF. Bank 5 $B86D then skips a check for the player, probably damage.
-
-### Other places with more than one button
-
-- bank 7 $DFAC: `lda 37; and #08; beq DFE8; lda 37; and #80; beq DFE8; inc 05FC; rts`
-- bank 7 $F15B: `lda 67; cmp #E8; bne F194; inc 68; lda 03F6; bmi F17A; lda 68; cmp 03F6` (A + B + Select + Up)
-- bank 4 $9E91: `lda 04DD,x; cmp 67; beq 9EDE; cmp #08; bcs 9EB1; cmp 67; bcs 9EC0; clc`
-- bank 4 $BE02: `lda (5D),y; cmp 67; beq BE2C; dey; bne BE27; lda 05D1; clc; adc #0F`
-- bank 6 $A3A4: `lda 03D9,y; cmp 67; beq A3B9; clc; adc 68; cmp 67; beq A3B6; bcc A3B6`
 
 ### Read again in the code (26 December 2026)
 

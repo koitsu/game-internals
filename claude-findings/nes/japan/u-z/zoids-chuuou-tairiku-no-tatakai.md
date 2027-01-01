@@ -22,9 +22,9 @@ Confirmed: tried in the emulator. The emulator showed the higher numbers after t
 
 ### The name じょー
 
-The game also looks for the name **じょー**. It then sets one number to 5, but no place was found that uses this number.
+The game also looks for the name **じょー**. It then sets one number to 5, but nothing in the game ever looks at this number. The greeting and the start are the same as with an ordinary name. It is probably a leftover.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: tried in the emulator, up to the first fight. The name was written into the memory there.
 
 ## Technical details
 
@@ -39,8 +39,10 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 - Bank 7 $C9D3 compares the name (`$CF`) with 33 56 38 56 7F at $C7D3 (たーなー). Then `$F1` = FF.
 - $F5F2: when `$F1` is not 0, `$EC` and `$C3` = 07, `$F6` = 18, `$C1` = 0F, `$B7` and `$B8` = 1F (all hex), and the text at bank 2 $9E78 is shown (たーなーしょうさ, だいとうりょうも おまちかねです).
-- $C9E8: 60 54 56 7F at $C7D8 (じょー) sets `$F2` = 5. Nothing was found that reads `$F2`.
+- $C9E8: 60 54 56 7F at $C7D8 (じょー) sets `$F2` = 5. No instruction reads `$F2`, in both versions.
 
 ### Seen in MesenCE
 
 たーなー was typed with the buttons: `$EC` = 07, `$C3` = 07, `$F6` = 18, `$C1` = 0F, `$B7` = `$B8` = 1F. With たゃ all were 0. This was Rev 1.
+
+Seen in MesenCE (31 December 2026): Rev 1, with じょー written to `$CF` at $C9E6: $C9F2 ran, the text was じょー さん よくおいでになりました, as with the name 0. `$F2` was not read once from there to the first fight.

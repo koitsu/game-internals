@@ -28,16 +28,10 @@ Confirmed: tried in the emulator. The American version, [Vegas Dream](../../usa/
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C3FE, RESET $FF00, IRQ $C4B1.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $C534. Buttons in `$02`.
+Pad routine: the controllers are read at bank 7 $C534. `$9B` = held buttons of both controllers together, `$9C` = new.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Words in the program
 
@@ -50,3 +44,5 @@ The same program as in the American version. The table is at bank 7 $C1F2 `40 80
 To test: watch `$C8` = $0D, then `$4F`.
 
 Seen in MesenCE (26 December 2026): The code does not belong to the title screen, as this file said before, but to the casino screen GAME SELECT (`$4F` = 3; bank 7 $C134 is its start). For the test that screen was opened by writing 3 to `$4F`; the code and the choices were then typed with the controller. `$C8` = $0D, and `$4F` became $0B (SOUND TEST), $0A (FACE TEST), 8 (slot machine), 7 (swimming pool) and $0C (MESSAGE).
+
+Read again on 31 December 2026: the other places with `$9B` and `$9C` are the menus, the names and the four games, each for one button. At bank 3 $8DBA a small picture moves across the screen, and while B is held it moves at half the speed (2 steps instead of 4). Reset ($FF00) looks at no buttons.

@@ -20,7 +20,7 @@ How to enter one: move with the **d-pad**. On each place press **A** to go to th
 
 #### Unlimited lives
 
-The game starts at once, and you never lose a life.
+The game starts at once, and you never lose a life. You can also give up a round with **Select** as often as you like.
 
 - Row 1: 5, 6, 5, 6
 - Row 2: 4, 0, 0, 3
@@ -57,20 +57,10 @@ Confirmed: tried in the emulator.
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $E006, RESET $E009, IRQ $E00C.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $E146. Buttons in `$F5`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Words in the program
-
-These words were found as text: SOUND TEST. They can be part of an ordinary menu; no button code that leads to them was found.
 
 ### Secrets: three special passwords and controller 2
 
@@ -89,3 +79,5 @@ To test: watch `$DF`, `$30` and `$48`.
 Seen in MesenCE (26 December 2026): the three picture passwords were typed with the controller. Unlimited lives: `$DF` = 1 and the start of WORLD 01. Sound test: the screen SOUND TEST. Ending: a picture of the sky and the sea. Losing a life was not tried.
 
 Seen in MesenCE (26 December 2026): three presses of B on controller 2 on the password screen made `$30` = 3. With the password for unlimited lives the title said WORLD 01, `$30` was still 3 and the game began.
+
+Seen in MesenCE (31 December 2026): `$DF` is read at bank 6 $AAF3 and $AB0D and at bank 7 $F26A (Select gives up the round). With `$DF` = 1 set by hand, Select pressed twice: `$49` stays 2. Control run with `$DF` = 0: 2, 1, 0.

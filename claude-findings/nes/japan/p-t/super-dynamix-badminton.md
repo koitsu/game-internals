@@ -21,15 +21,9 @@ Confirmed: tried in the emulator.
 
 Mapper 3, 2x16K PRG, 2x8K CHR. NMI $809A, RESET $8002, IRQ $809A.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: not found by the scan.
-
-### Result: not checked
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-The scan did not find where this game keeps the buttons, so nothing can be said about secret codes. The code has to be read by hand.
 
 ### Secret: password BOMP
 
@@ -40,3 +34,8 @@ Bank 0 $8A10, while the message for a wrong password is shown (`$0322` counts 64
 To test: watch `$11` = 8.
 
 Seen in MesenCE (26 December 2026): BOMP was typed with the controller, then Start, and about 20 frames later A and B on controller 2 in the same frame: `$11` = 8 and the winner stood on the platform with CONGRATULATIONS.
+
+### Other places
+
+- New presses of controller 1 are in `$18`, held ones in `$1A` and `$1B`; in a match they are copied to `$14` and `$15`. Only menus, the pause ($8114) and the play use them.
+- 0:$9D22 compares the points of both sides (`$0381`-`$0384`) with the pairs at $9DA3, a rule of the match.

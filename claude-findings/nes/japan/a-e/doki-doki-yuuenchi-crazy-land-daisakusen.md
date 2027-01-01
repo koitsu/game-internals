@@ -45,7 +45,7 @@ Confirmed: tried in the emulator, all 15. "Gate" is only our count of the gates 
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $F8AA, RESET $F800, IRQ $FE13.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $FA73. Buttons in `$1F`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -62,6 +62,4 @@ The letters are A = 1 to Z = $1A without the vowels, ! = $1F, * = $33, heart = 0
 
 Seen in MesenCE (26 December 2026): all 15 were typed with the controller and accepted.
 
-### Words in the program
-
-These words were found as text: DEBUG, SOUND TEST. They can be part of an ordinary menu; see above.
+The other button tests are the menus, the pause, walking, jumping and throwing. Controller 2 has no function of its own.

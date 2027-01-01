@@ -12,9 +12,9 @@ Super Sprint (Japan) (En).nes
 
 Hold **A and B** on controller 1 while you switch the game on.
 
-By the code, you can continue as often as you like after a game over; normally the number of continues is limited to about ten. It must be a real power-on. After a reset the game remembers how it was switched on.
+You can continue as often as you like: press **B** when the board says "game over". Normally you can do this only nine times. It must be a real power-on. After a reset the game remembers how it was switched on.
 
-The emulator showed that the switch is set. A whole game up to the last continue was not played.
+Confirmed: tried in the emulator, with the number of continues that were left set to the last one by hand.
 
 ## Technical details
 
@@ -33,3 +33,5 @@ Buttons: `$D0`, `$D1`. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 
 ### Seen in MesenCE
 
 `$0316` = 49 with A and B held at power-on, 48 without. Holding them only during a reset changed nothing.
+
+Seen in MesenCE (31 December 2026): `$035E` = 1 by hand, then a lost race. B on the "game over" board started the race again with `$0316` = $49 ($EB77 ran, `$035E` stayed 1). With $48 `$035E` became 0, $EB0B ran and the title came.

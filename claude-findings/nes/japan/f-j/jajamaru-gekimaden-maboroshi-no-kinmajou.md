@@ -10,23 +10,27 @@ Jajamaru Gekimaden - Maboroshi no Kinmajou (Japan).nes
 
 ### Three hidden button codes on controller 2
 
-There is one room in the **fifth stage** where the game listens to controller 2. It is a room with light brick walls, some jars and two things like small shrines at the top. Enter one of these there, ten buttons without a mistake:
+There is one room in the **fifth stage** where the game listens to controller 2. It is a room with light brick walls, some jars on the left and two things like small shrines at the top. The door is in a small brown hut at the left edge of its screen, with trees on the left and below it and a second hut a little further up.
 
-| Code | What it does by the code |
+1. Go into the room and enter one of the codes on controller 2, ten buttons without a mistake. A wrong button starts the list again.
+2. **Leave the room and go in again.** Now somebody stands in the middle of the room.
+3. Walk up to them and touch them.
+
+| Code | Who comes, and what happens when you touch them |
 |---|---|
-| **Up, Down, Up, Down, B, Left, Right, Right, Left, A** | touching things there changes the music, through 28 pieces: a music test |
-| **Down, Down, Up, Up, Right, Left, A, Right, B, Left** | touching things there fills up the second gauge |
-| **A, Up, Up, Down, Right, B, Down, Left, Right, Left** | touching things there fills up the first gauge |
+| **Up, Down, Up, Down, B, Left, Right, Right, Left, A** | a blue figure: each touch plays the next of 28 pieces of music, a music test |
+| **Down, Down, Up, Up, Right, Left, A, Right, B, Left** | a figure in light colours: a touch fills up the second gauge |
+| **A, Up, Up, Down, Right, B, Down, Left, Right, Left** | two figures side by side: a touch fills up the first gauge |
 
-A wrong button starts the list again. How to walk to this room was not found out.
+Without a code the room stays empty.
 
-Partly confirmed: in the emulator the room was opened by changing memory, and the game accepted all three codes there. What they do comes from reading the code.
+Confirmed: in the emulator all three codes were entered, the figures came, the music changed and both gauges were filled. The hero was brought to the door by hand, so the way to this screen of the fifth stage is not described here.
 
 ## Technical details
 
 Mapper 18, 8x16K PRG, 16x8K CHR. NMI $F6C0, RESET $FB71, IRQ $F6E9.
 
-Status: **read in the code; the three codes tried in MesenCE.**
+Status: **read in the code; the three codes run in MesenCE, with the hero brought to the door by hand.**
 
 `$85` new on controller 2. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
@@ -38,4 +42,8 @@ Status: **read in the code; the three codes tried in MesenCE.**
 
 ### Seen in MesenCE
 
-Seen in MesenCE (31 December 2026): the start area of the fifth stage (table at bank 7 $C1B7, byte 4) was changed from $15 to $19 in memory and `$0400` kept at 4. The game then opened the room with `$05A7` = 4 and `$0455` = $19. The codes on controller 2 set `$0630` to 1, 2 and 3; without a code it stayed 0. The player stood outside the walls, so nothing there could be touched. Bank 3 $A62B did not run, also not with `$04B4` and `$05EA` set by hand, so the effects are not confirmed.
+Seen in MesenCE (31 December 2026): the start area of the fifth stage (table at bank 7 $C1B7, byte 4) was changed from $15 to $19 in memory and `$0400` kept at 4. The game then opened the room with `$05A7` = 4 and `$0455` = $19. The codes on controller 2 set `$0630` to 1, 2 and 3; without a code it stayed 0. The player stood outside the walls, so nothing there could be touched.
+
+The door is in the table at $D0B2: screen `$0446` = 6, x $20 to $3F, y $70 to $7F, room $19. With `$0446`, `$04AE` and `$04AC` set by hand at $CFC4 to $CFC8 the hero went in through it. The four figures are at bank 3 $A308 and are made when the room is entered.
+
+Seen in MesenCE (31 December 2026): code, out, in again, then three touches. Code 1: $A63D ran 3 times, `$BA` 0 to 3. Code 2: $A64D ran 3 times. At this point `$0410` is still 0, so there is nothing to fill; with `$0410` = 8 and `$0411` = 2 set by hand `$0411` rose to 8, and without the code it stayed at 2. Code 3: $A656 ran 3 times, `$040F` rose from 2 (set by hand) to 8. No code: nobody there, $A62B never ran.

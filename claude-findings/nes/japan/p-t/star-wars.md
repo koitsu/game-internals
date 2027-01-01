@@ -17,10 +17,10 @@ Star Wars (Japan) (Victor).nes
 ### Continue
 
 1. You need at least 30 crystals.
-2. On the GAME OVER screen hold **Up** and press **A** 8 times. Do not press Start before.
+2. Wait until GAME OVER is on the screen. Then hold **Up** and press **A** 8 times. Presses before that do not count. Do not press Start before, and be quick: the screen goes away after a few seconds.
 3. CONTINUE appears and 30 crystals are gone. Press **Start**: 3 lives, same stage.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: tried in the emulator. With 29 crystals, or without Up, nothing happens.
 
 ### Stage select
 
@@ -52,3 +52,5 @@ Leftover: a frame by frame mode (controller 2: Up and B, $F094) that needs `$011
 Seen in MesenCE: the number screen, and the start at stage 2.
 
 The Victor game uses `$0316` held and `$030F` new, controller 1 only; all uses are ordinary.
+
+Seen in MesenCE (31 December 2026): the continue. `$0145` was set to 40 by hand and all lives were lost in stage 1. Up + A 8 times: CONTINUE, `$0145` = 10, `$01A6` = 1, and Start began stage 1. With 40 and no Up, and with 29 and Up, GAME OVER stayed and Start led to the opening.

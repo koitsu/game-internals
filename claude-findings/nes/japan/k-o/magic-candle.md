@@ -43,20 +43,23 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
+### One level up for each press
+
+1. Open and leave the sound test as above, then start or continue a game.
+2. While you walk around, press **B** on controller 2. You are one level higher at once, with more power and the new spells.
+
+By the code this works up to level 50.
+
+Confirmed: tried in the emulator from level 1 to 2. Without the sound test before it, B on controller 2 did nothing.
+
 ## Technical details
 
 Mapper 4, 16x16K PRG, 16x8K CHR. NMI $C003, RESET $FFB0, IRQ $C072.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 15 $C07F. Buttons in `$06`, `$07`, `$83`.
+Pad routine: the controllers are read at bank 15 $C07F. `$06` / `$07` = held buttons of controller 1 / 2, `$0A` = the same with a pause between repeats.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Words in the program
 
@@ -73,3 +76,11 @@ To test: watch `$D7` and `$6E3E`.
 Seen in MesenCE (26 December 2026): THE MAGIC CANDLE 1991.10.26 / SOUND TEST opened; `$D7` = 1.
 
 Seen in MesenCE (26 December 2026): `$6E3E` = 1, 2, 3, 4 and 6 with A, B, Right, Left and Up on controller 2, 5 without; the title of the chapter and then another place on the map came each time (chapters 2 and 3 with level 5). In chapter 1 one press of A on controller 2 while standing on the map changed GOLD from 40 to 1040. So $C8FF does not open a window, as was written above. More than one press and a continued game were not tried.
+
+### B on controller 2
+
+Correction: $C935 does not skip the fights, as this file said before. While you walk and `$D7` = 1, B on controller 2 ($40 in `$07`) leads to $C942, if the level `$6E0A` (counted from 0) is below $31. $C942 switches to bank 14 and calls $A0CE, which adds 1 to the level and gives the points and the spells that belong to it. The same place also gives the levels when you start in a later chapter: `$6F41` counts how many are still missing ($C930).
+
+Seen in MesenCE (31 December 2026): sound test opened and left, chapter 1, in the first room: B on controller 2: $C942 and $C945 ran, `$6E0A` = 1, the window showed LEVEL 2 and new points, then the text about a new spell. Control run with `$D7` set back to 0 by hand: LEVEL 1 stayed.
+
+Read again on 31 December 2026: the other places are walking, the menus and the fights. Reset ($FFB0) looks at no buttons; the ten buttons are tested a little later, at bank 13 $B331.

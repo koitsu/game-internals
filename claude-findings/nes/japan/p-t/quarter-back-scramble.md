@@ -19,20 +19,44 @@ A wrong press does no harm. Just go on with the right one.
 
 Confirmed: tried in the emulator.
 
+### A game of one minute
+
+1. Start a game, so that the menu GAME TIME appears (15, 10 or 5 minutes). Move to **5 MINUTES**.
+2. Hold **Down** on **controller 2**.
+3. On controller 1 hold **Up** (the choice goes to 10 minutes), then hold **Select** as well (it goes back to 5 minutes).
+4. Keep all three held and press **B** on controller 1. The line now says **1 MINUTE**. Do it again to get 5 minutes back.
+
+What counts is that Up, Down, Select and B are down together on the two controllers while 5 MINUTES is chosen, and that B is the last one.
+
+Confirmed: tried in the emulator. Without B the line stayed at 5 minutes. The game itself was not played.
+
+### A drum recorder in the sound test
+
+Open SOUND TEST (see above). The screen does not say so, but you can now play drums on **controller 2** and record them:
+
+- **B, Up, Down, Left** and **Right** on controller 2 each play a drum, and **A** plays a sound effect.
+- **Start** on controller 1 begins to record. Play on controller 2, then press **Start** again to stop.
+- **Select** on controller 1 plays your recording back, in the same rhythm.
+
+Confirmed: tried in the emulator. Five drums were recorded, and Select played five drums. Without a recording Select played nothing.
+
+### Players that nobody steers (not understood)
+
+1. Choose **2PLAY**, so that GAME TIME comes.
+2. Hold **B + Up** on **controller 2** and press **Start** on controller 1.
+
+By the code, no player on the field then follows the controllers: all of them move by themselves, and the two of you only make the choices.
+
+Partly confirmed: in the emulator the game accepted the buttons, and in the game for one player it did not. The effect comes from reading the code; we did not get as far as the match.
+
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C156, RESET $BFD0, IRQ $C1B6.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $C2DD. Buttons in `$8D`.
+Pad routine: the controllers are read at bank 7 $C2DD. `$04` / `$05` = new buttons of controller 1 / 2, `$06` / `$07` = held.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Words in the program
 
@@ -45,3 +69,21 @@ Bank 0 $81B0 compares the held buttons (`$06`) with the table $8204 `81 88 82 84
 To test: watch `$3B` go from 0 to $10, then `$02` = 2.
 
 Seen in MesenCE (26 December 2026): SOUND TEST with MUSIC and EFFECT opened on the title; `$3B` = $10, `$02` = 2.
+
+### One minute
+
+Bank 0 $8833, when B is new in the GAME TIME menu: `$06` OR `$07` = $6C (B + Select + Up + Down) and `$12` = 2 (third line) switch `$0743` between 1 and 0 and write the digit. At $8976 `$0743` = 0 turns the time `$072A` = 5 into 1.
+
+Seen in MesenCE (31 December 2026): with the four buttons `$0743` = 0, the line 1 MINUTE, and `$072A` = 1 after Start. Control run without B: `$0743` = 1, 5 MINUTES and `$072A` = 5.
+
+### Drum recorder
+
+Bank 6 $BC45, called in every picture of the sound test. $BC4C: the new buttons of controller 2 start one of five samples ($BCA8, table $8080) or sound 7. $BCCB: Start switches `$67` (record), Select `$68` (play). The buttons and the pauses between them are written to $043E up to $07C0 ($BD59), $FF is the end.
+
+Seen in MesenCE (31 December 2026): Start, then B, Up, Down, Left, Right and A on controller 2, Start: `$0440` on = `40 00 0A 08 00 0A 04`. Select: `$68` = 1, $BCA8 ran 5 times, then `$68` = 0. Control run with the same drums but no recording: Select ran $BCA8 0 times.
+
+### B + Up on controller 2
+
+Bank 7 $CF8E, one moment after GAME TIME: if `$0771` has bit 1 (2PLAY) and `$07` has $48 (B + Up), `$06F4` = 1. Bank 7 $ECF5 then puts $FF into `$AC` and `$AD`, the numbers of the two players that are steered; $DB31, $F423, $F6D7, $F82C and bank 3 $9FF4, $A0A1 go the way of a game without people.
+
+Seen in MesenCE (31 December 2026): 2PLAY with B + Up held: `$06F4` = 1. Control runs: without the buttons 0, and 1PLAY with them 0.

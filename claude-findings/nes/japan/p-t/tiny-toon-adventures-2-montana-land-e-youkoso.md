@@ -10,27 +10,21 @@ Tiny Toon Adventures 2 - Montana Land e Youkoso (Japan).nes
 
 No secret that you can use was found. The game has a stage select, but nothing in the finished game opens it.
 
-The rest of the game was only checked by a script, and nothing was tried in the emulator.
+The button tests of the whole game were read in the code. Nothing was tried in the emulator. No secret was found in the [American version](../../usa/p-t/tiny-toon-adventures-2-trouble-in-wackyland.md) either.
 
 ## Technical details
 
 Mapper 85, 8x16K PRG, 16x8K CHR. NMI $FE83, RESET $FE16, IRQ $FA5B.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $FFD3. Buttons in `$04A0`, `$0470`, `$00`.
+Pad routine: the controllers are read at bank 7 $FFD3. Buttons in `$00` (as read), `$50` (new presses) and `$F8` (held).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-The open points were read by hand later; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Words in the program
-
-These words were found as text: STAGE SELECT. They can be part of an ordinary menu; no button code that leads to them was found.
 
 ### The stage select cannot be reached
 
 STAGE SELECT is step 1 of mode 3 (bank 7 $CD73; drawing $CD52; text 9 at bank 1 $81B2). Step 0 ($CD49) goes straight on to the next mode, and nothing calls $CD52.
+
+### Read in the code
+
+All tests of `$50` and `$F8` want a single button or one of several. No test of controller 2 (`$51`, `$F9`) was found. `$04A0` and `$0470`, which the script took for buttons, are positions. `$0708` is a counter.

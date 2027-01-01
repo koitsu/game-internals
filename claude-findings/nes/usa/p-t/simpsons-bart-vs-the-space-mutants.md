@@ -36,20 +36,23 @@ A hat falls down. This can be repeated.
 
 Confirmed: tried in the emulator. We made the code work at the start of the level; the right place comes from reading the game's code.
 
+### Two places where Up makes something fall
+
+In the same level there are places that react to **Up** alone. Something then falls down, once for each place. What it is was not seen.
+
+- Twelfth screen of the second part: a narrow place a little to the right of the middle, above the ground.
+- In the third part, at the right edge of the fifteenth screen.
+
+Not tried in the emulator: this comes from reading the code.
+
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $CEDE, RESET $FFF1, IRQ $CF29.
 
-Status: **from code; tests in MesenCE are noted below.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $D1AA. Buttons in `$0461`.
+Pad routine: the controllers are read at bank 7 $D1AA. `$0461` = held buttons of controller 1, `$0597` = those that have just changed. Controller 2 (`$0462`) is never used.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Words in the program
 
@@ -82,3 +85,16 @@ To test: go to the screen with `$4F` = $19, jump and press Up, B, Down in the ai
 - **Hidden hat:** handler $A486, screen $18, X $6B to $79, Y $6B or $6C. `$DE` counts the presses of A, `$E3` keeps the direction of each (`$0453` bit 6). `$E3` AND $FC = $AC drops the hat ($A4B7).
 
 Seen in MesenCE (26 December 2026): Rev 1, level reached by a changed program, and the tests for the place replaced by fixed values (PRG $1E297, $1E2CE, $1E2C1). A let go, then Up, B, Down in the air: `$EB` = 1, 2, `$058C` = 1, then SOUND TEST 32 after Down. With A held down during the three presses it did not work. Eight times A with the directions: $A4B7 ran and a hat fell.
+
+### Places that react to Up
+
+From the same list of places (bank 0 $9E3A, level `$065E` = 4). $E329 makes sure that each place works only once.
+
+- $A4F1 (Up held): screen $1E, X $84 to $85, Y $60 to $70; the object is made with the numbers $18 and $02. It is also in the list for screen $2F, X 0 to $83, Y $F0 to $FD, which is above the top of the picture.
+- $A501 (Up held): screen $36, X $F0 to $FF, any height; numbers $2A and $01.
+- $A4F8 (no button): screen $34, X $37 to $39, Y $C7 to $D8; the same object as at $A4F1.
+- $AA06 and $AA0B (screens $1E, $13, $15 and $3F): hold Up or Down for 30 frames; they look like the ways in and out.
+
+An attempt to start this level by hand on 31 December 2026 failed (the game began with level 1), so none of these was seen.
+
+Read again on 31 December 2026: the other places are play, the small games between the levels and the pause. No other code was found.

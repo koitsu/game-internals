@@ -31,20 +31,10 @@ Confirmed: tried in the emulator.
 
 Mapper 1, 8x16K PRG, no CHR ROM. NMI $F8E1, RESET $C000, IRQ $F951.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. The names and passwords, if the game has any, were not read for special words.
 
 Pad routine: the controllers are read at bank 7 $F883. Buttons in `$18`, `$19`, `$16`, `$17`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Words in the program
-
-These words were found as text: SOUND TEST. They can be part of an ordinary menu; no button code that leads to them was found.
 
 ### Secrets: buttons held at reset
 
@@ -62,3 +52,5 @@ To test: watch `$E4` = 1, and `$BC` (stage number) go up after the buttons in a 
 Seen in MesenCE (26 December 2026): MUSIC, SOUND TEST UTILITY PRESENTED BY HIRO. opened.
 
 Seen in MesenCE (26 December 2026): `$E4` = 1 after the code. In LEVEL 01 the five buttons, held while the ball was moving, ended the level: `$BC` = 1 and the screen YOUR PASSWORD came. They do nothing before the level has really begun.
+
+The routine that reads the buttons is mostly called through $C07C and $C07F (25 places). Besides the two codes above, no place was found that wants an unusual combination.

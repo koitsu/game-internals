@@ -1,12 +1,13 @@
 # Highlights: Several regions
 
-The games for several regions with the most unusual secrets. Only these 9 games have any so far, and some of them are small. Each game is listed once, under its strangest requirement; within a section the games are in alphabetical order. The link leads to the exact steps.
+The games for several regions with the most unusual secrets. Only these 10 games have any so far, and some of them are small. Each game is listed once, under its strangest requirement; within a section the games are in alphabetical order. The link leads to the exact steps.
 
 "Not tried yet" means that the secret comes from reading the game's code only.
 
 
 ## Controllers
 
+- **[Mach Rider (Japan, USA)](multi/mach-rider.md)**: Hold A + B and press Start in DESIGN, and your whole course is gone at once, without a question.
 - **[Pinball (JU)](multi/pinball.md)**: Hold Start at power-on or Reset, and the game begins without the title screen.
 - **[Super Mario Bros. (W)](multi/super-mario-bros.md)**: Hold A and press Start after a game over to go on in the same world. After you have finished the game, B on the title chooses the world.
 - **[Super Mario Bros. + Duck Hunt (Europe, Asia)](multi/super-mario-bros-duck-hunt.md)**: Super Mario Bros. on this cartridge has the same continue with A + Start. The world choice was not tried in this version.

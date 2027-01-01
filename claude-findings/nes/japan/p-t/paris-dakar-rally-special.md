@@ -28,9 +28,9 @@ Confirmed: tried in the emulator.
 
 Mapper 66, 8x16K PRG, 4x8K CHR. NMI $86BC, RESET $8100, IRQ $8100.
 
-Status: **from code; the main code was run in MesenCE.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 0 $8900, bank 2 $8900. Buttons in `$F5`.
+Pad routine: the controllers are read at bank 0 $8900, bank 2 $8900. `$F5` = new buttons of controller 1, `$F7` = held; `$F6` and `$F8` (controller 2) are never used.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Code: stage skip and 99
@@ -56,3 +56,5 @@ With `$AA` = 1 and Select + Start ($30) held in `$F5`:
 To test: code on the title (`$AA` = 1), drive, hold Select + Start: `$3F` = 6, or `$3C` one higher.
 
 Seen in MesenCE (26 December 2026): code on the title, a name of one letter, then the first drive through the streets seen from above. Select + Start: `$3C` from 0 to 1 and the next stage, a street at an airport, came.
+
+Read again on 31 December 2026: the other places are the title, the menus and driving. Select + Start is asked for only at $8C2C and $8C48, in the same way in all banks. Reset ($8100) looks at no buttons.

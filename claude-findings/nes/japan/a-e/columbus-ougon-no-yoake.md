@@ -21,9 +21,9 @@ Confirmed: tried in the emulator.
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $F561, RESET $FF7D, IRQ $FF7D.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $FD27. Buttons in `$26`, `$22`, `$0303`.
+Pad routine: the controllers are read at bank 7 $FD27. `$22` / `$23` = held buttons of controller 1 / 2, `$26` / `$27` = new.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Test switch
@@ -49,3 +49,5 @@ To test: first menu after the title (`$A5` = $05), hold the buttons, press A: `$
 Seen in MesenCE (26 December 2026): the buttons in the first menu set `$017A` = $FF and the game began as usual. No fight was reached.
 
 Seen in MesenCE (26 December 2026): a fight with a pirate, started by hand (`$A8` = $83). With the switch set by the buttons in the first menu, Start ended the fight at once with the message that the fight is over, and the pirate was gone. With `$017A` = 0 Start did nothing and the fight went on.
+
+Read again on 31 December 2026: controller 2 (`$23`) is looked at only for the test switch, and `$27` is never used. The other places are menus, the map and the fights, each for one button. Reset ($FF7D) looks at no buttons and clears the memory.

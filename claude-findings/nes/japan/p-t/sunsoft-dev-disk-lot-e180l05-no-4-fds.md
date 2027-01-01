@@ -8,13 +8,17 @@ Sunsoft Dev Disk Lot - 'E180L05' no. 4 (Japan).fds
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. This is a working disk of the makers with drawing tools, not a game.
+
+The button tests were read in the code. In the emulator the disk does not start: the disk system shows DISK TROUBLE ERR. 20.
 
 ## Technical details
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. The disk did not start in MesenCE (ERR. 20).
 
 Pad routine: the disk system BIOS reads the controllers. Buttons in `$F5`, `$F3`, `$F7`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 13:$618F and 13:$6209 look for four equal tiles in a table while a picture is packed into blocks. The disk is a tool of the makers, not a game.
+
+The button tests (new presses in `$F5`, held ones in `$F7`) are the lists, the cursor and the painting of the tools.

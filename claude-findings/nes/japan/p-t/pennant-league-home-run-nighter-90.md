@@ -28,9 +28,9 @@ Confirmed: tried in the emulator.
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $E231, RESET $E000, IRQ $E26F.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $E1DB. Buttons in `$A2`, `$A3`.
+Pad routine: the controllers are read at bank 7 $E1DB. `$A2` / `$A3` = held buttons of controller 1 / 2 (Select and Start of controller 2 are thrown away), `$A5` / `$A6` = already pressed.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Four buttons held
@@ -56,3 +56,5 @@ Most of these are marks that show if the memory survived a reset (kept high scor
 To test: title, A + B + Select + Start held: `$93` = $20, then $21. Title, controller 2 A + B: `$93` = $2C, then $2D.
 
 Seen in MesenCE (26 December 2026): controller 1: `$93` = $21, a field seen from above with a ball at the lower right; A and B changed nothing visible. Controller 2: `$93` = $2D, "saundo nanbaa 00"; holding Up on controller 2 for 20 frames made it 55.
+
+Read again on 31 December 2026: the check at bank 2 $92C5 is the runners: A or B together with a direction. The other places are single buttons in menus and in play. No other code was found.

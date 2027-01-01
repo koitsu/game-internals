@@ -18,13 +18,15 @@ None found. The places where the game uses the buttons were read in its code. No
 
 ## Technical details
 
+The script language of this game is explained in [koei/README-script.md](../../koei/README-script.md). `claude-findings/nes/koei/koei.py` decodes all its 1206 routines.
+
 Mapper 5, 32x16K PRG, 32x8K CHR. NMI $F60C, RESET $F500, IRQ $FE9C.
 
 Status: **the button checks were read in the code; no secret found.** Nothing was run.
 
 Buttons: `$95` / `$96`; pad routine bank 31 `$F9C1`, system call 17 (through `$ED33`), used by `$C658`, `$C686`, `$C700` and `$CA7D`. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-The game is Koei bytecode. It was taken apart with `tools/koeiall.py`, and every call that reads the pad was read. Start skips the opening (bank 1 `$A003`). The rest are menus. No American version is in the collection.
+The game is Koei bytecode. It was taken apart with `claude-findings/nes/koei/koei.py`, and every call that reads the pad was read. Start skips the opening (bank 1 `$A003`). The rest are menus. No American version is in the collection.
 
 ### Version: first release
 

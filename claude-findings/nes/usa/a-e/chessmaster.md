@@ -14,15 +14,15 @@ Chessmaster, The (USA).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 4x8K CHR. NMI $07FD, RESET $FFEA, IRQ $C05A.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. This was done with the later version (Rev 1). Nothing was run.
 
 Pad routine: the controllers are read at bank 0 $80E9, bank 1 $80E9. Buttons in `$2D`, `$061F`, `$0100`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The pad routine gives the buttons back in A and keeps them in `$0621` and `$0622`. The places that call it were not all read.
+The pad routine gives the buttons back in A and keeps them in `$0621` and `$0622`. In the game it is called at bank 0 and bank 1 $807A: the buttons move the pointer and open the menus.

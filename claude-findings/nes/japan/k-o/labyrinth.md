@@ -39,9 +39,9 @@ Cannot be tried: nothing in the game starts it. This comes from reading the game
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C15E, RESET $C001, IRQ $C000.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $D095. Buttons in `$04B6`.
+Pad routine: the controllers are read at bank 7 $D095. `$04B6` = held buttons of controller 1, `$0606` = those that changed. Controller 2 is not read.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### A pressed a number of times, then B
@@ -86,3 +86,5 @@ To test: in the maze next to such a wall hold Up for 8 to 9 seconds: `$0759` = 5
 Seen in MesenCE (26 December 2026): start moved to cell (28,18) by a changed program (PRG $1EBE2 = $20, $1EBE4 = $11). At `$0456` = $29 Up gave `$0640` = $CE and `$0759` = 4, and the player walked through the wall. One step further left nothing happened.
 
 Seen in MesenCE (26 December 2026): with the changed start and bit 7 of `$0646` kept set by hand (as after bumping into an object of type $26). Standing below the wall, a short push Up did nothing. Then A 11 times: `$0759` = 2. B 10 times: 3. Up held for about 10 seconds: `$0761` counted to 8, `$0759` = 5. The clock set to 12:00 by hand: 6, with no button. Each time `$0640` became $CE and the wall opened. The bonus itself was not collected, and kind 1 (value 10) was not tried.
+
+Read again on 31 December 2026: the other places are play, the menus, the pause (Select) and the demo. While `$0779` is not 0, bank 7 $D0CF mixes up the four directions with the list $D10D; that is part of the game. Reset ($C001) looks at no buttons. No other code was found.

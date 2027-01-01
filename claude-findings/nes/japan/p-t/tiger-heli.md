@@ -13,15 +13,17 @@ Tiger-Heli (Japan).nes
 1. When the game is over, hold **A + B** on controller 1 until the game over screen ends.
 2. The next game starts at once, at the stage you had reached. The score and the lives start over.
 
-Not tried yet in this version: the same code is in the game, and it works in the American version.
+Confirmed: tried in the emulator. The later stage was set there by hand.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $80A9, RESET $8004, IRQ $8004.
 
-Status: **from code, compared with the American version.**
+Status: **read in the code; confirmed in MesenCE.**
 
 Pad routine: the controllers are read at bank 0 $820A. Buttons in `$4C`, `$07AC`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 $B797: `$4C` with both A and B sets `$E9` to $FF and jumps to the start of the game at $B6FB, which then keeps the stage number. See the [American version](../../usa/p-t/tiger-heli.md).
+
+Seen in MesenCE (31 December 2026): `$0521` = 2 by hand, then all helicopters were lost. With A + B held `$E9` was $FF and the next game began over a town. Without them `$E9` was 0 and the title came back.

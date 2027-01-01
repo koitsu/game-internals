@@ -35,10 +35,10 @@ Confirmed: tried in the emulator.
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; confirmed in MesenCE (Rev 3).** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at file 0 $D017, file 1 $6951. Buttons in `$43`, `$15`, `$12`, `$13`, `$00`, `$40`.
-Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+Pad routine: the controllers are read at file 0 $D017, file 1 $6951. `$12` / `$13` = new buttons, `$14` / `$15` = held.
+Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### End the game with controller 2
 
@@ -66,10 +66,12 @@ The addresses above the version sections are those of `Metroid (Japan) (Rev 1).f
 
 ### Read again: button bits and conditions
 
-The buttons of `$15` are A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01. The order given above, and the note "(Start + Right)", are wrong: $88 is A + Up. The three versions have the same code.
+The buttons of `$15` are A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01. The note "(Start + Right)" above is wrong: $88 is A + Up. The three versions have the same code.
 
 File 6 $6E15 runs only during the pause (`$1E` = 5). It needs `$98` below 3 and `$010B` = $FF. Then `$1E` = 6 ($6E2E), the screen that also comes after death: continue gives `$1E` = 1, saving gives `$1E` = 7.
 
 To test: in play Start, then controller 2 A + Up: `$1E` = 6.
 
 Seen in MesenCE (26 December 2026): Rev 3: in play Start, then A + Up on controller 2: `$1E` = 6 and the screen CONTINUE / SAVE came. Rev 1 and Rev 2 were not tried with the code.
+
+Read again on 31 December 2026: the other places with these variables are moving, shooting, the pause and the menus. File 1 $8707-$8738 (`$57`, `$58`) writes down the held buttons and how long they are held, like a recorder for a demo. No other code was found.

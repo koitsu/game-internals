@@ -16,15 +16,9 @@ Nothing was tried in the emulator.
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C000, RESET $FFD9, IRQ $FFD9.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. The names and passwords, if the game has any, were not read for special words. Nothing was run.
 
-Pad routine: not found by the scan.
-
-### Result: not checked
-
-The open points were read by hand later; see the end of this file.
-
-The scan did not find where this game keeps the buttons, so nothing can be said about secret codes. The code has to be read by hand.
+Pad routine: bank 7 $CA1F. Buttons in `$0328` (held) and `$032A` (new); controller 2 in `$0329`, which nothing uses.
 
 ### Buttons, read by hand
 

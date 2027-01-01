@@ -29,9 +29,9 @@ Confirmed: tried in the emulator. (The screen with the water was reached there w
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $E000, RESET $E141, IRQ $8000.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $E73E. Buttons in `$15`, `$16`.
+Pad routine: the controllers are read at bank 7 $E73E. `$04` / `$05` = held buttons of controller 1 / 2, `$0356` / `$0357` = new.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Text CHEAT POWER
@@ -63,3 +63,5 @@ Seen in MesenCE (26 December 2026): `$0307` was set to 0 by hand. In the first l
 Seen in MesenCE (26 December 2026): on screen `$47` = 4 with `$0346` = 1 (this makes `$07DF` = 1 when the screen is entered, $FAFB) and `$0307` = 6, the five lives of one game took `$0307` from 6 to 1 by drowning. In another run with `$0307` = 2 the second fall made it 0: lives gone, GAME OVER, then the page CHEAT POWER, and in the next game A on controller 2 went to the next screen. How a player opens the way out of that screen (bit 0 of `$0346`) was not followed.
 
 Seen in MesenCE (26 December 2026): with `$0307` = 0 by hand, in the first level: Start on controller 2 changed `$07DF` from 0 to 1 and back, A went to the next screen (`$47` = 1), B back (`$47` = 0), and Select ended the level (`$7C` = 1, a street with a yellow car).
+
+Read again on 31 December 2026: the buttons are not in `$15` / `$16`, as the first scan thought; those are only used while reading. Controller 2 (`$05`, `$0357`) is looked at only at bank 7 $E509 to $E53E, the cheat power. The other places are play, the screens between the levels and the list of the best. Reset ($E141) looks at no buttons, and it sets `$0307` back to 6.

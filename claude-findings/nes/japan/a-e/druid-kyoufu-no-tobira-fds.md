@@ -37,7 +37,13 @@ Confirmed: tried in the emulator with the golem.
 
 After the game your points give you a rank, and the ending depends on it. Hold **A** on **controller 2** while the page with the points goes over to the ending. You get the ending of the best rank, whatever your points are.
 
-Partly confirmed: with the worst rank set by hand the game chose the best ending with A held and the worst without. The pictures of the endings did not appear in the emulator.
+There are three endings:
+
+- best rank: a castle, and YOU BECAME THE LIGHT MASTER
+- middle ranks: the druid and the golem in a green field with a rainbow, COMING SOON
+- lowest ranks: a dark picture with only the clothes left, BUT YOU DID NOT ... THE LIGHT MASTER
+
+Confirmed: tried in the emulator. With the same points, A held gave the best ending, and without it the middle one came. The last stage and the win over the last enemy were set by hand. The lowest ending was seen with the rank set by hand.
 
 ### Leftover: a combination at the end
 
@@ -47,7 +53,7 @@ At the end of the ending for the lowest ranks the game looks for **A + B + Start
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code; run in MesenCE, except the pictures of the ending.**
+Status: **from code; run in MesenCE.**
 
 Pad routine: the disk system BIOS reads the controllers. Buttons in `$F8`, `$F7`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -68,3 +74,5 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 - `$040E` = 8 at $DA79 by hand starts the last stage. After a death (`$A3` = 0 by hand) $B8A7 ran with A + Down + Right held at the fourth death and the energy was $12; without the buttons $B8D1 ran. With B + Down + Left $C4BB ran and the message appeared.
 - With no golems and `$0511` = 2 by hand, B with `$F8` = $0B called a golem and `$0423` became $FF; B alone did nothing.
 - Ending: `$62F0` = $11 by hand loads the page with the points. It crashed at first, because it switches the NMI on at $A038 while `$0100` is 0; with `$0100` = $C0 by hand the page came. With the rank `$AB95` = $0F and `$A003` = 7 by hand the ending was loaded with `$07FF` = 0 (A held on controller 2) or $0F (nothing held). The picture then stayed on the druid with rests of the loading text.
+
+Seen in MesenCE (31 December 2026): `$040E` = 8 at $DA79 and, in the last stage, `$62F0` = $0E by hand (the last enemy is beaten). At NOW LOADING the disk must be taken out and put in again as side A, even if side A is in already; this was missing in the test above, so the picture stayed on the druid. Then the page with the points, ENTER YOUR NAME, NOW SAVING, side A once more, and the ending. Rank from the real points: `$07FF` = 5, $A826. With A held on controller 2: `$07FF` = 0, $A7C8. With `$AB95` = $0F by hand: $A861.

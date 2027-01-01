@@ -88,3 +88,7 @@ stage), Start begins, and holding Select + Up with Start also sets `$4C`. Nothin
 ### Reset
 
 RESET clears the zero page without looking at the pad. No Reset counter.
+
+### The Japanese disk version
+
+The [Japanese disk](../../japan/f-j/gunsmoke-fds.md) has the same two lists. There the first code gives 400 shots, and the second one only shows the words ORE GA WARUKATTA ("It was my fault"). The disk also has a code to go on after GAME OVER; its list is not in the American ROM.

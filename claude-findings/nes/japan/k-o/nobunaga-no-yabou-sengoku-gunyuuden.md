@@ -25,6 +25,8 @@ Confirmed: tried in the emulator with the first release. Rev 1 has the same code
 
 ## Technical details
 
+The script language of this game is explained in [koei/README-script.md](../../koei/README-script.md). `claude-findings/nes/koei/koei.py` decodes all its 863 routines.
+
 Mapper 5, 16x16K PRG, 16x8K CHR. NMI $F62D, RESET $F500, IRQ $FF22.
 
 Status: **read in the code; the music test was run in MesenCE (first release).**

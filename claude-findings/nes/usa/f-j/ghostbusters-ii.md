@@ -18,9 +18,9 @@ Tried, but it did not work: nothing changed in the emulator, and the code shows 
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $FEF0, RESET $8000, IRQ $FFF5.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $DE85. Buttons in `$0320`, `$0323`.
+Pad routine: the controllers are read at bank 7 $DE85. `$0320` = held buttons of the player whose turn it is, `$0323` = of the other one (they change places by `$0523`).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Stage choice (no effect, see below)
@@ -36,3 +36,5 @@ Correction: Select + Right alone only sets `$42` to 1. **A** must be pressed as 
 ### Read again in the code (26 December 2026)
 
 Bank 7 $E455 runs in every frame while bit 7 of `$0525` is set. But `$40` is read nowhere else in the program, and `$41`, the other half, is never anything but 0. So it is not a stage choice, only a leftover. Nothing to test.
+
+Read again on 31 December 2026: the other places with `$0320` are play, the pictures between the stages and the menus, each for one button. Bank 7 $E2CC (Select on `$0323`) needs `$41`, which is always 0, so it is also a leftover. No other code was found.

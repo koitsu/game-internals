@@ -32,13 +32,28 @@ Switch the test buttons on, then press **B + Select + Left** on controller 2. Al
 
 Confirmed: tried in the emulator.
 
+### Nine ships
+
+1. Switch the test buttons on.
+2. In the caves, where you see your ship from the side, press **B + Select + Left** on controller 2. You now have 9 ships. You can do it again at any time.
+
+Confirmed: tried in the emulator (3 ships became 9). Without these buttons the number stayed.
+
+### From cave to cave without the fight in space
+
+1. Switch the test buttons on.
+2. In the caves press **A + Up + Right** on controller 2. You hear a sound.
+3. Go on to the end of the cave. The next cave begins at once, and the flight through space between them is left out.
+
+Confirmed: tried in the emulator, but the end of the cave was brought near by hand. Without the buttons the flight in space came as usual.
+
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $C2A0, RESET $8000, IRQ $D36F.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 1 $D862. Buttons in `$47`, `$48`.
+Pad routine: the controllers are read at bank 1 $D862. `$47` = held buttons of controller 1, `$48` = of controller 2.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Two cheats
@@ -69,3 +84,13 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 To test: in the game, controller 2: Select + Down held, B three times, let go: `$39` = 3. Take a hit, B + Select + Left: `$D4` = 0. A + Start + Right: `$18` bit 0 set, the stage ends.
 
 Seen in MesenCE (26 December 2026): controller 2, Select + Down held, three times B, all let go: `$39` = 3. `$D4` was set to 3 by hand; B + Select + Left made it 0. A + Start + Right: the view changed to the ship from outside and the stage was over. Without the first step the same buttons did nothing (`$D4` stayed 3 and the stage went on).
+
+### The two combinations in the caves
+
+- Bank 1 $F1FF: `$48` = $62 sets `$65`, the number of ships, to 9. ($EC63 gives 3 at the beginning, $DDEE takes one away.)
+- Bank 1 $F1F2: `$48` = $89 sets bit 7 of `$03A6`. At the end of the cave ($F711) $F5E9 looks at it: if it is set, the stage `$5F` goes up by 1 and the next cave is built ($F639, one more ship). If not, or after the last stage, $F60C ends the scene, and the view from the ship comes. $E18A looks at the same bit.
+- A + B + Down on controller 1 at $DD00 (two values are written to `$0651` and `$0652`, which are read nowhere) only moves a group of sprites to other places. What they show was not followed.
+
+Seen in MesenCE (31 December 2026): test buttons on (`$39` = 3), A + Start + Right to get into the first cave. B + Select + Left: `$65` from 3 to 9, and 9 on the screen. A + Up + Right: `$03A6` = $FF; then `$064B`, the place in the cave, set to $F0 by hand: $F5F5 ran and a brown cave came. Control run without A + Up + Right: $F60C ran and the big ship in space came.
+
+Read again on 31 December 2026: the other places are flying, shooting and the pause. Controller 2 is looked at only for these combinations.

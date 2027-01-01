@@ -39,6 +39,13 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
+### The boss of the eighth island gives up
+
+1. When its boss appears, tap **Select** again and again. It works for about one second, and again each time the boss changes its direction.
+2. One hit is now enough.
+
+Not tried in this version: this comes from reading the code. The code is the same as in the [Japanese version](../../japan/p-t/rainbow-islands-the-story-of-bubble-bobble-2.md), where the button was tried.
+
 ## Technical details
 
 Mapper 2, 8x16K PRG, CHR RAM. NMI $E74C, RESET $DE59, IRQ $E796.
@@ -103,3 +110,7 @@ Seen in MesenCE: `$24` becomes 7. The player walks further in the same time, and
 ### Reset
 
 $DE59 starts over. No warm-boot check.
+
+### Select against the boss of world 8
+
+Bank 5 $A102, as in the Japanese version: a new press of Select (`$F5` = $20) sets `$38`, the energy of the boss, to 1. It runs from $9FE3 while bit 2 of `$39` is set. The table of the bosses at $8052 is also the same. Read on 31 December 2026, not run.

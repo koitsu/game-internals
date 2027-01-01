@@ -37,7 +37,7 @@ Confirmed: tried in the emulator. The warning and the number before the bite com
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $F6D0, RESET $F67A, IRQ $F67A.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $F4D1. Buttons in `$17`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -54,12 +54,6 @@ What the number stands for was not worked out.
 
 Seen in MesenCE (26 December 2026): the name HBMAX is accepted (`$9C` = 1). Down goes through the letters, Right goes to the next letter, A ends the name. What the number shows during fishing was not looked at.
 
-### Words compared with memory
-
-Most of these are marks that show if the memory survived a reset (kept high score) or belongs to this game:
-
-- bank 6 $AE64: "HBMAX  "
-
 ### Read again: what the name does
 
 - **Throw** ($CB83): the power bar `$03F1` runs up to $40 and down again. A takes the value of the moment. With `$9C` set, Start puts $40 there ($CB92): the full power. Without the name Start does nothing.
@@ -74,3 +68,5 @@ Seen in MesenCE (26 December 2026): name HBMAX, beginner tournament, first throw
 It is drawn with a point before the last digit ($D2AF): 0.0 to 12.7. Before the bite $D25D shows `$03C7`, worked out from your last 32 moves (`$03A5`, $D337). In the fight the bar shows `$040B` / 2, how tired the fish is ($C16E).
 
 Seen in MesenCE (26 December 2026): a hooked fish made by hand (`$03F3` = 2, `$03F7` = 0, `$03F6` = 0, `$0407` = 3, `$040E` = 1; the game's own routine $DBD4 did the rest), A held. With `$9C` = 1: `$0411` = $13, `$03C7` = 9, 0.9 on the screen; later $37, $1B and 2.7. With `$9C` = 0 the screen stayed at 0.0.
+
+The Japanese game, [The Black Bass](../../japan/a-e/black-bass.md), does not have the name HBMAX: the letters are not in its program, also not with another letter table.

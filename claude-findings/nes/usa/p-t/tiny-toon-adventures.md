@@ -21,16 +21,10 @@ The [Japanese version](../../japan/p-t/tiny-toon-adventures.md) has a second cod
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $FE70, RESET $FDB7, IRQ $FA22.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $FF81. Buttons in `$0540`, `$00`.
+Pad routine: the controllers are read at bank 7 $FF81. `$48` / `$F8` = new buttons of controller 1, `$4A` = held, `$F9` = new of controller 2.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Words in the program
 
@@ -43,3 +37,5 @@ Bank 7 $CE6C compares the new presses with the table $CEDB. The result goes to `
 To test: watch `$25` = 1.
 
 Seen in MesenCE (26 December 2026): STAGE SELECT 1 opened; `$25` = 1. The start of a later stage was not tried.
+
+Read again on 31 December 2026: the title compares the presses three times ($CE6C, `$05A6`-`$05A8`), as if there were three codes, but all three pointers at $CED5 lead to the same list $CEDB and all three results are 1. So the American version lost the other codes. Select on STAGE SELECT would switch "no damage" (bank 0 $BF4F, `$07EF`), but only with bit 7 of `$25`. Reset ($FDB7) only looks at `$07FE` / `$07FF` = $71 $9F, the mark that the memory is still good. No other code was found.

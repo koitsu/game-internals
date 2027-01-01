@@ -31,22 +31,14 @@ Confirmed: tried in the emulator. (The world was set by hand there.)
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code; both codes were run in MesenCE.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at file 1 $63B2, file 4 $8A61. Buttons in `$25`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### First reading of $8A01 (wrong, see the end)
-
-After a game over (`$28` = 4) hold **Up + Left**: file 4 $8A01 sets `$E4` to 2 and starts again at $8015; without the buttons `$E4` gets another value. It looks like a continue, but what the 2 stands for was not proved.
-
-### Other places with more than one button
-
-- file 4 $8A01: `lda 25; and #0A; cmp #0A; bne 8A0B; ldx #02; stx E4; jmp 8015; rts` (Up + Left)
-
 ### Read again: the continue is A + Start
 
-File 4 $89DE: `$E2` other than 0 means game over, `$29` other than 0 means Start was pressed. Then `$25` is looked at once: with A held `$E2` = 0 and `$EE` stays; without A `$EE` = 0 as well. `$EE` is the number of the world (0 to 7; $8041 goes to the ending at 8). So the continue is **A**, not Up + Left as the section above says.
+File 4 $89DE: `$E2` other than 0 means game over, `$29` other than 0 means Start was pressed. Then `$25` is looked at once: with A held `$E2` = 0 and `$EE` stays; without A `$EE` = 0 as well. `$EE` is the number of the world (0 to 7; $8041 goes to the ending at 8). So the continue is **A**.
 
 Up + Left also needs `$28` = 4. `$28` goes up by 1 with each press of B ($8ACA; cleared at $9129 when the game is over). It makes `$E4` 2 instead of 1.
 
@@ -57,3 +49,5 @@ To test: lose in world 2 or later, GAME OVER, hold A, press Start: `$EE` keeps i
 $89C4 to $8A0D is the same routine as in 3-D WorldRunner (bank 6 $88D4). $A2F1 copies `$E4` to `$70`, and `$70` is added to the distance of every object ($A7EB and about 25 other places). So 2 is double speed. `$E2` is set at power-on ($800E) as well as after a game over ($9123), so both codes work on the first title too. `$28` counts the presses of B and must be exactly 4.
 
 Seen in MesenCE: BBBB, then Up + Left + Start: `$E4` = 2 and `$70` = 2 in play; Start alone: both 1. With `$EE` = 3 set by hand on the title, A + Start began at WORLD 4-1, Start alone at WORLD 1-1. Side B was put in at $629F.
+
+Select on the title (`$2A`, $89C7) switches the 3-D picture (`$EF`) on and off; this is an ordinary function.

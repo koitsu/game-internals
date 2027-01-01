@@ -8,15 +8,17 @@ Kero Kero Keroppi no Daibouken (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $A2A5, RESET $A96B, IRQ $AA8C.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
 Pad routine: the controllers are read at bank 0 $A32B. Buttons in `$6A`, `$18`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 The seven codes at bank 1 $C817 have six digits (0, 1 or 2; the first is 000202) and are the ordinary passwords of the stages.
+
+The other button tests are the menus, the pause (Start), walking and jumping. The list of passwords has only these seven codes.

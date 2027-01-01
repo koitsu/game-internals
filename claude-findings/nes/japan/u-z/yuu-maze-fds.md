@@ -8,29 +8,35 @@ Yuu Maze (Japan).fds
 
 ## Secrets
 
-No secret was found. ROUND SELECT belongs to the ordinary part of the game where you make your own mazes: choose EDIT on the title menu, then EDIT again, and pick one of 5 rounds to change.
+### Give a life to the other player
 
-The rest of the game was only checked by a script, and nothing was tried in the emulator.
+Only in a game for two players.
+
+1. One player has lost all lives, and the other has at least one life left besides the one in play.
+2. Press **Select** on controller 1.
+3. One life goes over to the player who had none, and that player is back in the game.
+
+It works in both directions, but always with controller 1. You can do it again whenever a player is out.
+
+Confirmed: tried in the emulator in both directions; the lives were set to none by hand.
+
+ROUND SELECT is not a secret. It belongs to the ordinary part of the game where you make your own mazes: choose EDIT on the title menu, then EDIT again, and pick one of 5 rounds to change.
 
 ## Technical details
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
 Pad routine: the disk system BIOS reads the controllers. Buttons in `$F5`, `$F7`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
-
-The open points were read by hand later; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Words in the program
-
-These words were found as text: ROUND SELECT. They can be part of an ordinary menu; no button code that leads to them was found.
-
 ### ROUND SELECT
 
 The text is in the file MAIN_PRG at $BCD9, after the texts of the title menu ($BC4A) and of the edit menu ($BC94). The three screens are states 1, 2 and 3 of the list $AB47 (state in `$40`). On the edit menu the first line leads to state 3 (table $BA33 `03 06 06 0A 87 01`), and a round from 1 to 5 there leads to state 4, the editor ($B9C2-$BA17). In all menus Select moves the marker and Start chooses (`$F5`).
+
+### Giving a life
+
+File 19 $646B, called at $6153: only with two players (`$42`) and when Select is new in `$F5`. If `$47` (lives of player 1) is 0, or else if `$48` (player 2) is 0, one life is taken from the other, who must have 2 or more, and that player's state `$0400` or `$0401` is raised by 1.
+
+Seen in MesenCE (31 December 2026), 2P START, round 1, lives 3 and 3: `$48` = 0 by hand, Select: 2 and 1. `$47` = 0 by hand, Select: 1 and 2. Control runs: without Select 3 and 0 stayed; with `$47` = 1 and `$48` = 0, Select did nothing.

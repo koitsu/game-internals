@@ -14,23 +14,27 @@ Yume Koujou Doki Doki Panic (Japan) (DV 2).fds
 
 ## Secrets
 
-### Another face with the microphone
+### Look at me
 
 For this you need controller 2 of a real Famicom, which has a microphone.
 
-During play, hold **A** on **controller 2** and make noise in the **microphone**. For about one second your character gets another picture for the head. It does not work while you carry something.
+During play, hold **A** on **controller 2** and make noise in the **microphone**. For about one second your character turns the head and looks straight at you. It does not work while you carry something.
 
-Not tried yet: this comes from reading the game's code. The tries in the emulator did not get as far as the game itself, so nobody has seen what the picture looks like.
+Confirmed: tried in the emulator with the first of the four characters (the boy).
 
 ## Technical details
 
-Status: **read in the code.** MesenCE was run, but the tries did not reach play.
+Status: **read in the code; confirmed in MesenCE.**
 
 Buttons: `$F5` / `$F6` new, `$F7` / `$F8` held (controller 1 / 2). Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Code
 
 - File 2 $8912: when `$04FE` is 0 and bit 7 of `$F8` (A on controller 2) is set, bit 2 of $4016 is read up to 40 times. If there is noise, `$04FE` = 40 (64 frames).
-- $8930: `$04FE` counts down. If `$9C` = 0 (nothing in the hands) and `$C7` is less than 3, the two sprites at `$0220` / `$0224` get the tile number at $ADA3 and move by the number at $890B + `$8F` (the character).
+- $8930: `$04FE` counts down. If `$9C` = 0 (nothing in the hands) and `$C7` is less than 3, the two sprites at `$0220` / `$0224` get the tile number at $ADA3 ($B0) and move by the number at $890B + `$8F` (the character).
 
 In [Super Mario Bros. 2](../../usa/p-t/super-mario-bros-2.md), the American game made from this one, the microphone does not exist.
+
+### Seen in MesenCE
+
+Seen in MesenCE (31 December 2026): version DV 1, chapter 1-1. With A held on controller 2 and noise, $892A ran, `$04FE` went from $40 down, and the head was drawn from the front. With noise but without A nothing changed. The same code is in DV 2, which was not run.

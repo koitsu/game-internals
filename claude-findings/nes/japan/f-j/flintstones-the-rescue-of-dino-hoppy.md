@@ -17,6 +17,15 @@ Flintstones, The - The Rescue of Dino & Hoppy (Japan).nes
 
 Confirmed: tried in the emulator.
 
+### Finish a stage or stop the picture (only with NOHIT)
+
+Start the game from DEBUG MODE with **NOHIT**. Now controller 2 works too:
+
+- **Up** ends the stage at once, as if you had finished it.
+- **B** stops the game. **A** then goes on by one picture, and faster while you hold it. **B** again lets the game run.
+
+Confirmed: tried in the emulator. With NORMAL the same buttons did nothing. The single pictures with A come from reading the code.
+
 ### Test mode (choose the stage)
 
 1. On the title screen press **Select** once.
@@ -28,16 +37,10 @@ Confirmed: tried in the emulator.
 
 Mapper 48, 8x16K PRG, 32x8K CHR. NMI $FA52, RESET $F867, IRQ $01FD.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $D502. Buttons in `$E0`, `$03AF`, `$041B`, `$10`, `$03F7`, `$E1`.
+Pad routine: the controllers are read at bank 7 $D502. `$E0` / `$E1` = new buttons of controller 1 / 2, `$E2` / `$E3` = the same with repeat.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Places with more than one button
 
@@ -71,3 +74,11 @@ Number screen: bank 4 $8866, `$03C0` = 0 to 99. Start puts the stage into `$05E5
 To test: watch `$06AB`, `$0306` and `$05E5`.
 
 Seen in MesenCE (26 December 2026): DEBUG MODE opened with the choices NORMAL and NOHIT, TEST MODE with the number 00. A game was not started from there.
+
+### Controller 2 with NOHIT
+
+`$0306` = 1. Bank 5 $83B2: Up new on controller 2 sets `$0300` = $40 (stage finished). Bank 4 $8142: B sets `$0310` = 1 and the game waits; A (`$E3`) lets one picture through, B again puts `$0310` back to 0.
+
+Seen in MesenCE (31 December 2026): DEBUG MODE, NOHIT, stage 0. B on controller 2: `$0310` = 1, again B: 0. Up: `$0300` = $40, then the scene after the stage and the map, `$0304` = 1. Control run with NORMAL: `$0310` and `$0300` stayed 0 and the stage went on.
+
+The [American version](../../usa/f-j/flintstones-the-rescue-of-dino-hoppy.md) has most of these routines, but there the title jumps over the check of the code.

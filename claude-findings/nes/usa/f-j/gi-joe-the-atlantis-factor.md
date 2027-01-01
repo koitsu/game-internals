@@ -18,20 +18,13 @@ Tried, but it did not work: it is blocked in the finished game (found by reading
 
 Mapper 4, 8x16K PRG, 32x8K CHR. NMI $F3C1, RESET $F336, IRQ $F9CF.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; the only code found is switched off.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game (enemies, levels) was not read line by line. No comparison with a special password was found, but the password routine itself was not read. Nothing was run.
 
 Pad routine: the controllers are read at bank 7 $F9C2. Buttons in `$E6`, `$5A`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Password screen shortcut (wrong place, see below)
+### The switched-off test button
 
-On the password screen **Select + Left** sets `$BB` to $21. With one of its three high bits set, bank 6 $8350 no longer lets the time or the energy run down there. What the mode is was not worked out.
+Bank 6 $8382: `lda #$00; beq $8392` always jumps over the next check: `$5A` and $22 = $22 (Select + Left), which would set `$BB` = $21, the value for a finished area. With one of the three high bits of `$BB` set, bank 6 $8350 no longer lets the time or the energy run down.
 
-### Other places with more than one button
-
-- bank 6 $9FCD: `lda E6; and #84; cmp #84; bne A03C; lda #01; sta 4B; jsr D25D; lda 46` (A + Down)
-- bank 6 $8386: `lda 5A; and #22; cmp #22; bne 8392; lda #21; sta BB; rts; lda 074A` (Select + Left)
-
-### Read again in the code (26 December 2026)
-
-Bank 6 $8382: `lda #$00; beq $8392` always jumps over the check of Select + Left. The place is part of the game loop, not of the password screen. `$BB` = $21 is the value for a finished area; that is why time and energy stop then. Nothing to test.
+The place is part of the game loop, not of the password screen. The other uses of `$5A`, `$5C`, `$E6` and `$E7` are menus, the map, the choice of the team (bank 6 $8F42) and the talks.

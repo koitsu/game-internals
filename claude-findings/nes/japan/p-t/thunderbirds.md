@@ -8,21 +8,46 @@ Thunderbirds (Japan).nes
 
 ## Secrets
 
-### Stage skip
+### The makers' menu: CONFIGURATION MODE
 
-1. In a stage pause the game.
-2. Hold **A + B + Select + Up + Left**.
-3. Press **Start**. The stage should end.
+1. Hold **Up + Left** on controller 1 and switch the console on (or press Reset). Keep holding for about a second. The screen stays black.
+2. Let go. Now press **A**, then **B**, then **Select**, one after the other. Any other button starts the normal game.
+
+A menu appears:
+
+| Line | What it is |
+|---|---|
+| STAGE | where the game begins |
+| RANK | EASY, NORMAL or HARD |
+| DATE | the number of days, normally 60 |
+| ENERGY | 00 to 255 |
+| MUSIC, SOUND | a number to listen to, with **A** |
+| EXIT | press **A** here to begin |
+
+**Up** and **Down** choose a line, **Left** and **Right** change it.
+
+Some numbers for STAGE: 01 a page with all letters, 04 the normal start, 07 the title, 08 the password page, 09 the map of the world, 10, 13 and 17 a mission (10 and 17 after a short talk).
+
+Confirmed: tried in the emulator; the STAGE numbers were tried in the Japanese version. Without Up + Left at power-on the same buttons do nothing special. What ENERGY changes was not found out, and MUSIC and SOUND are from the code only.
+
+### Skip a stage
+
+1. In a stage press **Start** to pause.
+2. Hold **A + B + Select + Up + Left** and press **Start**. The stage should end.
 
 Tried in the emulator: the game accepts the combination in the first flying stage. The end of the stage itself was not seen here, but in the American version the mission ended at once.
 
-The rest of the game was only checked by a script, so other secrets may have been missed.
+The American version has both codes too.
+
+### Stop the story
+
+Hold **B + Select**, and nothing else, during the talks and story pictures. By the code they stand still until you let go. From the code only, not tried.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $D1A9, RESET $D000, IRQ $D240.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $D498. Buttons in `$7D`, `$7E`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -33,9 +58,14 @@ Pause the game and hold **A + B + Select + Up + Left** (`$7E` = $EA), then press
 
 Seen in MesenCE (26 December 2026): the combination in the pause of the first flying stage sets bit 7 of `$87` ($80), as in the American version, where the mission then ended at once. The end of the stage itself was not seen here.
 
-### Other places with more than one button
+### CONFIGURATION MODE
 
-- bank 7 $D0A7: `lda 7E; cmp #0A; beq D0B0; jmp D0D8; lda #00; sta 7D; lda 7D; beq D0B4` (Up + Left)
-- bank 7 $D95D: `lda 7E; cmp #60; beq D9A8; jsr DA01; jsr DA6B; txa; pha; tya` (B + Select)
-- bank 7 $D9AB: `lda 7E; cmp #60; beq D950; lda 0147; and #80; bne D9D4; jsr DABD; cmp #F2` (B + Select)
-- bank 7 $DDD0: `lda 7E; eor #EA; bne DDDC; lda 87; ora #80; sta 87; jmp DDB6; lda #04` (A + B + Select + Up + Left)
+- Right after Reset bank 7 $D0A7 looks at the held buttons `$7E`. If they are exactly $0A (Up + Left), it waits for three new presses in `$7D`: $80 (A), $40 (B), $20 (Select). Then `$83` = 0 instead of 4.
+- `$83` is the number of the script that the game begins with (bank 7 $D929). Script 0 is the menu. Its lines change `$83` (STAGE), `$A6` (RANK), `$016C` (DATE), `$0169` (ENERGY), `$0153` (MUSIC) and `$0154` (SOUND).
+- Bank 7 $D95D and $D9AB: while `$7E` = $60 (B + Select) the wait routine of the scripts never ends.
+
+Seen in MesenCE (31 December 2026): Up + Left at Reset, then A, B, Select: `$83` = 0 and the menu. STAGE 02, 03, 05 to 18 were started with A on EXIT; 02, 03 and 05 showed a black screen for the first 1000 frames.
+
+### Passwords
+
+The three numbers are only decoded into flags of the missions and checked (script in bank 6); no special password is compared there.

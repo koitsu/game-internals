@@ -18,9 +18,9 @@ Tried, but it did not work: they are blocked in the finished game. On the passwo
 
 Mapper 4, 8x16K PRG, 32x8K CHR. NMI $EF46, RESET $EED2, IRQ $F34C.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $F339. Buttons in `$EA`, `$5E`.
+Pad routine: the controllers are read at bank 7 $F339. `$5E` = held buttons of both controllers together, `$60` = new; `$EA` / `$EB` = held / new in play.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Password screen shortcuts (wrong place, see below)
@@ -38,3 +38,5 @@ Seen in MesenCE (26 December 2026): on the password screen both combinations tak
 ### Read again in the code (26 December 2026)
 
 Bank 6 $80C6: `lda #$00; and #$08; beq $80EC`. This always jumps over both button checks. The byte after `lda` was the switch of the makers. The place is part of the game loop ($807A), not of the password screen. `$BF` = $81 is the value for a lost man, $21 for a finished area. Nothing to test.
+
+Read again on 31 December 2026: the other places are menus, the password screen, choosing the team and play. A + Down (bank 6 $983D and $A5B6) is only a jump down from a ledge. Reset ($EED2) looks at no buttons. No other code was found.

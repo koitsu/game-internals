@@ -34,16 +34,10 @@ LEVEL SELECT is an ordinary menu of the game, not a secret. The [American versio
 
 Mapper 1, 2x16K PRG, 4x8K CHR. NMI $C055, RESET $BFD0, IRQ $C0C1.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 1 $C203. Buttons in `$04`, `$06`, `$07`.
+Pad routine: the controllers are read at bank 1 $C203. `$04` / `$05` = new buttons of controller 1 / 2, `$06` / `$07` = held.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Words in the program
 
@@ -63,3 +57,5 @@ To test: watch `$48` for $1D and $1E.
 Seen in MesenCE (26 December 2026): SOUND TEST with BGM 1 to 3, GAME OVER, WIN, MENU, VICTORY and EXIT opened; `$48` = $1D.
 
 Seen in MesenCE (26 December 2026): DEMO TEST (`$48` = $1E) opened; the line ENDING played a scene with two people on a stage and an audience.
+
+Read again on 31 December 2026: the other places are the menus and the game. The title looks at controller 2 only for these two tests. Reset ($BFD0) looks at no buttons.

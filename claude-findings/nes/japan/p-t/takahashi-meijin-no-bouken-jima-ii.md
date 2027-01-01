@@ -8,36 +8,59 @@ Takahashi Meijin no Bouken-jima II (Japan).nes
 
 ## Secrets
 
-### Test menu
+Both are the same in the American version, [Adventure Island II](../../usa/a-e/adventure-island-ii.md).
 
-1. On the title screen press **Right, Left, Right, Left, A, B, A, B**. These must be the first buttons you press there. If you press a wrong one, press Reset and try again.
-2. TEST MODE opens. **Up** and **Down** choose a line, **A** starts it. There are pictures, sounds, the ending, the staff list, a jump to any stage (WARP) and items.
+### Choose the island
+
+1. On the title screen wait until START and CONTINUE are shown.
+2. Press **Right, Left, Right, Left, A, B, A, B**. These must be the first eight buttons that you press there. If you press a wrong one, press Reset and try again.
+3. A list of the eight islands opens (ワールド セレクト モード). **Up** and **Down** choose, **A** starts on that island.
+
+After a game over on the second island or later the code does not work until you press Reset.
 
 Confirmed: tried in the emulator.
+
+### Keep your items when you continue
+
+First you need a prize from one secret room. It is in one stage of the first island (しだのもり じま). That stage is a cave, and you can miss it, because the way over the island depends on the exits that you take.
+
+**Get the prize:** the hidden entrance is on the ground in the late part of the cave, just after a step down. Jump about there until something pops out, and touch it. The room can be used only once.
+
+**Use it:** after a game over choose CONTINUE on the title screen, hold any **direction** and press **Start**. You keep all your stored items.
+
+It works until you choose START, press Reset or switch off.
+
+Confirmed: the second part was tried in the emulator, with the prize, the items and the line CONTINUE set by hand. Without a direction, or without the prize, all items were lost. The secret room was not visited in this version; its place is taken from the code and from the American version, which has the same one.
+
+### Leftover
+
+Several test menus of the makers are still in the game (pictures, sounds, ending, staff list, a jump to any stage, items), but no way to open them was found.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $E0CF, RESET $FFAE, IRQ $E163.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $E1C2. Buttons in `$00`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Result: no secret button code found
+### Choose the island
 
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
+- Bank 5 $9191 (called at $8A4E while `$D0` is less than 2) writes the first eight new presses (`$65`) to `$0320` (counter `$DF`) and compares them with the table $879E (runs at $A79E) `01 02 01 02 80 40 80 40`. If they are right, `$70` = $0B and `$71` = $0A: the list of the islands. $B817: `$D0` = line + 1.
+- Correction: an earlier version of this file said that the code opens TEST MODE. That menu is another one, see below.
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Seen in MesenCE (26 and 31 December 2026): the code opens the list with eight islands; `$DF` = 8, `$70` = $0B.
 
-### Words in the program
+### Keep the items
 
-These words were found as text: DEBUG, SCENE SELECT, TEST MODE. They can be part of an ordinary menu; no button code that leads to them was found.
+- Bank 5 $8AE5: with CONTINUE (`$D8` not 0) and Start, $AB04 clears the five item counts `$07C8`-`$07CC`, unless a direction is held (`$67`) and `$03D0` is not 0.
+- `$03D0` is set only at $B33B, prize 9 of the secret room, which is given if the room was entered from scene $20 (`$03D4`) and `$03D0` is still 0 ($B38B). START clears it ($8AD2).
+- The tables with the scenes of the eight islands (bank 5 $A43E) and the objects of scene $20 are the same bytes as in the American version: scene $20 is only on the first island, at map position $12.
 
-### Secret: test menu
+Seen in MesenCE (31 December 2026), `$D8` = 1 and two of each item set by hand: with `$03D0` = 1 and Right + Start all stay at 2; with Start alone, and with `$03D0` = 0 and Right + Start, all become 0.
 
-Bank 5 $9190 (called at $8A4E while `$D0` is less than 2) writes the first eight presses to `$0320` (counter `$DF`) and compares them with the table $879E `01 02 01 02 80 40 80 40`. If they are right, `$70` = $0B and `$71` = $0A: TEST MODE, bank 5 $B772-$B82D (OBJ, CHA, SOUND, ENDING, STAFF, WARP, ITEM and an eighth line).
+### Menus that cannot be opened
 
-To test: watch `$DF` = 8, then `$70` = $0B.
-
-Seen in MesenCE (26 December 2026): the code opens ワールド セレクト モード (world select mode) with eight islands; `$DF` = 8, `$70` = $0B.
+- $8A6C and $8A75 would open the scene menu (`$70` = $0B, `$71` = 0) and another island menu (`$71` = 5), but nothing calls them. TEST MODE (`$70` = $0C: OBJ, CHA, SOUND, ENDING, STAFF, WARP, ITEM) is reached only from there with Select.
+- The word DEBUG FL is the flag `$F8`. Only those menus set it ($B517, $B6A7). With it Select freezes the game, A on controller 2 goes on by one frame ($F4DF) or switches a colour editor in the pause ($F5D6), and B on controller 2 changes the player (bank 6 $AA7B).

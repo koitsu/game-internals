@@ -17,20 +17,24 @@ Flintstones, The - The Surprise at Dinosaur Peak! (USA).nes
 
 Confirmed: tried in the emulator.
 
+### Buttons of the makers on controller 2
+
+These work only in a game that you began with **NOHIT** in DEBUG MODE. All are on **controller 2**.
+
+- **Up**: the stage is finished at once.
+- **Down**: GAME OVER at once.
+- In the pause (**Start** on controller 1) **A**: the game moves on by one frame. Hold A, and it runs in slow motion.
+
+Confirmed: tried in the emulator. With NORMAL instead of NOHIT, Up did nothing.
+
 ## Technical details
 
 Mapper 4, 8x16K PRG, 32x8K CHR. NMI $F9D0, RESET $F7C1, IRQ $01FD.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $D330. Buttons in `$0102`, `$10`.
+Pad routine: the controllers are read at bank 7 $D330. `$0100` / `$0101` = held buttons of controller 1 / 2, `$0102` / `$0103` = new, `$0104` / `$0105` = new or repeated.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Places with more than one button
 
@@ -50,3 +54,10 @@ The text TEST MODE is still there, but only one code is left, so it cannot be re
 To test: watch `$06D0`, `$0305` and `$05FB`.
 
 Seen in MesenCE (26 December 2026): DEBUG MODE opened with the choices NORMAL and NOHIT. A game was not started from there.
+
+### Controller 2 in the NOHIT game
+
+- Bank 5 $8298, in play: with `$0305` other than 0, Up new on controller 2 (`$0103`) puts $40 into `$0300` (stage finished). Down puts 0 into the lives `$0304` and 8 into `$0300` (life lost).
+- Bank 4 $8121, in the pause: with `$0305` other than 0, A new or repeated on controller 2 (`$0105`) leaves the pause loop for one frame; `$031E` stays 1, so the pause goes on in the next frame.
+
+Seen in MesenCE (31 December 2026): DEBUG MODE, NOHIT, number 00. Up: `$0300` = $40, and the scene after the stage came. Down: `$0304` = 0 and the screen CONTINUE? with GAME OVER. Pause with Right held on controller 1: with A held on controller 2 Fred walked slowly, with single presses step by step, without A he stood still. Control run with NORMAL: Up on controller 2 changed nothing.

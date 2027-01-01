@@ -22,7 +22,7 @@ The rest of the game was only checked by a script, so other secrets may have bee
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C008, RESET $C154, IRQ $C991.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $CD02. Buttons in `$22`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -33,9 +33,10 @@ After the GAME OVER screen the program jumps to bank 3 $B85A, reads the pad once
 
 The 30 bytes that the program decodes (exclusive or with $55) are the hidden text **COPYRIGHT TRIFFIX 1991**. So the combination shows a copyright notice, it is not a cheat. 
 
-### Other places with more than one button
-
-- bank 3 $B86D: `lda 22; cmp #A8; bne B8B3; jsr FC4F; ldx #1D; lda B908,x; eor #55; sta 0200,x` (A + Select + Up)
-- bank 7 $C911: `lda 22; and #C6; cmp #C6; bne C91F; lda #01; lda 46; lda 3C; bit 3F` (A + B + Down + Left)
-
 Seen in MesenCE (26 December 2026): with the three buttons held during GAME OVER, the text COPYRIGHT TRIFFIX 1991 filled the next screen.
+
+### A combination without effect
+
+Bank 7 $C911 also looks for A + B + Down + Left held together, but the instructions behind it only load three values that are never used. So nothing happens. It is probably a rest of a test function; the Japanese version has it too. From the code only.
+
+The pause is on Start here (bank 7 $C601, bank 6 $8362), on B in the Japanese version.

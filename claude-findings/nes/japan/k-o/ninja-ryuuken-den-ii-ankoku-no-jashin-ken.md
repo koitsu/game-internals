@@ -8,6 +8,17 @@ Ninja Ryuuken Den II - Ankoku no Jashin Ken (Japan).nes
 
 ## Secrets
 
+### A scene after the ending
+
+1. Finish the game and watch the ending until the last picture, where Ryu holds Irene. The game stays there for ever, and no single button does anything.
+2. Hold **B + Select + Right**, and nothing else.
+
+The ending goes on. Two of the villains appear, one after the other, and talk. The first says: ごめんよ、アイリーン ("Sorry, Irene ..."). The second begins: 龍の一族とか、邪神をたおすとか、そんな ("The Dragon clan, defeating the evil god, things like that ..."), and his words run off the screen. After that the game starts over.
+
+Confirmed: tried in the emulator. We did not play through the game: the ending was started by hand and run fast. With other buttons the picture stayed.
+
+The American version does not have this: its program never looks for these buttons.
+
 ### Sound test
 
 1. Press **Start** in the opening until the title says PUSH START BUTTON.
@@ -38,7 +49,7 @@ Confirmed: tried in the emulator.
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $CE85, RESET $FB23, IRQ $CBF0.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $C63E. Buttons in `$12`, `$0C`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -47,25 +58,21 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 - On the title screen hold **A + B + Select + Start + Up + Left** (held buttons $FA): bank 7 $D0C2 goes to a hidden part at $DB8C.
 - Bank 7 $DCC3 has the controls of a sound test: A and B together with Left and Right change the numbers.
-- Bank 2 $B208: **B + Select + Right** clears a value.
-
-It was not proved that the first combination leads to the sound test.
-
-### Other places with more than one button
-
-- bank 2 $B208: `lda 12; cmp #61; bne B210; ldx #00; stx 0301; stx 0302; stx 03CB; rts` (B + Select + Right)
-- bank 7 $D0C2: `lda 12; cmp #FA; beq D0ED; lda 13; and #10; bne D0E1; dec E1; bne D0B1` (A + B + Select + Start + Up + Left)
-- bank 7 $DCC3: `lda 12; cmp #81; beq DCDC; cmp #82; beq DCE4; lda 13; cmp #10; bne DCC0` (A + Right)
-- bank 2 $9EF6: `lda 0C; and #E0; eor (50),y; sta 0202,x; inc 0A; dec 08; bmi 9F09; dec 0B`
 
 ### Read again
 
 The title loop $D0B1 runs 256 frames (`$E1`), then the demo comes and `$E0` goes up by 1. Held `$12` must be exactly $FA: hold five buttons, then Start. At $D0ED the value `$E0` AND 3 chooses: 0 gives `$CB` = $10 through $DB8C, 1 gives `$CB` = $11, 2 or 3 go to $DE2C. Then `$0700` = 1 and back to $D028. A normal Start makes `$CB` = 1.
-
-No direct call to the sound test ($DCB0) or to bank 2 $B208 was found.
 
 To test: title, hold A + B + Select + Up + Left, press Start: `$CB` = $10.
 
 Seen in MesenCE (26 December 2026): title about 180 frames after a Start in the opening, five buttons held, then Start: `$CB` = $10 and the screen NINJA II / MUSIC-00. So `$CB` = $10 is the sound test. Playing a song and the values $11 and above were not tried.
 
 Seen in MesenCE (26 December 2026): one title that ran out (`$E0` = 1): `$CB` = $11, the girl and MUSIC-00. Two (`$E0` = 2, reached by waiting only): MUSICRUISE, 00 CHAOSIUM SWORD. `$E0` = 3 (set by hand): MUSICRUISE too. A + Right went to 05 THE DARK EMPEROR; Start went back to the title.
+
+### The scene after the ending
+
+- The ending is scene $0F (`$0300`, script at bank 5 $889F). Near its end the command $01 (bank 2 $A4C9) raises `$03CB`, and from then on $B14B runs in every frame.
+- In scene $0F it goes to $B206: the timers `$0301` and `$0302` and `$03CB` are set to 2 again and again, so the script stands still. Only if `$12` is exactly $61 (B + Select + Right) are they set to 0, and the script goes on.
+- $A19B: Start cannot skip scene $0F. At the end of the script $A1B4 jumps to Reset.
+
+Seen in MesenCE (31 December 2026), `$CB` = $0F set by hand at $DB9C, both timers held at 0 until `$03CB` = 2: 300 frames later the picture was still there. B + Select + Right: `$03CB` = 0, the two faces and their words, then $A1B4. Control run with B + Right, Start, A and Select: 1500 frames later still the same picture.

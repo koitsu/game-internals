@@ -32,16 +32,10 @@ Confirmed: tried in the emulator.
 
 Mapper 25, 16x16K PRG, 32x8K CHR. NMI $FE2B, RESET $FD86, IRQ $0050.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 15 $FF42. Buttons in `$0436`, `$05B0`, `$04`, `$02`, `$00`, `$01`.
+Pad routine: the controllers are read at bank 15 $FF42. `$38` / `$39` = new buttons of controller 1 / 2, `$3A` / `$3B` = held.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Words in the program
 
@@ -57,3 +51,5 @@ Bank 15 $CAF3-$CB20 follows three codes at once (new presses `$38`, positions `$
 To test: watch `$25`.
 
 Seen in MesenCE (26 December 2026): the codes were entered on the title (frame 400) and followed by one Start and A. Right x3, B x3, A x3: `$25` = 1 and `$4E` = 9. Left x3, B x3, A x3: `$25` = $80 and STAGE SELECT 1. Left, Right, B x3, A x3: `$25` = $81, STAGE SELECT 1 and `$4E` = 9. A begins the game. With a second Start on SELECT YOUR TURTLE `$25` became 0. A later stage and the settings of the select screen were not tried.
+
+Read again on 31 December 2026: the other places with `$38`-`$3B` are menus, the game itself and the pause. Controller 2 also works the lines of the stage select screen ($D8CB-$D9CC). Reset ($FD86) looks at no buttons; `$03DE` = $53 and `$03FC` = $B1 only show that the memory is still good. No other code was found.

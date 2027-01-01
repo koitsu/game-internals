@@ -21,7 +21,7 @@ At the start of each day you see a map with 26 places to fish. Each place stands
 
 The words:
 
-- **DEBUG**: there are fish at every place.
+- **DEBUG**: each of the places A to P has its own kind of fish: 16 kinds at 16 places. There are no fish at Q to Z.
 - **SPEED**: the clock in the game runs much faster.
 - **YUSYO**: shows the ending for the winner.
 - **ZANNEN**: shows the ending for the loser.
@@ -35,20 +35,10 @@ Confirmed: all five words were tried in the emulator. The letters were set by ha
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $D0B9, RESET $C008, IRQ $D1AB.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $D5E1. Buttons in `$0228`, `$0227`.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Words in the program
-
-These words were found as text: DEBUG. They can be part of an ordinary menu; no button code that leads to them was found.
 
 ### Secrets: words on the map
 
@@ -58,8 +48,17 @@ The map (bank 7 $C418, places bank 5 $BA0A) writes the number of each place chos
 
 - OWARI: $C175. YUSYO: $C14E. ZANNEN: $C160.
 - SPEED: `$03E8` = 8 instead of $B4 ($C0D7, $DAF1).
-- DEBUG: `$04F8` = $FF; bank 7 $DDD0 then finds fish everywhere.
+- DEBUG: `$04F8` = $FF; bank 7 $DDD0 then fills the table of the fish.
 
 To test: watch `$04F0`, `$03E8` and `$04F8`.
 
-Seen in MesenCE (26 December 2026): A on the place V wrote $16 (V) into the list at `$04F0`, A in the harbour wrote 0. The five words were then put into `$04F0` by hand, with the boat at V, and Start was pressed. DEBUG: `$04F8` = $FF. SPEED: `$03E8` = 8, and the clock showed 08:37 when it is normally 08:07. YUSYO: the prize giving. ZANNEN: another man on the stage. OWARI: three people on a beach at sunset. That there are fish everywhere was not checked.
+Seen in MesenCE (26 December 2026): A on the place V wrote $16 (V) into the list at `$04F0`, A in the harbour wrote 0. The five words were then put into `$04F0` by hand, with the boat at V, and Start was pressed. DEBUG: `$04F8` = $FF. SPEED: `$03E8` = 8, and the clock showed 08:37 when it is normally 08:07. YUSYO: the prize giving. ZANNEN: another man on the stage. OWARI: three people on a beach at sunset.
+
+### The fish of DEBUG
+
+- The table `$030A`-`$03D9` has eight fields for each of the 26 places (`$0288`, A = 1). A field that is not 0 is a kind of fish ($F0FA, $DFBF).
+- Normally the table is filled from a list for the day. $DDD0 writes 1 into all fields of A, 2 into those of B, and so on up to 16 for P. The rest stays 0.
+- Correction: an earlier version of this file said that there are fish at every place.
+- New presses of controller 1 are in `$0224`, and all tests of it in bank 7 want one button. Controller 2 would be used only with `$0223`, which is always 0.
+
+Seen in MesenCE (31 December 2026), word set by hand: the first field of the 26 places is 1 to 16 and then ten times 0. Control run without the word: different kinds at 18 of the places, among them S, T and X, and 0 at the others.

@@ -8,15 +8,15 @@ Greg Norman's Golf Power (USA).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests of the whole game were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, no CHR ROM. NMI $E155, RESET $FFF3, IRQ $E398.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line. Nothing was run.
 
 Pad routine: the controllers are read at bank 4 $9B98, bank 6 $8B20. Buttons in `$11`, `$95`, `$97`, `$07BF`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The odd comparisons are ordinary work of the game, not buttons or names.
+The odd comparisons are ordinary work of the game. Bank 6 $97CA compares a name with the saved names, not with a fixed word.

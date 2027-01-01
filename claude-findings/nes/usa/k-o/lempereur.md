@@ -8,13 +8,21 @@ Empereur, L' (USA).nes
 
 ## Secrets
 
-No secret button code was found. The parts of the game's code that check the buttons were read, but the game was not run to look for more.
+No secret code was found. One button is not explained on the screen:
+
+### Settings in the list of orders
+
+Press **Select** in the list of orders: the menu Function opens, with the music, the speed and saving.
+
+Not confirmed: this comes from reading the game's program. It was not tried in the emulator.
 
 ## Technical details
 
+The script language of this game is explained in [koei/README-script.md](../../koei/README-script.md). `claude-findings/nes/koei/koei.py` decodes all its 917 routines.
+
 Mapper 5, 16x16K PRG, 16x8K CHR. NMI $F64C, RESET $F500.
 
-Status: **from code, not yet run.**
+Status: **all button checks were read in the code, in the script language too; no secret found.** Nothing was run.
 
 Pad routine: $F9F8. `$9C`/`$9D` held.
 A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
@@ -39,3 +47,8 @@ If controller 1 is not pressed, the game takes controller 2 on the screens that 
 ### Reset
 
 The RAM is cleared. No button check and no Reset counter.
+
+### The scripts
+
+All scripts that read the buttons were read, with all callers of the small helpers. They get the buttons with system function 16. `claude-findings/nes/koei/koeipad.py` lists the places, `claude-findings/nes/koei/koei.py` shows the scripts.
+Select in the list of orders ($028A4 and $029CC, PRG offsets) chooses order 12 or 13, one more than the list shows; that is the menu Function ($0C000 bank, entries 2 and 6 of the table at $BA20). Select in the list of officers ($012EE) shows their other marks. Start skips the opening. No script compares two texts.

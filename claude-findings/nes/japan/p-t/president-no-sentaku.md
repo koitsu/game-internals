@@ -42,30 +42,10 @@ Confirmed: the sound test, the staff scene and chapters 2, 3 and 4 were tried in
 
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $F06D, RESET $FFB0, IRQ $F931.
 
-Status: **from code; tests in MesenCE are noted below.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. The names and passwords, if the game has any, were not read for special words.
 
-Pad routine: the controllers are read at bank 15 $F627. Buttons in `$00`, `$17`.
+Pad routine: the controllers are read at bank 15 $F627. They are put into `$17` and `$18` (controllers 1 and 2); `$F58B` copies the ones of the player whose turn it is to `$00`. No other code than the ones below was found.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Places with more than one button
-
-- bank 2 $A930: `ldy 00; sbc 0C,x; cmp B61C,x; rol 40AE`
-
-### Words in the program
-
-These words were found as text: SOUND TEST. They can be part of an ordinary menu; no button code that leads to them was found.
-
-### Words compared with memory
-
-Most of these are marks that show if the memory survived a reset (kept high score) or belongs to this game:
-
-- bank 15 $C8B6: "HOT-B"
 
 ### Secrets: counted presses on the title menu
 

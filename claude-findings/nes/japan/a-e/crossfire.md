@@ -36,7 +36,7 @@ Confirmed: tried in the emulator. The choice of the round was seen; the energy w
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $C191, RESET $C010, IRQ $C241.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $C35B. Buttons in `$31`, `$3A`.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
@@ -59,13 +59,6 @@ Seen in MesenCE (26 December 2026): the codes are entered on the **title screen*
 
 Seen in MesenCE (26 December 2026): **A** raises the round number on the black screen (2 was shown), Start begins.
 
-### Other places with more than one button
-
-- bank 0 $8A3A: `lda 31; and #10; beq 8A4C; lda 31; and #A0; bne 8A49; jmp 90AC; jmp 90D1`
-- bank 0 $8B36: `lda 31; and #10; beq 8B48; lda 31; and #A0; bne 8B45; jmp 9147; jmp 915A`
-- bank 0 $87AC: `lda 3A; and #02; beq 87D3; lda 31; and #10; bne 87BB; jmp 8FD3; jmp 908B`
-- bank 3 $B00D: `lda (24),y; cmp 31; bne B01C; iny; lda (24),y; cmp #FF; beq B01C; bne B031`
-
 ### Read again in the code (26 December 2026)
 
 **Choice of the round:** bank 1 $81FF-$824E: A adds 1 to `$05C4` (at most 5), B takes 1 away (at least 0), Start leaves. **Select** ($820D-$8217) also starts the game, but sets bit 0 of `$38` first. So on the black screen Select instead of Start gives the second help too.
@@ -75,3 +68,7 @@ Seen in MesenCE (26 December 2026): **A** raises the round number on the black s
 To test: second code: `$38` = 1. Play until `$05C2` = 0 (or set it to 0) and try the attacks; compare with a game without the code.
 
 Seen in MesenCE (26 December 2026): `$05C2` is the energy, not a stock for a special attack. First stage, `$05C2` held at 0 by hand: without the code the hero fell dead again and again and lost his lives; with the second code (`$38` = $09, bit 0 set) he stood, jumped, ducked and shot as usual. The code is taken only on the title itself, not in the demo. What a fall into a hole does was not tried.
+
+### Left over: an editor for the colours
+
+Bank 2 $A1F2 is a tool of the makers. It shows the 16 numbers at `$0602` as a square of 4 x 4. The D-pad moves the mark (`$05CC`), A changes the second digit of the number ($A27A), B the first (0 to 3, $A296). Each change is copied to `$0612` and used at once. Only bank 7 $F40B jumps there, and nothing was found that calls $F40B. So no button opens it. From the code only.

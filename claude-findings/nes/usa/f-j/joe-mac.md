@@ -16,19 +16,19 @@ Type the name **BUNNYEAST**. The game changes it to EXCELLENT. In the next game 
 
 Lives work as in "Lives that never run out" too.
 
-Partly confirmed: the name was not typed in the emulator, but with the same switch set by hand Select went to the next stage, several times.
+Confirmed: the name was typed in the emulator, and in the next game Select went to the next stage, twice in a row.
 
 ### Lives that never run out
 
 Type the name **DATABUNNY**. The game changes it to YO DUDES. In the next game you never run out of lives: each time that you lose a life, the game first sets the lives back to 4.
 
-Partly confirmed: the name was not typed in the emulator, but with the same switch set by hand the last life could be lost again and again, and the game went on.
+Confirmed: the name was typed in the emulator. In the next game the last life was lost, and the game went on.
 
 ### A name for the lazy
 
 Leave the name empty. The game writes LAZY JOE or LAZY MAC.
 
-Not tried yet: this comes from reading the game's code.
+LAZY JOE is confirmed: tried in the emulator. LAZY MAC comes from reading the code.
 
 Both cheats stay until the game starts anew from the beginning (switch off or Reset).
 
@@ -53,3 +53,5 @@ Buttons: `$03C4`, `$03C6`. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left
 `$03CA` = 2 was written by hand in stage 1: Select went to stage 2 and then further.
 
 Seen in MesenCE (31 December 2026): with `$03CA` = 1 written by hand, losing a life with 1 left gave `$047E` = 3, twice in a row. Without it `$047E` went to 0 and the game went back to the title. `$0499` is the energy; it was set to 0 by hand to lose a life.
+
+Seen in MesenCE (31 December 2026): the high score and the last life were set by hand (`$047B` = 9, `$047E`, `$0499`), the names were typed with the buttons. BUNNYEAST: the list showed EXCELLENT, `$03CA` = 2. DATABUNNY: YO DUDES, `$03CA` = 1, and `$047E` = 3 after the last life was lost. No name: LAZY JOE, `$03CA` = 0. The value stayed through the title screen into the next game.

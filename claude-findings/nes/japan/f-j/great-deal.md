@@ -8,15 +8,28 @@ Great Deal (Japan) (En).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+### Begin at a higher level
+
+1. Plug in a second controller. On the menu choose 1 PLAYER and press **Start**.
+2. A black page with LEVEL 1 comes. Press **A + B on controller 2**, both in the very same moment. The number goes up by one.
+3. You can do it several times, but you have only about two seconds for all of them. Then the game begins at that level.
+
+Confirmed: tried in the emulator: three presses, and the game began at LEVEL 4. A + B on controller 1 does nothing. There seem to be ten levels; we did not go higher than 4.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, no CHR ROM. NMI $F4B6, RESET $FFB4, IRQ $F4DF.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $F8C5. Buttons in `$31`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 The word that the script found is only a mark in the RAM: with it the game sees after Reset that it was already running. The word is "Wani".
+
+### The level
+
+- Bank 7 $CE68 is the loop of the page with the number of the level. `$05E0` counts down; in the first 128 frames $CE72 looks at the new presses of controller 2, `$32`. If they are exactly $C0 in one frame, `$04CA` (the level, from 0) goes up by 1 and $CFCE writes the new number. Nothing limits it. The tables of the levels (bank 7 $D252 and after it) have ten places.
+- Start or Select on controller 1 ends the page early.
+
+Seen in MesenCE (31 December 2026): three presses: `$04CA` = 1, 2, 3, then LEVEL 4 in the game. Control run with A + B on controller 1: `$04CA` = 0, then LEVEL 1.

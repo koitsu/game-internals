@@ -30,7 +30,7 @@ Confirmed: tried in the emulator.
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $FC74, RESET $FC24, IRQ $FCC9.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 0 $8050. Buttons in `$00`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -50,6 +50,4 @@ Bank 0 $BD1E compares the eight letters you entered (`$0610`) with four words at
 
 Seen in MesenCE (26 December 2026): all four words were entered with Start and accepted. `$CD` was 1 for SIDEOUT, 2 for GEKKO, 3 for TOPFLITE and 4 for SUNDEVIL (0 for AAAA), one more than the table says. The matches were in Chicago, Hawaii, Rio de Janeiro and Australia. AAAA gave San Diego, the normal first match.
 
-### Other places with more than one button
-
-- bank 1 $CB8F: `lda 00; cmp CC8C,x; bcs CBAF; lda 01; adc 03; sta 01; lda 00; adc 02`
+The buttons are also kept in `$08` to `$0F`, read with an index. Nothing special is tested there.

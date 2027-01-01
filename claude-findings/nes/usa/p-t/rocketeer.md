@@ -17,19 +17,19 @@ Type **169963491**. The game says that the code is wrong, but it has worked. Now
 - hold **Select + Start**: the stage ends and the next one comes.
 - hold **A + Select + Start**: full energy, full rocket fuel and 99 shots.
 
-Partly confirmed: the emulator showed that the code switches something on. What the buttons do is from the code and was not tried.
+Confirmed: tried in the emulator. If you press A first, you jump or shoot; that does no harm.
 
 ### No dying
 
-Type **169963491 twice**. When your energy is gone you do not die.
+Type **169963491 twice**. When your energy is gone you do not die. The other buttons above work too.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: tried in the emulator.
 
 ### Look at the story pictures as long as you like
 
 Type **000000047**. The game says that it is wrong, too. The story pictures now wait until you press **A**.
 
-Partly confirmed: the emulator showed that the code switches something on. The pictures were not looked at.
+Confirmed: tried in the emulator.
 
 ### Chapter codes
 
@@ -41,7 +41,7 @@ After three wrong codes the game goes back to the beginning, and the two special
 
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $C000, RESET $FFA2, IRQ $FFA2.
 
-Status: **read in the code; tried in MesenCE.**
+Status: **read in the code; confirmed in MesenCE.**
 
 Buttons, one byte each: `$03CE` Right, `$03CF` Left, `$03D0` Down, `$03D1` Up, `$03D2` Start, `$03D3` Select, `$03D4` B, `$03D5` A. Pad routine: bank 15 $FABC.
 
@@ -55,3 +55,5 @@ Buttons, one byte each: `$03CE` Right, `$03CF` Left, `$03D0` Down, `$03D1` Up, `
 ### Seen in MesenCE
 
 Both codes were typed with the buttons: `$0623` = 01 and `$0624` = 01.
+
+Seen in MesenCE (31 December 2026): with `$0623` = 1, A + Select + Start gave `$05C5` = 8, `$05B0` = $9F and `$05BF` = $63, and Select + Start began the next part; without the code neither worked. With `$0623` = 2 the last hit left `$05C5` at 0, $D77C did not run and the player walked on; with 1 the screen CONTINUE / END came. With `$0624` = 1 the first page of the story stayed for 1900 frames; without it the pages changed by themselves.

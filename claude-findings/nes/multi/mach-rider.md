@@ -14,15 +14,30 @@ Mach Rider (Japan, USA) (En).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+### Wipe the whole course in DESIGN
+
+1. Open DESIGN and draw something.
+2. Hold **A + B** and press **Start**.
+3. The whole course is empty again, at once and without a question. There is no way back.
+
+Start alone, or A + B alone, does not do this. The manual may explain it, we do not have it.
+
+Confirmed: tried in the emulator with both versions of the game.
 
 ## Technical details
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $8070, RESET $8000, IRQ $8147.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
-Pad routine: the controllers are read at bank 0 $80A3, bank 0 $ABCB. Buttons in `$0186`, `$0187`, `$09`, `$0A`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Pad routine: the controllers are read at bank 0 $80A3, bank 0 $ABCB. Each button has its own variable: A `$54`, B `$55`, Select `$51`, Start `$52`; `$57` is 1 for Up and 0 for Down, `$58` is 1 for Left and 0 for Right, $FF means not pressed.
 
 The odd input is the cassette recorder, which saves the tracks that you design. The comparison with a word is a check of the RAM and the high score.
+
+### DESIGN
+
+Bank 0 $9CEA: `$54` (A), `$55` (B) and `$52` (Start) together: $9CFE fills the course at `$0700`-`$077F` with the empty piece $21 and builds the screen again ($9C59). Both versions have the same code at the same address.
+
+Seen in MesenCE (31 December 2026): Rev 1, pieces placed. A + B held: no change. Start alone: no change. A + B held, then Start: the field is empty and `$0700`-`$077F` is $21 everywhere. First version: one piece placed, A + B + Start emptied the field; the two controls were not repeated there.
+
+The title and the menus test only Select, Start and the directions. A or B makes the text of the story appear faster (`$5B`, $D0F3).

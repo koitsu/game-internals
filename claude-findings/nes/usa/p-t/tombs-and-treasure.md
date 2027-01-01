@@ -54,3 +54,7 @@ Bank 4 $9650 reacts to $00 = $F0, which is all four directions at once. A normal
 | bank 4 $AFD9 | Select, B | menus |
 | bank 14 $A5F0-$A6EB | A, B | commands |
 | bank 3 $9BD8-$9F24 | D-pad, A | walking and fighting |
+
+### The Japanese version
+
+[Taiyou no Shinden](../../japan/p-t/taiyou-no-shinden.md) has a sound test (A + B held at power-on, bank 4 $801E). That test is gone here; the same place begins the title directly.

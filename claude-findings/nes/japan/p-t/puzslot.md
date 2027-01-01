@@ -30,9 +30,9 @@ Confirmed: tried in the emulator.
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $E7ED, RESET $FFC4, IRQ $FFD8.
 
-Status: **from code; the codes were run in MesenCE.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 4 $8AB9. Buttons in `$0333`, `$0334`.
+Pad routine: the controllers are read at bank 4 $8AB9. `$0333` / `$0334` = held buttons of controller 1 / 2; `$0335` and `$06EB` hold the button until it is let go.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Code: B five times, A three times
@@ -66,3 +66,5 @@ Seen in MesenCE (26 December 2026): the end of a round was started by hand (`$04
 - Round 30 (`$041E` = $1E): with the code `$06E0` = 4 and the picture of the warrior, without it `$06E0` = 3 and a girl ("Bitter days have gone and it won't be back eternally"). The staff names come after both. So there are no rounds after 30.
 - Round 10: with the code the next round starts at once (`$06E0` = 0, $CB2D jumps to $CA7A), without it a picture page comes first (`$06E0` = 1).
 - GAME OVER on round 1 looked the same with and without the code: CONTINUE, CREDIT 5, END.
+
+Read again on 31 December 2026: the other places are the menus, moving the pieces, and B for a shot (bank 7 $EFFA, both players). Reset looks at no buttons. No other code was found.

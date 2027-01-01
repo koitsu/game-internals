@@ -21,6 +21,15 @@ Joy Mech Fight (Japan).nes
 
 Confirmed: tried in the emulator.
 
+### Two robots by chance
+
+1. Go to the menu with the four kinds of game and choose **1P vs COM**, **1P vs 2P** or **COM vs COM**.
+2. Hold **A + B + Select** and press **Start** as well. Keep all four held until the fight begins.
+
+You skip the choice of the robots. The game takes two different ones by chance out of all 36, also those that you cannot choose yet. After each fight it takes two new ones.
+
+Confirmed for 1P vs COM and COM vs COM: tried in the emulator. アシュラ and ホウオウ fought, although a new game offers only eight places to choose from. Without the buttons the screen for choosing came. 1P vs 2P and the new robots after each fight come from reading the code.
+
 ### Other credits after the ending
 
 1. Finish the game at the hardest of the three levels.
@@ -37,15 +46,13 @@ Confirmed in the emulator. (The ending and the level were set there by hand.)
 
 Partly tried: the game accepted the buttons once in the emulator, but we have no clear pictures to compare. The manual may list this move.
 
-The rest of the game was only checked by a script, so other secrets may have been missed.
-
 ## Technical details
 
 Mapper 4, 16x16K PRG, 32x8K CHR. NMI $E47C, RESET $E000, IRQ $E58C.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 15 $E736. Buttons in `$77`, `$F5`, `$78`, `$F7`, `$00`, `$F6`.
+Pad routine: the controllers are read at bank 15 $E736. `$F5` / `$F6` = new buttons of controller 1 / 2, `$F7` / `$F8` = held.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Hidden mode on the title
@@ -64,3 +71,9 @@ Seen in MesenCE (26 December 2026): on the title screen B + Select opens a hidde
 - bank 11 $A45B: `lda 77; and #C8; cmp #C8; bne A44A; lda #01; sta 83; ldy #22; lda #FA` (A + B + Up)
 - bank 7 $A4AB: `lda F7; and #60; cmp #60; bne A4B6; jmp A513; lda F5; and #90; beq A4BF` (B + Select)
 - bank 5 $9A7E: `lda 00,x; cmp BA9A,x; bcs 9A88; inc 00,x; rts; lda #00; sta 00,x; rts`
+
+### Two robots by chance
+
+Bank 15 $F427, after the menu: `$F7` AND $F0 = $F0 (A + B + Select + Start held) sets `$B4` = 1. Then $F475 takes numbers below $24 from $E889 and the table $F73E for `$053F` and `$063F`, instead of the choice at $93FB. Bank 5 $9BF3 also looks for A + B held for 255 pictures, but both ways after it are the same, so it does nothing.
+
+Seen in MesenCE (31 December 2026): 1P vs COM (`$AA` = 1): `$B4` = 1, `$053F` = $23, `$063F` = $16. COM vs COM (`$AA` = 2): $06 and $1B. Control run with Start alone: `$B4` = 0 and the screen for choosing.

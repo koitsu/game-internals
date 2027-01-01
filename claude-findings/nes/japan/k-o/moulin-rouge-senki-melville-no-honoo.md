@@ -8,15 +8,17 @@ Moulin Rouge Senki - Melville no Honoo (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $FDDA, RESET $FDF3, IRQ $FC8E.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. The names and passwords, if the game has any, were not read for special words. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $F147. Buttons in `$02`, `$00`, `$03`.
+Pad routine: the controllers are read at bank 7 $F147. The routine at $F0F4 gives the held buttons in A and the new ones in X; `$A6` keeps the last ones. Both controllers are put together, but Start and Select of controller 2 are left out ($F16E).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 "RAM part test" at bank 7 $D215 is the mark of the save RAM, kept three times.
+
+The routine has nine callers. They are the menus, the texts, the fights and walking on the map; none of them looks for an unusual combination.

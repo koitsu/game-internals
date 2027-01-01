@@ -26,9 +26,9 @@ Confirmed: tried in the emulator.
 
 Mapper 48, 8x16K PRG, 16x8K CHR. NMI $E94D, RESET $E5B1, IRQ $E62C.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $EB4C. Buttons in `$03`, `$05`.
+Pad routine: the controllers are read at bank 7 $EB4C. `$48` / `$49` = new buttons of controller 1 / 2, `$4A` / `$4B` = held.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Secret: sound test (SOUND MODE)
@@ -48,3 +48,5 @@ The ROM has the text SOUND MODE with ENEMY next to it (bank 7 $CD69), number 6 o
 These words were found as text: SOUND MODE. They can be part of an ordinary menu; see above.
 
 Seen in MesenCE (26 December 2026): SOUND MODE opened with PROLOGUE and STAGE 1 to 6 on the first page; `$18` = 8. The title only listens after the opening (Start skips it).
+
+Read again on 31 December 2026: controller 2 (`$4B`) is looked at only for the sound test. Select in play ($ED37) uses a tank. The password (bank 0 $9A27 to $9B74) is only calculated: there is no list of special passwords. Reset ($E5B1) looks at no buttons and clears the memory. The American version, [Power Blade 2](../../usa/p-t/power-blade-2.md), has the same sound test.

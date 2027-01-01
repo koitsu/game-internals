@@ -14,15 +14,19 @@ Major League Baseball (USA).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests of the whole game were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $84A0, RESET $8000, IRQ $851E.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line. Nothing was run.
 
 Pad routine: the controllers are read at bank 0 $80D1. Buttons in `$0305`, `$0116`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 The list 01 04 03 01 at bank 0 $A8E4 is how many players of each kind a team needs, not a code.
+
+### Read in the code
+
+All tests of `$0305`, `$0306` and `$0116` are for menus or play. A or Start during the demo goes back to the beginning ($80E5). At $B611 B is tested, but both ways lead to the same place. No password was found. The first version has the same button tests, except that it tests four directions of controller 2 one by one where Rev 1 does it in one go.

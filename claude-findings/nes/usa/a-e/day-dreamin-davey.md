@@ -16,9 +16,9 @@ There is a hidden list of the makers in the game, SELECT A LEVEL, with a line TO
 
 Mapper 1, 16x16K PRG, 16x8K CHR. NMI $C009, RESET $BFB0, IRQ $FFDB.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **from code: all places that look at the buttons were read; no secret that can be used was found.** Nothing was run.
 
-Pad routine: the controllers are read at bank 13 $8653, bank 13 $86FA. Buttons in `$02`, `$01`, `$00`, `$03`.
+Pad routine: the controllers are read at bank 13 $8653, bank 13 $86FA. `$00` = held, `$02` = new. The light gun on port 2 is read at bank 13 $86FA; its trigger also counts as A ($8668).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### The hidden list cannot be reached
@@ -38,3 +38,5 @@ It is the makers' menu for choosing a level and switching a cheat on. No button 
 ### Words in the program
 
 These words were found as text: CHEAT. They can be part of an ordinary menu; see above.
+
+Read again on 31 December 2026: all places with `$02` are walking, fighting, the bag and the menus. In the shooting contest the light gun works beside the controller (bank 13 $BE2A). Reset looks at no buttons.

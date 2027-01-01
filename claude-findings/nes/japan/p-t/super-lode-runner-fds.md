@@ -8,6 +8,31 @@ Super Lode Runner (Japan).fds
 
 ## Secrets
 
+### Two codes on the title: see the false floors, and enemies that cannot kill
+
+Press a little slowly: every button must be down for about a tenth of a second. One wrong button spoils the code until the title comes again.
+
+**Code 1**
+
+1. On the title screen hold **A**. With A held, press **B**, let go, press **B**, let go, press **B** and keep it held.
+2. Now with B held let go of **A** and press it again, three times. Then let go of both in the same moment.
+3. Then two buttons in the same moment, and let go of both in the same moment: **A + Right, B + Left, A + Right, B + Left, A + Up, B + Down, A + Up**.
+4. The lines with the copyright turn **green**.
+
+**Code 2**
+
+1. Leave the title alone until the demo game starts, and wait until the demo is over.
+2. The title comes back out of the dark. Press **Start** at once, in the first half second. The title is then complete immediately, and the letters do not fly in.
+3. Press **A, Up, B, Up, A, Up, B, Up**.
+4. Then two buttons in the same moment, and let go of both in the same moment: **A + Up, B + Left, A + Down, B + Right, A + Up, B + Right, A + Down, B + Left, A + Up**. The lines with the copyright turn **red**.
+
+**What the codes do.** Choose a line on GAME SELECT and keep **one more button** held when you press Start:
+
+- after code 1 hold **B**: false floor bricks, which look like all others, get a mark. By the code other hidden pieces get one too.
+- after code 2 hold **A**: the enemies cannot kill you.
+
+Confirmed: both codes were tried in the emulator and accepted, and holding B or A then set the two switches. What the switches do was seen in [Super Lode Runner II](super-lode-runner-ii-fds.md); here it comes from the code.
+
 ### Another way to leave the title
 
 1. On the title screen, with no other button held, hold **Select + Up + Right**.
@@ -20,14 +45,10 @@ Tried, but it did not work: nothing special was seen. The code explains why: the
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** The title and the menus were read; the rest was compared with Super Lode Runner II.
 
-Pad routine: the controllers are read at file 1 $8450, file 1 $DE03. Buttons in `$B7`, `$3C`, `$96`.
+Pad routine: the controllers are read at file 1 $8450, file 1 $DE03. `$B7` / `$B8` = held buttons of controller 1 / 2.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
-
-### Hidden menu line
-
-On the title menu hold **Select + Up + Right** (`$B7` = $94): file 1 $81C5 sets the low bits of `$93`. With them set, the menu entries lead to other places ($8157 and $81C5), and a text ROUND SELECT is in the file. So the combination opens the round select.
 
 ### Other places with more than one button
 
@@ -39,10 +60,21 @@ On the title menu hold **Select + Up + Right** (`$B7` = $94): file 1 $81C5 sets 
 
 ### Words in the program
 
-These words were found as text: ROUND SELECT. They can be part of an ordinary menu; see above.
+The text ROUND SELECT belongs to the ordinary menu after GAME SELECT.
 
 ### Read again: no round select
 
-The table of the title steps is `$27`: one step waits until Start is let go, the next one waits for Start **or** for `$B7` = $94 exactly. With $94, `$93` gets its low bits set and the program goes on at the same place as with Start. In the title steps `$93` is only used to leave out the colour changes and to skip hiding the sprites. The other places that read `$93` belong to a later part of the program that first sets `$93` to 0 itself ($9CC2-$9CD5). So the words above about menu entries and a round select are wrong; the text ROUND SELECT belongs to an ordinary menu.
+The table of the title steps is `$27`: one step waits until Start is let go, the next one waits for Start **or** for `$B7` = $94 exactly. With $94, `$93` gets its low bits set and the program goes on at the same place as with Start. In the title steps `$93` is only used to leave out the colour changes and to skip hiding the sprites. The other places that read `$93` belong to a later part of the program that first sets `$93` to 0 itself ($9CC2-$9CD5). So an earlier version of this file was wrong about a hidden round select; the text ROUND SELECT belongs to an ordinary menu.
 
 To test: title, Select + Up + Right: `$93` low bits = $0F and the title ends without Start.
+
+### Two codes on the title
+
+As in [Super Lode Runner II](super-lode-runner-ii-fds.md), with other lists. Addresses in file 1 as `tools/rd.py` counts them, the running address is $2000 lower. $EEB3 compares `$B7` every fourth frame:
+
+- `$33` = 0: list $EFC7, 26 values `01 03 01 03 01 03 02 03 02 03 02 03 00 81 00 42 00 81 00 42 00 11 00 22 00 11`; `$6333` = $80.
+- `$33` = 2: list $EFE1, 33 values `01 00 10 00 02 00 10 00 01 00 10 00 02 00 10 00 11 00 42 00 21 00 82 00 11 00 82 00 21 00 42 00 11`; `$6332` = $80. $F0B0 sets `$33` = 2, after Start or Select at $F064 while the title comes back after the demo.
+
+$8BBB, GAME SELECT: Start with A, B or both puts 1, 2 or 3 into `$26`, cut down with `$6332` (bit 0) and `$6333` (bit 1). $9433 and $A87C use the two bits as in the second game.
+
+Seen in MesenCE (31 December 2026): code 1: `$1E` = $FF, green lines, and B + Start on GAME SELECT gave `$26` = 2. Code 2 after the demo (the wait before it was cut short by hand): `$33` = 2, `$1E` = $FF; with `$33` = 2 set by hand, code 2 and A + Start gave `$26` = 1. With `$33` = 0 the second code was refused (`$1E` = $80).

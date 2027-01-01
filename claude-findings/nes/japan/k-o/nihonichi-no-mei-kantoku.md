@@ -27,11 +27,11 @@ Confirmed: all three were tried in the emulator. The values of あるふぉん�
 During the season you can buy a lottery ticket (たからくじ). Later the game shows your number and the winning number.
 
 - With the name **おふじやん** (written お ふ し ゛ や ん) your number always wins.
-- With the name **とーいず** it wins only at certain times, by the code when the number of games played can be divided by 7.
+- With the name **とーいず** it wins only at certain times, by the code when the number of games played can be divided by 7. This is so at the start of the season too.
 
-A winning ticket gives 5000.
+The draw comes when you return to the season screen. あったりー appears, and a winning ticket gives 5000.
 
-Not tried yet: this comes from reading the game's code.
+Confirmed: both names won in the emulator, とーいず before the first game. With the name あああ the same ticket lost. The names and the ticket were put into memory by hand. That とーいず does not win at other times comes from reading the code.
 
 ## Technical details
 
@@ -54,3 +54,5 @@ Buttons: `$F5` pressed. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02
 The letters were written to `$0300` by hand after typing ああああああ. きんたろう: bonus 1, abilities 998. ああああああ typed: bonus 40. あるふぉんす: a normal bonus (109) and normal abilities on that screen.
 
 Seen in MesenCE (31 December 2026): あるふぉんす was written to `$0300` by hand. After the six teams were chosen, `$0306` and `$0310` were 03E7 (999) and `$030C` was 7FFF.
+
+Seen in MesenCE (31 December 2026): ticket `$6BA3` = 2A by hand (number 0042), just before the season screen. おふじやん: $8D62 ran, winning number 0042, あったりー, `$6BC4` / `$6BC5` 157C to 2904 (+5000). とーいず with `$6B8F` = 0: $8D53 and $8D62 ran, +5000. あああ: another winning number, no money, $8EDA did not run.

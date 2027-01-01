@@ -27,7 +27,7 @@ Confirmed: tried in the emulator.
 
 Mapper 0, 1x16K PRG, 1x8K CHR. NMI $86B7, RESET $8000, IRQ $8753.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 0 $EA58. Buttons in `$F4`, `$FA`, `$F2`, `$FB`, `$F3`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -56,3 +56,5 @@ Held: `$FB` (controller 2) A and B, `$FA` (controller 1) B. Up or Down is a new 
 To test: choice of wrestlers with `$0324` = $FF, buttons as above, Up once: `$0325` = 2.
 
 Seen in MesenCE (26 December 2026): one player game (`$0324` = $FF), choice of wrestlers (`$0322` = $FF), buttons as above, Up twice: `$0325` = 3. No match was played.
+
+The American version (`$0325` too) has the same code at $C943.

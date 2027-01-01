@@ -28,12 +28,14 @@ Confirmed: tried in the emulator. (The lane was seen, and a ball was rolled. Ste
 
 In a normal game, while the second ball rolls:
 
-- Hold **B + Up**. If the ball hits the middle exactly, all pins that are left can fall.
-- Hold **B + Down** when only two pins are left, probably the two at the far corners.
+- Hold **B + Up**. A straight ball must only just touch the outermost place where it still hits pins. More of the pins that are left then fall, even all of them. In the test the bowler stood 29 steps left of the middle; by the code 29 steps to the right works too. (**Left** and **Right** move the bowler before the first **A**. With **B** held as well he moves faster.)
+- Hold exactly **B + Down** when only the two pins at the far corners are left (the 7-10 split). Graze the left pin at its outer edge. It flies across the lane and knocks down the other one: a spare.
 
-It does not work every time: it also depends on how the first ball went.
+It does not work every time: the ball must hit the right spot. B + Up also needs a first ball that hit the middle well, and it needs a second ball without a curve.
 
-Partly confirmed: with the exact hit set by hand in the emulator, B + Up threw down the four pins that were left (a spare), and without the buttons all four stayed. B + Down comes from reading the code.
+B + Down is confirmed: tried in the emulator with the buttons alone. The same ball without B + Down left the right pin standing.
+
+B + Up is confirmed on the left side: tried in the emulator with the buttons alone. The first ball left four pins. With B + Up the second ball knocked down all four (a spare); the same ball without B + Up knocked down only one. The right side comes from reading the code: the bowler never stood on exactly the right step there.
 
 ## Technical details
 
@@ -53,3 +55,9 @@ Leftover: an editor for the patterns (bank 1 $EB6D) with no caller.
 Seen in MesenCE (first release): the lane, and CONGRATULATIONS after a ball. Rev 1 has the same bytes.
 
 Seen in MesenCE (30 December 2026): second ball, four pins left, `$05A9` = $FF, `$0458` = 3, `$042D` = $30 and `$0536` = 0 written by hand at $E5D1. With B + Up $E635 ran and `$0536` was $15; without them `$0536` stayed 0. `$05A9` is only set to $FF at $E517 (`$0536` = $0A and `$041A` even). In the space lane this place was not reached.
+
+Seen in MesenCE (31 December 2026): first release, nothing set by hand. The first ball left pins 7 and 10 (`$0371` and `$037D` = $71). The second ball grazed pin 7, `$0536` = $14. With B + Down $E503 ran, `$0536` became $1A and both pins fell. Without buttons and with B + Up $E503 did not run. With another hit (`$0536` = $12) B + Down did nothing. Rev 1 was not run; it has the same code.
+
+- B + Up in detail: the first ball must give `$0536` = $0A with an even `$041A`. For the second ball `$0458` = 3, `$042D` = 3x, and `$0536` must be 0 (right edge, becomes $15 at $E635) or $14 (left edge, becomes $16 at $E64D). `$0536` comes from the table at $E393 with the place of the ball, (`$0503` - $3E) / 2. The bowler is moved at $D95A (`$0434`; `$0457` goes up or down by 2).
+- Seen in MesenCE (31 December 2026): first release, nothing set by hand. Bowler at `$0434` = $56, ball at `$0503` = $5B, `$0536` = $14. With B + Up $E64D ran, `$0536` became $16 and the score was 6 and a spare; without it `$0536` stayed $14 and the score was 6 and 1. On the right side `$0434` = $90 gave $94 and $92 gave $8F; the right place is $91 and was never hit.
+- Rev 1 has the same code for B + Up 19 bytes further on (compared byte for byte; only jump addresses differ). It was not seen working there: the same presses give other throws.

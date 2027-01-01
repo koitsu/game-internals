@@ -22,7 +22,7 @@ The rest of the game was only checked by a script, so other secrets may have bee
 
 Mapper 32, 8x16K PRG, 16x8K CHR. NMI $FE02, RESET $FF80, IRQ $FE00.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $EB9E. Buttons in `$22`, `$21`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -32,11 +32,3 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 On the title screen hold **B + Select**: bank 6 $81AE goes to $8667, a hidden screen with the lines MUSIC TEST and SOUND TEST (text at bank 6 $8756) and a number for each.
 
 Seen in MesenCE (26 December 2026): the screen opens with MUSIC TEST 00 and SOUND TEST 00. The whole logo with the big 2 must be on the screen first; earlier the buttons do nothing.
-
-### Other places with more than one button
-
-- bank 6 $81AE: `lda 21; and #60; cmp #60; bne 81B9; jmp 8667; dec BA; bne 8185; dec BB` (B + Select)
-
-### Words in the program
-
-These words were found as text: MUSIC TEST, SOUND TEST. They can be part of an ordinary menu; see above.

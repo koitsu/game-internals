@@ -42,3 +42,7 @@ the beaten bosses and items, plus a checksum. No pattern is singled out.
 ### Reset
 
 No button is read there.
+
+### Colour tool that nothing opens
+
+Entry 4 of the jump table in bank 28 ($A009 `jmp 9A28`) is a tool of the makers for changing the colours, the same as in the [Japanese version](../../japan/p-t/rockman-4-aratanaru-yabou.md). No call of it was found in the ROM.

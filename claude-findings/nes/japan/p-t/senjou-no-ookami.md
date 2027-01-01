@@ -31,6 +31,19 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
+### Paint the game in your own colours
+
+The freeze above is really a tool of the makers for the colours.
+
+1. Enter the code for the freeze, begin a game and press **Select** in play.
+2. While all stands still, hold a direction on **controller 2**. A list of 16 colours, with their numbers, appears over the picture.
+3. **Up** and **Down** choose a colour of the list, **Right** and **Left** change it. The picture changes at once.
+4. Press **Select** on controller 1. The game goes on in the new colours.
+
+With a few seconds of Right the desert turns into snow.
+
+Confirmed: tried in the emulator, with the switch of the code set by hand. The code itself was confirmed earlier. Without the code nothing happens.
+
 ### All hidden entrances are open
 
 Normally you must throw a grenade near an underground entrance to find it.
@@ -50,9 +63,9 @@ Confirmed: tried in the emulator.
 
 Mapper 94, 8x16K PRG, no CHR ROM. NMI $C0AB, RESET $C06D, IRQ $0000.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $C34A. Buttons in `$47`, `$48`.
+Pad routine: the controllers are read at bank 7 $C34A. `$47` / `$48` = held buttons of controller 1 / 2.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Continue, and a special start
@@ -77,7 +90,7 @@ An earlier try saw `$04C8` = 0, because the codes are on controller 2. Bank 7 $C
 | $01 | Left, Right, A, B, A, Down, Up | title: A held + Select: `$049D` + 1, 0 to 15 ($C4AF, $CB99) |
 | $02 | Left x3, B, B, A x4 | $EA83 does not wait for a grenade near a hidden entrance (explosion position `$0452`, test $E450); the entrance is open at once |
 | $10 | A, Left x3, Up, B, all four directions, A, Right x3 | A + B on controller 2 ends a freeze ($C140) |
-| $20 | B, Down, Up, A, Left, Left, Right | in play Select changes `$04AC` bit $40 ($C652, with `$60` other than 0); tested at $C0C5, $C6D4, $F639 and $F91F: probably you cannot be hit |
+| $20 | B, Down, Up, A, Left, Left, Right | in play Select changes `$04AC` bit $40 ($C652, with `$60` other than 0); tested at $C0C5, $C6D4, $F639 and $F91F: the freeze and the colour tool |
 | $40 | Left, B, B, Right, A + four directions, four directions | allows A + Start |
 | $80 | Down, A, A, Right, B, B, Up, Up, A, Left, Left, B, Down, A + four directions twice, Right | allows A + B + Start |
 
@@ -92,3 +105,9 @@ Seen in MesenCE (26 December 2026): the code set `$04C8` = 2. In the demo, with 
 Seen in MesenCE (26 December 2026): both were entered with all four directions at once: `$04C8` = $40, then A + Start: `$04AC` = 1 and the title stayed. `$04C8` = $80, then A + B + Start: `$04AC` = $80, and the game began with the helicopter as usual; `$04AC` was 0 again soon after, and $B256 did not run in the first minute of play.
 
 Compared with the American version (Commando): the first two codes and their effects are the same there. The code B, Down, Up, A, Left, Left, Right does nothing in Commando, but freezes the enemies here.
+
+### The colour tool
+
+While `$04AC` bit $40 is set, bank 7 $C0C5 calls bank 6 $A720 in every frame. Every 8th frame it looks at the held buttons of controller 2 (`$48`): Right + 1 and Left - 1 for the colour `$05B0,x` ($00 to $3F), Down and Up for the line x = `$05C0` (0 to 15). Then it draws the list with sprites and writes the 16 colours to the palette. `$05C0` is 15 at first.
+
+Seen in MesenCE (31 December 2026): `$04C8` = $20 by hand, game started, Select: `$04AC` = $50. Right held on controller 2: the list appeared and the stones, trees and plants became white and blue. Down: `$05C0` went from 15 to 1. After Select the enemies moved again and the colours stayed. Control run without the code: Select and Right on controller 2 changed nothing.

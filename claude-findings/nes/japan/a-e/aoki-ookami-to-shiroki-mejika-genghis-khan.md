@@ -12,6 +12,8 @@ None found. The places where the game uses the buttons were read in its code. No
 
 ## Technical details
 
+The script language of this game is explained in [koei/README-script.md](../../koei/README-script.md). `claude-findings/nes/koei/koei.py` decodes all its 1000 routines.
+
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $C0D6, RESET $C000, IRQ $C140.
 
 Status: **the button checks were read in the code; no secret found.** Nothing was run.

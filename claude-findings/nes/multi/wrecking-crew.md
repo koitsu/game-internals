@@ -26,9 +26,13 @@ Confirmed: A + Right, B + Down, A + Up and A + B were tried in the emulator. The
 
 ### A longer demo
 
-While the demo of the title plays, hold exactly **A + B** on controller 1. On controller 2 hold **Up** from the beginning, then change to **Down** after about 16 seconds, to **Left** 6 seconds later and to **Right** 14 seconds after that. The demo then goes on instead of ending early.
+1. Leave the title alone until the demo begins, and count from its first screen, MARIO START!
+2. Now hold exactly **A + B** on controller 1 and **Up** on controller 2.
+3. On controller 2 change to **Down** after 26 seconds, to **Left** after 35 seconds and to **Right** after 46 seconds. Let go after 55 seconds.
 
-Not tried yet: this comes from reading the game's code.
+The demo then goes on about half a minute longer instead of going back to the title.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
@@ -41,4 +45,6 @@ Buttons: `$18`/`$19` held, `$1A`/`$1B` new. Bits: A=80 B=40 Select=20 Start=10 U
 ### Code
 
 - DESIGN: $B41D-$B49C; `$49` waits for the buttons to be let go.
-- Demo: $A725 compares `$18` with $C0 and `$19` with a table of four directions, each time in one single frame, about 957, 1329, 2187 and 2547 frames after the demo begins.
+- Demo: $A725 compares `$18` with $C0 and `$19` with a table of four directions, each time in one single frame, about 1368, 1746, 2612 and 2977 frames after the screen MARIO START! appears.
+
+Seen in MesenCE (31 December 2026): with the buttons held as above $A73B ran four times, and Mario went on working where the ordinary demo was back at the title. Without buttons the first compare at $A725 failed and it never ran.

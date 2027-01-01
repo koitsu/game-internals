@@ -17,15 +17,13 @@ Heavy Shreddin' (USA).nes
 
 Confirmed: tried in the emulator.
 
-The rest of the game was only checked by a script, so other secrets may have been missed.
-
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $8003, RESET $FFCB, IRQ $82FF.
 
-Status: **from code; the main code was run in MesenCE.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 0 $AD02. Buttons in `$26`.
+Pad routine: the controllers are read at bank 0 $AD02. `$26` = held buttons of controller 1, `$2C` = the same for the ride. Controller 2 (`$29`, `$2D`) is never used.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### 99 lives and stage choice
@@ -42,3 +40,5 @@ Seen in MesenCE (26 December 2026): the stage choice works too: **hold A** on th
 ### Other places with more than one button
 
 - bank 0 $83C2: `lda 26; cmp #D2; bne 83CC; ldy #FF; ldx #63; sty BF; stx BE; lda #00` (A + B + Start + Left)
+
+Read again on 31 December 2026: the other places are the ride, the tricks, the pause and the map. No other code was found.

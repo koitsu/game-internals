@@ -35,11 +35,23 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
+### Win any poker match at once
+
+The makers left a menu for their tests in the poker games.
+
+1. Begin with the name **うと゛いかに** or **もにたおん**, as in the table above. Both switch the menu on.
+2. Play poker. When the dealer takes the table charge (てーぶる・ちゃーじを いただきます), press **Start** (not A).
+3. A menu opens: はじめて, とちゅうでやめる ("stop in the middle"), こんぴゅーたのかち ("the computer wins"), ぷれーやのかち ("the player wins"). Go to a line with the d-pad and press **A**.
+
+With うと゛いかに you sit in front of the emperor, the last opponent. There ぷれーやのかち (**Down**, then **Right**) wins the match: he drinks to you and shows who he is.
+
+Confirmed: tried in the emulator against the emperor; for this test the name was put in by hand. The two choices for the computer ended in GAME OVER. The other poker matches were not tried, but they use the same code.
+
 ## Technical details
 
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $E5E4, RESET $C000, IRQ $E5F2.
 
-Status: **from code, not yet run.**
+Status: **from code; tests in MesenCE are noted below.**
 
 Pad routine: see below. `$F5`/`$F6`, held `$F7` (pad 1) / `$F8` (pad 2). Expansion controllers count as well ($E534).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -94,3 +106,9 @@ To test the letter: map, transport place, A + Left on controller 2 while going i
 Seen in MesenCE (26 December 2026): QUEST, START, all four names typed on the name screen. The buttons are looked at only a few frames after A on おわる, so Start must be held before. おかねもち: `$0562`-`$0565` = 80 96 98 00 (10,000,000). うと゛いかに: 00 E1 F5 05 (100,000,000), `$A9` = 1 and a picture of a big house at night. しんて゛い: GAME OVER at once. もにたおん: `$A9` = 1, but only when A + Start is held on controller 1 as well: with $8D05 the routine ends for all four names if `$F7` is not $90. The casino machines were not tried in the test mode.
 
 Seen in MesenCE (26 December 2026): first map (Las Vegas), the visit to the travel place was started by hand (`$0572` = $C2). With A + Left held on controller 2 the letter came, beginning with "$100まんきっど まぼろしのていおうへんを おかいあげいただき まことに ありがとうございます". Without the buttons the travel menu came.
+
+### The menu in the poker games
+
+Bank 9 $8DB7, the same routine as in [Casino Kid](../../usa/a-e/casino-kid.md) (USA; there bank 4 $899B): Start (5) counts only while `$A9` is not 0 ($8DF7). The line that you choose goes to `$0561` ($8559). After the last match `$0561` = 3 leads to $9739 (ending), anything else to $9681 (GAME OVER).
+
+Seen in MesenCE (31 December 2026): name bytes 0C 1D 3D 0B 0F 1F FF written to `$0559` on the name screen, A + Start held on おわる: `$A9` = 1 and the house at night. After the talk Start opened the menu ($8DFB). Down and Right, A: the emperor said つよくなったね. こんぴゅーたのかち: $9681 ran, GAME OVER.

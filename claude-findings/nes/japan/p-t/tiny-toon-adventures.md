@@ -28,16 +28,10 @@ Confirmed: tried in the emulator.
 
 Mapper 23, 8x16K PRG, 16x8K CHR. NMI $FE19, RESET $FD5D, IRQ $FA2D.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $FF41. Buttons in `$0540`, `$00`.
+Pad routine: the controllers are read at bank 7 $FF41. `$48` / `$F8` = new buttons of controller 1, `$4A` = held, `$49` / `$F9` = new of controller 2 (never used).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Words in the program
 
@@ -52,3 +46,5 @@ Stage select: bank 0 $BF09. `$53` = stage (24 choices). If bit 7 of `$25` is set
 To test: watch `$25` = $01 or $81.
 
 Seen in MesenCE (26 December 2026): both codes work when they are entered soon after the title appears (from frame 74): STAGE SELECT 1 (`$25` = 1), and with the second code also the line PLAYER NO DAMAGE OFF, which Select turned ON (`$25` = $81). Entered later (frame 400, 600 and 900) they did nothing. A game was not started from there.
+
+Read again on 31 December 2026: bank 7 $CE02 compares the presses with three lists ($CE5C), but the second and the third are the same ($CE6D), so there are only two codes. The other places are play, the map and the menus.

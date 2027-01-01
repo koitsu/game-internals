@@ -54,3 +54,17 @@ No other code was found: there is no sequence check anywhere.
 ### Reset
 
 RESET keeps the high score page if the signature in `$07F0`-`$07FF` is right. No button check, no Reset counter.
+
+### Compared with the Japanese version
+
+[Final Command - Akai Yousai](../../japan/f-j/final-command-akai-yousai-fds.md) is the same game on disk.
+
+| | Japan | USA |
+|---|---|---|
+| Take a life with A + B | yes, file 6 $BCB1 | yes, bank 7 $E8BA |
+| Continue, three times | secret: hold A + B + Start at GAME OVER | open: the page CONTINUE, YES or NO |
+| One player with two controllers | 2 PLAYERS B on the title screen, where the life trick does not work | not there |
+
+The continue here: bank 7 $C6CF, if `$34` is less than 3, `$18` = 8, the page CONTINUE. $C852: Start on YES raises `$34` and loads the same stage.
+
+Seen in MesenCE (31 December 2026), `$18` = 6 and `$19` = 0 set by hand: the page CONTINUE came without any button; Start on YES: `$34` = 1, `$31` = 5 and the same stage. Without a button the page stayed.

@@ -21,7 +21,7 @@ Confirmed: tried in the emulator. The noise was given to the game as a signal on
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
 Pad routine: the controllers are read at file 16 $88E3, file 17 $D79B. Buttons in `$34`, `$35`, `$11`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -47,3 +47,5 @@ To test: `$34` = $F0 at $88DD, then the microphone bit changes: `$D723` = $0F. T
 Seen in MesenCE (26 December 2026): START chosen, the four buttons held until PLEASE SET B SIDE: `$34` = $F0. The microphone was imitated by writing 1 to `$11`, the value it is compared with: `$D723` = $0F and a film with figures and text began.
 
 Seen in MesenCE (26 December 2026): again with the microphone signal where the hardware gives it, bit 2 of port $4016, for 8 frames while A + B + Select + Start were held: `$D723` = $0F, and the ending began with its text. The same without the signal: `$D723` = 1 and PLEASE SET B SIDE stayed.
+
+Read again on 31 December 2026: the other places with `$34` are the menus, the towns, the fights and walking, each for one button. The microphone is read only at file 16 $88E3.

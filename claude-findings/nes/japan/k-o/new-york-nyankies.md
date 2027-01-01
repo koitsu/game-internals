@@ -17,6 +17,16 @@ You go on with full energy (10) and 6 lives. With **A + B + Up** instead of Down
 
 Confirmed: tried in the emulator.
 
+### All four extra items
+
+1. In a stage press **Select**. The row with your items appears.
+2. Hold **A + B + Down** on **controller 2**.
+3. Press **Select** (or **A**) on controller 1.
+
+Open the row again: all four extra items are there.
+
+Confirmed: tried in the emulator with Select. Without the buttons on controller 2 nothing was added.
+
 ### Walk away from the roulette
 
 1. On the screen with the channels choose **B** (the bonus games) and take the roulette. It costs 50.
@@ -31,9 +41,9 @@ Confirmed: tried in the emulator.
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $F885, RESET $F800, IRQ $F503.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $FCCB. Buttons in `$48`, `$44`.
+Pad routine: the controllers are read at bank 7 $FCCB. `$44` / `$45` = held buttons of controller 1 / 2, `$48` = new (controller 1).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Hidden screen and stage choice
@@ -62,3 +72,11 @@ To test: in a stage Start, hold A + B + Down, Start: `$0423` = $0A, `$041F` = 6.
 Seen in MesenCE (26 December 2026): first stage, Start, A + B + Down held, Start: `$0423` = $0A, `$041F` = 6, and the screen shows 06 lives and full hearts. Before: 2 lives.
 
 Seen in MesenCE (26 December 2026): the bonus games were opened without money by a change in the emulator (ROM offset $B538, $FF to 0, the check for enough money). With the five buttons held `$0431` = 3 and `$0434` counted to $F2, the hero walked off, and both turns were shown as lost (total 0). With Right instead of Left the arm went on turning.
+
+### All items
+
+Bank 6 $8260, in the row of items: when A or Select is new, $82B0 looks at controller 2: `$45` AND $C4 = $C4 (A + B + Down) sets the low four bits of `$0105`, one for each item, and plays sound $33. The [American version](../../usa/p-t/rockin-kats.md) has the same code.
+
+Seen in MesenCE (31 December 2026): first stage, Select, A + B + Down held on controller 2, Select: `$0105` = $0F. Control run without controller 2: `$0105` = 0.
+
+Read again on 31 December 2026: the other places with `$44`, `$45` and `$48` are walking, fighting, the menus and the bonus games. Controller 2 is used only for the items.

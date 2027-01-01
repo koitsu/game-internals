@@ -33,20 +33,21 @@ This works only once in a game.
 
 Confirmed: tried in the emulator.
 
+### The boss of the eighth island gives up
+
+1. When its boss appears, tap **Select** again and again. It works for about one second, and again each time the boss changes its direction.
+2. One hit is now enough.
+
+Confirmed in part: tried in the emulator, but the fight was put together by hand and not reached by playing. One press of Select was seen to work, and the next hit finished the boss. Without Select its energy stayed full. That the whole fight ends with this was not seen: the boss may have a second form.
+
 ## Technical details
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $E438, RESET $DB4A, IRQ $E481.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $DC8B. Buttons in `$00`, `$01`, `$02`, `$F7`.
+Pad routine: the controllers are read at bank 7 $DC8B. `$F5` / `$F6` = new buttons of controller 1 / 2, `$F7` / `$F8` = held.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
 
 ### Words in the program
 
@@ -65,3 +66,13 @@ To test: watch `$05AA`, `$05FD`, `$24` and `$05B5`.
 Seen in MesenCE (26 December 2026): on the title the first code shows SOUND SELECT 00, the second one WORLD 1 (`$05AA` = 1). A game was not started from there.
 
 Seen in MesenCE (26 December 2026): in the pause of WORLD 1X1 the code set `$24` from 0 to 7 and `$05B5` to 1. What the three power-ups do was not seen.
+
+### Select against the boss of world 8
+
+`$0502` is the island, counted from 0. Bank 5 $8040 starts the boss of the island from the table $8052; the last entry is $9F10. Its energy is `$38` = $20 ($9F36). While bit 2 of `$39` is set ($9FE3), $A102 runs: `lda F5; cmp #20; bne; lda #01; sta 38`. So a new press of Select leaves the boss one point of energy. This is counted for $20 pictures of the boss at first and for $18 later (`$45`), and the boss only moves in every second frame, so one press can be missed. The bosses of the other islands have no such code.
+
+Seen in MesenCE (31 December 2026): island and boss set by hand (`$0502` = 7, `$05A8` = 1) and the fade at $9F73 taken out, because it did not end there. Select tapped eight times: $A108 ran once and `$38` went to 0. Control run with Up instead of Select: $A108 did not run, `$38` stayed $20.
+
+The [American version](../../usa/p-t/rainbow-islands-the-story-of-bubble-bobble-2.md) has the same code at the same address.
+
+Read again on 31 December 2026: the other places with `$F5` and `$F7` are the game, the menus, the pause and the record list. Reset ($DB4A) looks at no buttons.

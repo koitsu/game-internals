@@ -14,11 +14,13 @@ The last scene of stage 4 is a dark corridor, and the game waits for **Up** on t
 
 The panel at the bottom turns yellow and the next stage begins: you have the power-up that makes your shots count double. With Up alone you go on without it.
 
+Confirmed: tried in the emulator with an imitated light gun.
+
 ## Technical details
 
 Mapper 70, 4x16K PRG, 16x8K CHR. NMI $C195, RESET $C002, IRQ $C000.
 
-Status: **read in the code and tried in MesenCE.** The scene was not reached by playing: the numbers of the stage and the scene were set in memory. That the shots count double is from code only.
+Status: **read in the code; confirmed in MesenCE.** Stage 4 was started by setting the stage number in memory. A run from power-on got through the stages 1 and 2 and was then stopped by the time limit, so stage 3 was not played to its end.
 
 The gun is read at bank 3 `$C0C4`, `$C173` and `$DD91`; buttons in `$00`. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
@@ -30,3 +32,9 @@ The gun is read at bank 3 `$C0C4`, `$C173` and `$DD91`; buttons in `$00`. Bits: 
 - `$BB48`-`$BB5B`: Up, after it was let go once, ends the scene.
 - MesenCE: with the three buttons `$0375` = `$14`, the panel was yellow and stage 5 started so; with Up alone it was 0 and the panel stayed green.
 - The game listens to its own gun in the expansion port. Start on a normal controller did not start the game in our test.
+
+### The gun in MesenCE
+
+The trigger is bit 4 of `$4017`, the light bit 3 (0 = light), the buttons bit 1 of `$4016`. The first look at the light ($C600) must see none, the second ($C6A2) must see it. The words GUN and GP in `tools/lua/keys.lua` do this: the gun fires by itself and always hits.
+
+Seen in MesenCE (31 December 2026): the whole stage 4 was played this way from its first scene (`$30` = 3 by hand). In the last scene (`$31` = $0C, `$0338` = 9) Left, Right and Down gave `$0375` = $14; Up alone gave 0 and stage 5. Every hit took 1 from `$033E` (12, 11, 10 ...); with `$0375` = $14 it took 2 (12, 10, 8 ..., bank 1 $9658).

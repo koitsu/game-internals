@@ -26,15 +26,21 @@ Confirmed: tried in the emulator.
 
 ### Names of the makers
 
-This needs the test mode too. In the last part of the ending, about 3 seconds after it begins, hold exactly **A + Select + Down + Left** on controller 1 and **A + B + Right** on controller 2.
+This needs the test mode too.
 
-Not tried yet: this comes from reading the game's code.
+1. Win the TOURNAMENT. With the test mode you can also hold **A** on controller 2 there: the ending comes at once.
+2. Wait until the certificate (表彰状) is complete, then wait 3 more minutes. Do not touch controller 1: any other button ends the certificate.
+3. In the next 30 seconds hold exactly **A + B + Right** on controller 2. Then press **A + Select + Down + Left** on controller 1, all four together.
+
+A list with the title STAFF appears, with the names of six people.
+
+Confirmed: tried in the emulator. The clock was set forward by hand there, so the 3 minutes come from reading the code.
 
 ## Technical details
 
 Famicom Disk System image, 1 side. No mapper.
 
-Status: **from code; the test mode was run in MesenCE, the names of the makers were not.**
+Status: **read in the code; confirmed in MesenCE.**
 
 Buttons: `$24`/`$25` held, `$26`/`$27` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
@@ -47,4 +53,6 @@ File 2 (BG-MAIN): lists $A37C and $A384, checker $A364, result `$6000` = 1. Uses
 - A + Down + Right held on both controllers: $7012 runs, `$056E` / `$056F` = 6, 6; then Right gives 1, 2 and Down gives 1. It listens to the controller of the side on turn (`$42`).
 - Up + Left: $81A3 runs the editor at $B9E5; `$46` changes with A + Left / Right, `$034C` counts the pieces in the hand.
 - A + B + Up + Left on controller 2: back to the title.
-- Names ($AC27): only while `$4C` = 3 and `$4B` < 1E, half a second long.
+- Names ($AC27): only while `$4C` = 3 and `$4B` < 1E. `$4B` counts seconds and `$4C` minutes, so this lasts 30 seconds.
+
+Seen in MesenCE (31 December 2026): test mode, TOURNAMENT, A held on controller 2: the certificate came. `$4C` / `$4B` were set to 2 / 39 by hand. With the buttons $AC44 ran and the list came: TOSHIYUKI NAKAMURA, TADASHI INUI, NORIAKI TERAMOTO, MAKOTO NAKAYAMA; the last two, MAYUMI MORITA and YUKA BANBA, were read from the text in the file.

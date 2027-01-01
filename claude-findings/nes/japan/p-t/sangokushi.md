@@ -18,13 +18,15 @@ None found. The places where the game uses the buttons were read in its code. No
 
 ## Technical details
 
+The script language of this game is explained in [koei/README-script.md](../../koei/README-script.md). `claude-findings/nes/koei/koei.py` decodes all its 470 routines.
+
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $C0D6, RESET $C000, IRQ $C140.
 
 Status: **the button checks were read in the code; no secret found.** Nothing was run.
 
 Buttons: `$6E` / `$6F`; pad routine bank 15 `$C604`, system call 6 (through `$FA66`). Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-The game is Koei bytecode. It was taken apart with `tools/koeiall.py`, and every call that reads the pad was read. Start is tested on the title (bank 0 `$8CC1`); the rest are menus. The American version is [Romance of the Three Kingdoms](../../usa/p-t/romance-of-the-three-kingdoms.md).
+The game is Koei bytecode. It was taken apart with `claude-findings/nes/koei/koei.py`, and every call that reads the pad was read. Start is tested on the title (bank 0 `$8CC1`); the rest are menus. The American version is [Romance of the Three Kingdoms](../../usa/p-t/romance-of-the-three-kingdoms.md).
 
 ### Version: first release
 

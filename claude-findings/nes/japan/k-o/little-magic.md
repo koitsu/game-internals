@@ -13,7 +13,7 @@ Little Magic (Japan).nes
 1. Hold **A and B on both controllers** while you switch the game on.
 2. Keep holding them for about seven seconds, until the title picture appears. Then let go.
 
-The settings screen of the two-player mode is also used in story mode, where the cursor can only go to the battle mode and END. With this trick the cursor can go to every line in every mode: the kind of match, the money of both players and the sound.
+The settings screen of the two-player mode is also in story mode: open the menu, choose **ETC** (その他), then **設定**. There the cursor can normally only go to the battle mode and END. With this trick the cursor can go to every line in every mode: the kind of match, the money of both players and the sound.
 The first line also gets a fourth value that you cannot choose otherwise: **CPU たい CPU**, the computer against itself.
 
 ### Let the computer play against itself
@@ -23,7 +23,9 @@ The first line also gets a fourth value that you cannot choose otherwise: **CPU 
 3. On the settings screen go up to the first line and press **A** until it says **CPU たい CPU**.
 4. Go to **END** and press **A**. Now both sides play without you.
 
-The emulator showed the switch, the fourth value (without the trick there are only three) and a game in which the computer also played for player 1. In that last test the fourth value was written into memory. What the extra settings do in story mode was not tried; there the test opened the screen by changing memory, not by playing up to it.
+This works in story mode too, on the screen 設定: the computer then moves your side of the story. When a fight begins, the game waits until you choose オート or マニュアル. You can also raise your money on this screen.
+
+The emulator showed the switch, the fourth value (without the trick there are only three) and a game in which the computer also played for player 1. In that last test the fourth value was written into memory. In story mode everything was done with the buttons alone: the money of player 1 went from 200 to 210 on the screen, and after CPU たい CPU the computer ended turn 1 and moved the units of player 1 in turn 2 without a button, until the first fight. Without the trick the game waited in turn 1.
 
 ## Technical details
 
@@ -48,3 +50,5 @@ Buttons: `$2D`/`$2E` held, `$33`/`$34` new, `$32` new of the current player. Bit
 Seen in MesenCE (31 December 2026): in 対戦モード the first line changes with A: 1P たい 2P (`$6D84` = 0), 1P たい CPU (1), CPU たい 2P (2) and, only with `$0303` = 1, CPU たい CPU (3). With `$6D84` = 3 written on the settings screen the first side bought units and ended its turn with no button pressed. With 1 the game waited for player 1 for more than 1500 frames.
 
 Bank 5 $B0EC puts bit 0 of `$6D84` in `$6D93` (player 2 is the computer) and bit 1 in `$6D92` (player 1 is the computer).
+
+Seen in MesenCE (31 December 2026): story mode 魔道士の陰謀, 設定 opened with the buttons (`$43` = 17). With `$0303` = 1 A on the line よさん changed `$6D85`; A on the first line gave `$6D84` = 3. After END the other side had its turn at once; in turn 2 the units of player 1 moved with no button pressed. At the first fight $B0EC set `$6D92` and `$6D93` to 1, and the choice オート / マニュアル stood still for more than 1200 frames. With the trick but `$6D84` = 1, and without the trick, turn 1 was still there after 2800 and 3900 frames.

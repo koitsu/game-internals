@@ -25,9 +25,9 @@ Confirmed: tried in the emulator. The other buttons of PHOTO come from reading t
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at file 1 $82D4. Buttons in `$F5`, `$00`, `$09`, `$01`, `$F7`.
+Pad routine: the controllers are read at file 1 $82D4. `$F5` = new buttons of controller 1, `$F7` = held; `$F6` and `$F8` (controller 2) are never used.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Secret names
@@ -60,3 +60,5 @@ To test: name APPLE-2C in the third place, start: `$E0` = $40. SEILANE: `$E0` = 
 Seen in MesenCE (26 December 2026): places 1 and 2 were filled with the name A, the special name was put in place 3 and started. SEILANE: `$E0` = $C0. PHOTO: `$E0` = $C0, `$E1` = $20. APPLE-2C: `$E0` = $40. The name APPLE03C, which stood here before, did nothing: the first reading of the digits was wrong by one. The weapon screen was not opened and GOJIRA was not tried.
 
 Seen in MesenCE (26 December 2026): in play with `$E0` = $C0 (written by hand, the value of SEILANE). Start shows the menu WEAPON, SHIELD, CONTROL; **B** opens the chosen line ($8F02; this step was missing before). In the list Select went to an empty place and Up put a weapon with 30 there; a second Up changed bit 7. In this way all five weapons were there. The energy: `$0121` was set to 2 and the damage routine $86A9 was called by hand; $86C3 ran and the energy was 200 again.
+
+Read again on 31 December 2026: the other places are play, the weapon screen, the menus and the names, each for one button. No other code was found.

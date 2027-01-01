@@ -18,13 +18,31 @@ You can also wait: when nobody presses Start on the title screen for about 4 sec
 
 Confirmed: tried in the emulator.
 
+### End the game at once
+
+1. When the menu of a player is open in the game, hold **Select** for a moment.
+2. Keep it held and press **Start**.
+
+あわやごてんに ぜんいん しゅうごう: everyone must come to the Awaya palace. The points of all players are added up and the game is over.
+
+Confirmed: tried in the emulator. Start without Select did not do it.
+
+### Start in the middle of a game
+
+1. Hold **Left and Right together** on controller 1 during the opening show, and press **Start**.
+2. Start a game as usual.
+
+The four players begin with other values, and in another town. A normal controller cannot press Left and Right at once, so this was a switch for the makers.
+
+Confirmed: tried in the emulator, which allows the two buttons. Without them the game began at its normal place. What all the values mean was not worked out.
+
 ## Technical details
 
 Mapper 1, 8x16K PRG, no CHR ROM. NMI $C986, RESET $C8AB, IRQ $C9BC.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $CD31. Buttons in `$06C2`, `$50`, `$51`, `$0140`, `$21`, `$0141`.
+Pad routine: the controllers are read at bank 7 $CD31. `$50` / `$52` = new buttons of controller 1 / 2, `$51` / `$53` = held.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Hidden screen
@@ -61,3 +79,11 @@ The same four buttons are also looked at in the pad routine itself, in every fra
 To test: hold A + B + Up + Left from Reset: `$30` = 1 and `$31` counts from 1 to 8.
 
 Seen in MesenCE (26 December 2026): the four buttons held from power-on: `$30` = 1 and big figures passed by one after another in front of a meadow.
+
+### Select + Start, and Left + Right
+
+- Bank 7 $CA0E, in the menus: `$0700` = $20 (Select was held the time before), `$51` has Select and `$50` has Start: $F6EC sets `$06C6` to $40, shows the text at bank 5 $873F and jumps to $C953, which goes to the last scene ($E633). Nothing else calls $F6EC.
+- Bank 5 $8388, when the game prepares its memory before the title: `$51` AND $03 = $03 (Left + Right) copies 128 bytes from $83C0 to `$77` on (32 for each player) and 160 bytes from $8440 to `$0571` on, and sets `$06CC` = 6.
+- Bank 7 $EBFA: the same two buttons slow a counter down (every 16 frames instead of every 4). Not tried.
+
+Seen in MesenCE (31 December 2026): Select held, then Start in the menu of the first player: $F6EC ran, the text came, then the tables of points and the total. Control run with Start alone: $F6EC did not run and the dice menu stayed. Left + Right held with Start in the opening show: `$06CC` = 6, `$77` = $23, and the first player stood in another place of the map. Control run: `$06CC` = 0, `$77` = 1.

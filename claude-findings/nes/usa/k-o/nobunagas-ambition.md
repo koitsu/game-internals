@@ -12,6 +12,8 @@ No secret button code was found. The parts of the game's code that check the but
 
 ## Technical details
 
+The script language of this game is explained in [koei/README-script.md](../../koei/README-script.md). `claude-findings/nes/koei/koei.py` decodes all its 499 routines.
+
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $C0DA, RESET $C000, IRQ $C139.
 
 Status: **from code, not yet run.**
@@ -21,7 +23,7 @@ A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
 ### Result: no secret codes found
 
-The game logic is Koei bytecode, as in Genghis Khan. `tools/koeivm.py` recognised every instruction but one in its 499 functions; the odd one, in bank 1 at $8339, was not looked into.
+The game logic is Koei bytecode, as in Genghis Khan. All instructions in its 499 functions are known.
 
 Programs get the pads with system call 6. All uses:
 

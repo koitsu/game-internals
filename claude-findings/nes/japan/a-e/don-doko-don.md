@@ -18,16 +18,22 @@ One wrong direction closes the code until you come to this screen again.
 
 Confirmed: tried in the emulator.
 
+### See the scores in the pause
+
+Press **Start** for the pause, then **Select**. The line at the bottom now shows the scores of both players and the high score. Select again brings the old line back.
+
+Confirmed: tried in the emulator.
+
 ## Technical details
 
 Mapper 33, 8x16K PRG, 32x8K CHR. NMI $C0CE, RESET $FFC7, IRQ $C238.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $C2D2. Buttons in `$03E4`, `$0303`, `$09`.
+Pad routine: the controllers are read at bank 7 $C2D2. `$03E4` / `$03E5` = new buttons of controller 1 / 2.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-### Code on the Game Over screen
+### The code for 12 credits (first reading; the screen is corrected below)
 
 On the Game Over screen press these eight in a row, each time **A together with a direction**: **Left, Up, Right, Down, Up, Right, Left, Down**. Bank 4 $96A0 compares them with the table $96ED (`82 88 81 84 88 81 82 84`). Select and Start are ignored; one wrong press closes the code until the next Game Over (`$78`).
 
@@ -49,3 +55,7 @@ The code sets `$21` to $0C (12) and draws two signs next to the cursor. `$21` is
 To test: Game Over screen, code: `$79` = 8, `$78` = 1, `$21` = $0C.
 
 Seen in MesenCE (26 December 2026): the code is not on a Game Over screen: $95F1 and $96A0 run on the screen for the number of players, right after Start on the title. After the eight directions `$79` = 8, `$21` = $0C and CREDIT 12; the two "signs" are the digits. With a wrong last direction `$21` stayed 6. In play `$21` was still 12.
+
+Read again on 31 December 2026: the checks at bank 7 $DDE5 and $FAD3 are not buttons. `$0303,x` is the position of an object on the screen. The other places are play, the pause (Start) and Select in the pause, each for one button. Reset ($FFC7) looks at no buttons.
+
+Seen in MesenCE (31 December 2026): pause in the first round (`$2D` = 3): Select at $C3C3 changed `$2E` from 0 to 1 and the bottom line showed the scores; Select again: 0 and the old line. Control run without Select: `$2E` stayed 0.

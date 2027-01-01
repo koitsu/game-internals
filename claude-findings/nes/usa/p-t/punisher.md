@@ -36,15 +36,15 @@ Confirmed: tried in the emulator.
 
 ### Finish a level with Select
 
-**Down, B, A, B, Up, Down, Down, Right**. Then press **Select** during a level to finish it. Only once.
+**Down, B, A, B, Up, Down, Down, Right**. Then press **Select** during a level to finish it at once. The code can be entered only once, but Select works in every level.
 
-The game accepted the code in the emulator. That Select finishes the level comes from reading the code only.
+Confirmed: tried in the emulator. Select was used in the first stage.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $E6E6, RESET $E54A, IRQ $E712.
 
-Status: **read in the code; tried in MesenCE.**
+Status: **read in the code; confirmed in MesenCE.**
 
 Buttons: `$02F7` / `$02F8` held (controller 1 / 2), `$02FB` / `$02FC` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
@@ -57,4 +57,6 @@ Buttons: `$02F7` / `$02F8` held (controller 1 / 2), `$02FB` / `$02FC` new. Bits:
 
 ### Seen in MesenCE
 
-Without a code: health $20, bullets 250, no weapon. With the codes the values were as above. For the fifth code only `$0130` = $10 was seen.
+Without a code: health $20, bullets 250, no weapon. With the codes the values were as above. The fifth code gave `$0130` = $10.
+
+Seen in MesenCE (31 December 2026): after the fifth code Select in stage 1 set `$030C` to 1: STAGE 1 COMPLETED, 0 of 5 enemies, then the next stage. Without the code Select did nothing (`$030C` = 0).

@@ -12,6 +12,8 @@ No secret button code was found. The parts of the game's code that check the but
 
 ## Technical details
 
+The script language of this game is explained in [koei/README-script.md](../../koei/README-script.md). `claude-findings/nes/koei/koei.py` decodes all its 1171 routines.
+
 Mapper 5, 16x16K PRG, 32x8K CHR. NMI $F671, RESET $F500, IRQ $FF66.
 Status: **from code, not yet run.**
 

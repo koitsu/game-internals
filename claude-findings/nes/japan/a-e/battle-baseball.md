@@ -15,17 +15,43 @@ Battle Baseball (Japan).nes
 
 Confirmed: tried in the emulator.
 
-**A + B** on controller 2 also does something in this menu; what it does is not known.
+### Win the league after one day
 
-The rest of the game was only checked by a script.
+1. Choose リーグ戦 (the league) and begin a new one with はじめる. Play the games of the day. (With COM against COM and みない, "don't watch", a game is over at once.)
+2. After the last game of the day the BANPRESTO-NEWS come. Press **A** until the announcer says いじょうのような けっかとなりました ("those were the results").
+3. Hold **A + B** on **controller 2**, and nothing else there.
+4. The announcer goes on: the winner of the league is ... your team! Press **A** on controller 1.
+
+Then three heroes on a black screen stop you: whoever wants to be the winner must beat them first. The next game is the final against the ヒーロー オールスターズ (Hero All Stars).
+
+Confirmed: tried in the emulator up to the page before the final. Without the buttons the league went on with its next day. The final itself was not played.
+
+### A team against itself
+
+In an open game (オープン戦) the second player cannot choose the team of the first one: the arrow jumps over it.
+
+1. Choose the first team as usual.
+2. For the second team hold **Select + Start** on controller 1. Now the arrow also stops on the first team. (In a game for two, controller 2 moves the arrow.)
+3. Press **A** there. Both teams are the same.
+
+Confirmed: tried in the emulator in a 1P GAME. Without the two buttons the arrow never stopped there.
+
+### All-Star players without colour
+
+1. Choose オールスター and pick the players of both teams.
+2. When you confirm the last question, hold **Select** on controller 1 until the next page comes.
+
+In the match the red of the figures is gone; the heroes are grey and white, as in an old film.
+
+Confirmed: tried in the emulator. Without Select they were red and white.
 
 ## Technical details
 
 Mapper 4, 32x16K PRG, no CHR ROM. NMI $C9DB, RESET $FEC1, IRQ $FEC0.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 31 $CB1F. Buttons in `$10`, `$24`, `$25`.
+Pad routine: the controllers are read at bank 31 $CB1F. `$24` / `$25` = held buttons of controller 1 / 2, `$2A` / `$2B` = new.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Hidden menu
@@ -43,3 +69,11 @@ Seen in MesenCE (26 December 2026): it is a **SOUND TEST** with BGM and SE numbe
 Most of these are marks that show if the memory survived a reset (kept high score) or belongs to this game:
 
 - bank 25 $84C3: "MINATO"
+
+### Select on the team pages
+
+- Bank 26 $B1E7 and $B205: when `$24` has Select and Start, the number of the other team, which the arrow must jump over, is replaced by $FF.
+- Bank 25 $A5FF, end of the All-Star choice: Select held (`$24` AND $20) raises `$607F`. Bank 31 $C9B9 then puts 0 into the colours `$0112`, `$0116`, `$011A` and `$011E` whenever the colours of the match are loaded.
+- Bank 29 $9166, last page of the news (`$6036` = 13, only in the league: `$6039` = 0): `$25` exactly $C0 (A + B on controller 2) copies your team `$6400` to the champion `$6417` and sets `$6422`, `$6423` and `$6424` to 1. Without it the game wants to see `$6410` = 69 and `$6411` = 8, the end of the season. Bank 31 $C64E goes on with the final. An earlier version of this file put this check into the sound test. That was wrong.
+
+Seen in MesenCE (31 December 2026): オープン戦, 1P GAME, first team ULTRA'S (`$08` = 0): the second arrow stayed at `$09` = 1 when Left was pressed; with Select + Start held it went to 0. After A the line-ups were US and US. All-Star: Select held at the end: `$607F` = 1, `$0112` = 0 and a grey pitcher; without it `$607F` = 0, `$0112` = $21 and a red one. League, all four games of the first day COM against COM: on the last page of the news A + B on controller 2: $91A5 ran, `$6422` to `$6424` = 1, then リーグゆうしょうは, the three heroes, and the final ULTRA against ヒーロー オールスターズ. Control run: the three stayed 0, and after the news the next day began.

@@ -8,33 +8,50 @@ Silva Saga (Japan).nes
 
 ## Secrets
 
-No secret that you can use was found. A test screen for the sound program (FAMICOM SOUND DEBUGER) is still inside the game, but nothing opens it.
+### No random battles
 
-The rest of the game was only checked by a script, and nothing was tried in the emulator.
+1. Wait for the title screen (PRESS START BUTTON).
+2. Press **Left, Left, Right, Right, Up, Down, Up, Down, Select, B** on controller 1. After a wrong button, begin again.
+3. The blue background of the title turns violet. Press **Start** and play.
+
+Until you switch off or press Reset, no enemies attack you while you walk. Battles that belong to the story probably still come.
+
+Confirmed: tried in the emulator. To get a battle quickly, the kind of ground was set by hand: without the buttons a monster came after 26 steps, with them none came on the same walk.
+
+### The name ろっくさむ
+
+1. Start a new game and enter the name **ろっくさむ**.
+2. In the game you are called **ロックサム**. The game writes this one name in katakana; on the name screen you can choose only hiragana.
+
+Confirmed: tried in the emulator. We know of no other effect.
+
+### Not reachable
+
+A test screen for the sound program (FAMICOM SOUND DEBUGER) is still inside the game, but nothing opens it.
 
 ## Technical details
 
 Mapper 4, 16x16K PRG, 32x8K CHR. NMI $C000, RESET $FBC3, IRQ $C186.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find, Reset and the names or passwords were read in the code; the rest of the game (enemies, levels) was not read line by line.
 
-Pad routine: the controllers are read at bank 11 $A523, bank 15 $D9AB. Buttons in `$05`, `$CE`, `$0100`, `$0101`.
+Pad routine: bank 15 $D9A0 (held `$04` and `$06`, new `$05`); another one for the sound test screen at bank 11 $A523 (`$CE`, `$CF`).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Result: no secret button code found
-
-The open points were read by hand later; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It stopped at the places listed below; on a short look they are ordinary (menus, movement, pause or leaving a screen). A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Places with more than one button
-
-- bank 7 $848D: `lda CE; cmp B3C4,x; dec 20; dec B6,x`
-
-### Words in the program
-
-These words were found as text: DEBUG. They can be part of an ordinary menu; no button code that leads to them was found.
 
 ### The word DEBUG
 
 "FAMICOM SOUND DEBUGER / MMC1 VERSION 1" is a test screen that came with the sound program in bank 8 (start $AE60, screen $ADAA, controls $AB40; it copies the buttons from `$04E5` to `$066D`). Nothing calls it.
+
+### Title sequence
+
+- Bank 15 $C5EC: each new press is turned into the number of its bit and compared with the list at $CBDD, read from its end (`$1A` = 9 down to 0): 01 01 00 00 03 02 03 02 05 06. 0 = Right, 1 = Left, 2 = Down, 3 = Up, 5 = Select, 6 = B. A wrong press sets `$1A` back to 9.
+- At the end $C606 writes colour 03 into the background colours (`$0100`...) and $80 into `$01A0`. No other place stores a value there.
+- $CD0F runs at each step. With `$01A0` = $80 it jumps over `dec $7E`, the number of steps to the next battle, so $CD1E (which chooses the enemies) is never reached.
+
+### Name
+
+Bank 15 $C9F7: when the first five letters are DB AF B8 BB D1 (ろっくさむ; list at $CA21), they are replaced by 9F AB E7 EA FD from $CA26 (ロックサム). An empty name gets four letters from $CA1D.
+
+### Test notes
+
+Seen in MesenCE (31 December 2026): after the ten presses `$1A` = $FF, `$01A0` = $80 and a violet title; with A instead of B at the end `$1A` = 9 and `$01A0` = 0. A new game and a walk in the first room, with `$84` = 0 and `$38` = $10 set by hand at $CD1E and $CD22 (world map, one kind of ground): without the sequence `dec $7E` ran 26 times and a battle began; with it, it ran 0 times and no battle came. A random battle at its normal place was not reached. The name was entered with the buttons: `$0170` = 9F AB E7 EA FD, and the first person who speaks says ロックサム.

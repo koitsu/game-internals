@@ -25,29 +25,18 @@ Confirmed: tried in the emulator.
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C2A3, RESET $C16F, IRQ $C290.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $D89A. Buttons in `$24`, `$25`, `$04E6`, `$04E7`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Secret name: ICHEAT gives a round select
 
-Enter **ICHEAT** as the first name in the high-score list, then **hold Select** when the game starts again: you can choose the round.
+The names of the two players together must be **ICHEAT** (not a name in the high-score list, as was first written here; see below). Then **Select** in play opens the box.
 
 - Bank 5 $AB22: Select must be held on either controller (`$06EE` / `$06EF`, bit $20). Then the name at `$0791` is compared with the table $AB1A "ICHEAT". The text "THIS GAME RESTART RODLAND" stands right before it.
 - $AB46: **Up** raises and **Down** lowers the round in `$0300`, from 0 to $22 (shown as 1 to 35). A, B, Select or Start confirms. Values from $1F up belong to the second part.
 - The ROM also has a SOUND TEST text (bank 4 $AB36). It is part of an ordinary list of menu lines with ONE PLAYER; no hidden button was found for it.
-
-### Words in the program
-
-These words were found as text: CHEAT, SECRET, SOUND TEST. They can be part of an ordinary menu; see above.
-
-### Words compared with memory
-
-Most of these are marks that show if the memory survived a reset (kept high score) or belongs to this game:
-
-- bank 5 $AB2D: "ICHEAT"
-- bank 7 $C215: "QUAGMIREx"
 
 ### Read again: the names of the two players
 
@@ -58,3 +47,5 @@ Most of these are marks that show if the memory survived a reset (kept high scor
 To test: `$0791`-`$0796` = 49 43 48 45 41 54 after the menu; in play press Select: the number appears, Up raises `$0300`.
 
 Seen in MesenCE (26 December 2026): names ICH (controller 1) and EAT (controller 2) in OPTIONS. In round 1 Select opened the box SECRET PASSWORD MODE / JUMP TO LEVEL 01 / UP DOWN TO CHANGE / PRESS SELECT TO RUN. Up four times: 05 (`$0300` = 4), A: round 5 began. On the last letter controller 1 did not leave the name line with Down; that is why controller 2 was used for the second name.
+
+The held buttons are in `$04E6` and `$04E7`, the new ones in `$06EE` and `$06EF`. Their other uses are the menus, the pause, and ending a text or a wait.

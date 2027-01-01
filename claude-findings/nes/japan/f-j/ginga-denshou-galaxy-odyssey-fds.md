@@ -21,18 +21,10 @@ Confirmed: tried in the emulator.
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. The names and passwords, if the game has any, were not read for special words.
 
 Pad routine: the disk system BIOS reads the controllers. Buttons in `$F5`, `$F7`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Hidden selector
-
-File 19 $6358: with **A + Up** held you can change two numbers, `$03B5` and `$03B6`. It looks like a selector for sound or colours. On which screen it works is not known.
-
-### Other places with more than one button
-
-- file 19 $6358: `lda F7; and #88; cmp #88; bne 636C; lda 03B5; sta 03B6; inc 03B6; jmp 63C5` (A + Up)
 
 ### Read again in the code (26 December 2026)
 

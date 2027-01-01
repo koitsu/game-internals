@@ -16,23 +16,23 @@ Wurm - Journey to the Center of the Earth! (USA).nes
 
 Confirmed: tried in the emulator.
 
-### Stage select and no damage
+### Stage select and a life that never ends
 
 1. Wait for the title screen.
 2. Hold **A, B and Up** on controller 1 and **A, B and Down** on controller 2, all at the same time. STAGE SELECT opens.
 3. Press **B** to go to the next stage (1-1 to 5-5).
-4. Press **Select** to switch TEST on. With it you take no damage.
+4. Press **Select** to switch TEST on. You still lose fuel, shield and life, but at zero you do not die.
 5. Press **Start** to begin.
 
-Confirmed: tried in the emulator.
+Confirmed: tried in the emulator, TEST in one of the stages with the vehicle. With TEST the game went on with no fuel and no shield. Without it GAME OVER came.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $EB5F, RESET $E000, IRQ $EF0A.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; tests in MesenCE are noted below.** All places that look at the buttons were read.
 
-Pad routine: the controllers are read at bank 7 $EC8C. Buttons in `$08`, `$04E7`, `$06`.
+Pad routine: the controllers are read at bank 7 $EC8C. `$06` / `$07` = held buttons of controller 1 / 2, `$08` = new of controller 1.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Result: no secret button code found
@@ -55,3 +55,11 @@ Title: bank 7 $F536. Held buttons: `$06` controller 1, `$07` controller 2.
 To test: watch `$34`, `$D2`, `$B3` and `$35`.
 
 Seen in MesenCE (26 December 2026): SOUND TEST with BGM and S E opened (`$35` = $17). With both pads STAGE SELECT 11 stood over the title; `$34` = $1E, `$D2` = 1. That you take no damage was not checked.
+
+### What TEST really does
+
+Correction: `$B3` does not prevent damage, as this file said before. Bank 7 $C6EB takes the damage from `$CA` (and the code before it takes fuel from `$C8` / `$C9`). Only when nothing is left, $C6FA looks at `$B3`: if it is not 0, the routine reports that you are still alive.
+
+Seen in MesenCE (31 December 2026): fourth stage of the list, `$C8` = 16 and `$CA` = 3 set by hand. With TEST: both went to 0 ($C6F6 and $C6DA ran), the vehicle flew on and later picked up new shield. Control run without TEST: $C6FE ran and GAME OVER came.
+
+Read again on 31 December 2026: the other places are menus and play. The five passwords at $D4AF (0000, 3196, 3569, 1719 and 1024) are the ordinary ones of the five parts of the story; every other number starts at the beginning. Reset looks at no buttons.

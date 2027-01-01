@@ -26,11 +26,11 @@ Choose PASSWORD on the title screen.
 | Password | What you get |
 |---|---|
 | **1214** | stage 1 with the best equipment |
-| **2082** | the last stage with nearly the best equipment |
-| **7240** | stage 1 with the ordinary equipment and one different value; what it means is not known |
+| **2082** | stage 8, the last one, with nearly the best equipment |
+| **7240** | stage 1 with the ordinary equipment, but with 240 MP instead of 0 |
 | 9290, 8009, 0720, 9025, 0127, 7013, 0926, 3280 | stages 1 to 8 (probably the normal passwords of the game) |
 
-Partly confirmed: 1214, 2082 and 7240 were tried in the emulator. 1214 gave the best shot, engine and shield, 2082 the same engine and shield with the ordinary shot. The stage of 2082 and the other passwords come from reading the code.
+Partly confirmed: 1214, 2082 and 7240 were tried in the emulator. 1214 gave the best shot, engine and shield, 2082 the same engine and shield with the ordinary shot. 2082 began in stage 8, and 7240 in stage 1 with MP 240 of 240. The other passwords come from reading the code, except 9290, which began in stage 1 with MP 0.
 
 ### Enter the stage from anywhere on the map
 
@@ -61,3 +61,5 @@ Buttons: `$F8`/`$F9` new, `$F6`/`$F7` held. Bits: A=01 B=02 Select=04 Start=08 U
 Seen in MesenCE (26 December 2026): the menu "Hyper Debuggers Mode" opened, stage 02 was set and the game began at STAGE 2.
 
 Seen in MesenCE (30 December 2026): sound number 0B and Start: `$27`, `$28` and `$0450` = $E0; with 00 they were $20, $00 and $20.
+
+Seen in MesenCE (31 December 2026): passwords typed with the buttons. 7240: `$28` and `$29` = $F0. 2082: `$15` = 7, screen STAGE 8. 9290: `$28` = 0. The three special passwords take their stage from bank 5 $9519 (00 00 07).

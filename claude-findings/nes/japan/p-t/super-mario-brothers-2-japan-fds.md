@@ -26,7 +26,9 @@ Confirmed in the emulator. (The 8 stars were set there by hand.)
 
 ### World 9
 
-Finish World 8 after you have been in **every world from 1 to 8** in the same game, without a warp that leaves one out. The game then goes on to World 9, with your last life. Not tried yet: this comes from reading the game's code.
+Finish the last castle of **every world from 1 to 8** in the same game, without a warp that leaves one out. After the ending the game goes on to World 9, and you have only one life.
+
+Confirmed in the emulator, with the marks for the finished worlds set by hand. When one of them was missing, the title came back.
 
 Both dumps of the game have the same secrets.
 
@@ -48,7 +50,7 @@ stars the check is skipped and you start in world 1.
 
 ### Secret: World 9
 
-$6305: every new world sets one bit of `$07FA` (table $62F7: 01 02 04 08 10 20 40 80). $C477 clears it at the title. In the program of the ending, $C781: when `$07FA` = FF and `$07FB` = 0, $C793 clears it, sets `$075A` (lives) to 0 and goes to $63D7, which adds 1 to `$075F`, at most 8: World 9.
+$6305: the end of every castle sets one bit of `$07FA`, for the world in `$075F` (table $62F7: 01 02 04 08 10 20 40 80). $C477 clears it at the title. In the program of the ending, $C781: when `$07FA` = FF and `$07FB` = 0, $C793 clears it, sets `$075A` (lives) to 0 and goes to $63D7, which adds 1 to `$075F`, at most 8: World 9.
 
 ### Version: DV 2
 
@@ -63,3 +65,5 @@ All the code named here is at the same addresses in both dumps. `$D29F` = 8 with
 | $6204 | Start pauses |
 
 Seen in MesenCE (26 December 2026): with the star count `$D29F` set to 8 by hand, A + Start on the title began WORLD A-1. Without the stars the same buttons began WORLD 1-1.
+
+Seen in MesenCE (31 December 2026): World 8-4 was loaded by changing `$075F`, `$075C` and `$0760` and losing a life; then the end of the castle was started by hand (`$0770` = 2, `$0772` = 0). With `$07FA` = FF `$075F` became 8 and WORLD 9-1 began. With F7 (world 4 missing) the title came back. The disk marked DV 2 did the same with `$07FA` = FF.

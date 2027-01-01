@@ -21,6 +21,8 @@ Confirmed: tried in the emulator.
 
 ## Technical details
 
+The script language of this game is explained in [koei/README-script.md](../../koei/README-script.md). `claude-findings/nes/koei/koei.py` decodes all its 866 routines.
+
 Mapper 5, 16x16K PRG, 16x8K CHR. NMI $F641, RESET $F500, IRQ $FF34.
 
 Status: **from code; the music test was run in MesenCE.**
@@ -51,7 +53,7 @@ reach the part at $95AD that knows A and B. Nothing on the screen mentions eithe
 
 ### Other checks
 
-The game logic is Koei bytecode. `tools/koeivm.py` recognised every instruction in all 866 functions. Programs get the pads with system call 15, through $C5D0, $C5FA and $C898 in bank 15. All callers were checked:
+The game logic is Koei bytecode. `claude-findings/nes/koei/koei.py` recognised every instruction in all 866 functions. Programs get the pads with system call 15, through $C5D0, $C5FA and $C898 in bank 15. All callers were checked:
 
 | Code | Buttons handled |
 |---|---|
