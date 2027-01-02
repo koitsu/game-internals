@@ -8,13 +8,13 @@ Lutter (Japan) (Disk Writer).fds
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at file 0 $D9E9, file 16 $9418. Buttons in `$00`, `$67`, `$68`, `$0687`.
+Pad routine: file 0 $D9C0 for the title (both controllers together in `$33`) and file 16 $93EB for the game (both together in `$0689`). The game calls $93E1, which gives the held buttons.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+All 28 calls of $93E1 and the one test of `$33` were read. They are ordinary: Start on the title (file 0 $D34D), waiting for a button or until all are let go (file 16 $9383 to $93C0), walking, a door that wants one direction ($6B0B), the menus and A or B to go on. Controller 2 does the same as controller 1. The start of the program was not searched for more than this.

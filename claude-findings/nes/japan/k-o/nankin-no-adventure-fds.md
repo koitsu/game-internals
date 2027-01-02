@@ -8,14 +8,18 @@ Nankin no Adventure (Japan) (Disk Writer).fds
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
 The disk system BIOS reads the controllers: `$F5` new, `$F7` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+- File 8 (MAINA) $BFDC to $C0D9 and $C48F to $C59A: A chooses, B goes back, the D-pad moves the arrow, Start opens a page of its own ($CC04).
+- File 8 $D940 and $D97C: A and B on the pages for the disk.
+- File 6 (OPENING) $6040 and $6100: Start ends the opening, Up, Down and A choose in the menu.
 
-Holding A or B makes the text come faster.
+Controller 2 is not used. No combination of buttons is tested.
+
+Holding A or B makes the text come faster (file 8 $C7E3).

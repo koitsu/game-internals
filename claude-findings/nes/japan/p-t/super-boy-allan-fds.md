@@ -8,12 +8,18 @@ Super Boy Allan (Japan).fds
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
 The disk system BIOS reads the controllers: `$F5` new, `$F7` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+- File 4 $6149: Start for the pause.
+- File 4 $7FBF: Select opens the page with your things, $80B8 to $80F3 is that page.
+- File 4 $A0D8: A, $A0E6: B (pressed, or held for a longer time), $A0F1 and $A3BB: the directions.
+- File 5 $BF84: Start leaves the title.
+- File 14 $8842 to $9DD5: Start, or any button, goes on with pages of text and pictures.
+
+Parts of this game are also on a disk of the makers (`sunsoft-dev-disk-lot-j226i22-no-3-fds.md`).

@@ -8,15 +8,17 @@ Igo Shinan (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $C200, RESET $C400, IRQ $FFF0.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 1 $C5C6. Buttons in `$2F`.
+Pad routine: bank 1 $C5B0. Held buttons in `$2E`, new ones in `$2F`. Controller 2 is not read.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up. The four games of this series (`igo-shinan`, `-92`, `-93`, `-94`) were compared; they read the controllers in the same way.
+Every use is ordinary: moving the arrow in the menus and on the board ($CBF2 and $DA80; both repeat while you hold a direction), A to confirm or go on, B to go back. Select and Start only leave one page ($DDA2), like A and B. Reset looks at no buttons.
+
+The four games [Igo Shinan](igo-shinan.md), ['92](igo-shinan-92.md), ['93](igo-shinan-93.md) and ['94](igo-shinan-94.md) were compared. The later three let you switch the music off with Select; this one does not.

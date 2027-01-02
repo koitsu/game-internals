@@ -8,15 +8,25 @@ Igo Shinan '93 (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+### Switch the music off
+
+Press **Select**. The music stops. Press it again and it comes back. Nothing on the menu says so; we do not know if the manual does.
+
+Seen in the emulator in the memory of the game; we did not listen to it.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 4x8K CHR. NMI $C200, RESET $FFC0, IRQ $C100.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 7 $C606. Buttons in `$2F`.
+Pad routine: bank 7 $C5F0. Held buttons in `$2E`, new ones in `$2F`. Controller 2 is not read.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up. The four games of this series (`igo-shinan`, `-92`, `-93`, `-94`) were compared; they read the controllers in the same way.
+Bank 7 $E57C: a new Select changes `$7F` between 0 and 1. While it is 1, no music is started (`$0300` and `$0301` = 0); otherwise the number of the music comes from `$7E`.
+
+Seen in MesenCE (1 January 2027): `$7F` changed between 0 and 1, and the number of the music `$0300` between 2 and 0, in the menu. Without Select they did not change.
+
+The other uses are ordinary: moving the arrow in the menus and on the board, A to confirm, B to go back, and Up and Down to enter a number of four digits ($E6A8). Reset looks at no buttons.
+
+The four games [Igo Shinan](igo-shinan.md), ['92](igo-shinan-92.md), ['93](igo-shinan-93.md) and ['94](igo-shinan-94.md) were compared. ['91](igo-shinan-91.md) and the first game have no such test of Select.

@@ -8,12 +8,15 @@ Seiken Psychocalibur - Majuu no Mori Densetsu (Japan).fds
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
 The disk system BIOS reads the controllers: `$F5` new, `$F7` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+- File 3 $8EB7 and $904B: Select for the pause. $9D76: B uses the thing that you have chosen. $91CD: the question with two answers.
+- File 4 $A144: Start opens the page with your things, $A273 to $A2E1 is that page.
+- File 4 $AA5A and $ACFF: a counter goes down only while you hold a direction. When it is 0, a helper that you used can be used again. So walking brings it back and standing still does not.
+- File 7 $CA57 to $CE91: the saved games and the name. The name is not compared with anything there.

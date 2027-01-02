@@ -22,21 +22,15 @@ Confirmed: tried in the emulator.
 
 Confirmed: tried in the emulator.
 
-The password screen was not checked for special passwords.
+The American version has both secrets too. No special password was found.
 
 ## Technical details
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $EE55, RESET $C000, IRQ $C000.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; both secrets were tried in MesenCE.** Every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line.
 
-Pad routine: not found by the scan.
-
-### Result: not checked
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-The scan did not find where this game keeps the buttons, so nothing can be said about secret codes. The code has to be read by hand.
+Pad routine: bank 7 $C252, controller 1 only, result in `$0133`.
 
 ### Secrets: counted d-pad presses
 
@@ -54,3 +48,11 @@ To test: watch `$0136`, `$0135`, `$010E` and `$0116`.
 Seen in MesenCE (26 December 2026): in the first scene 100 presses of Down raised `$010E` from 0 to $0F. The screen shows these points as ANGER (0015).
 
 Seen in MesenCE (26 December 2026): after 20 turns `$0135` = $6A and there was no medicine, after 40 turns `$0116` = 1 and the screen showed x1. Each direction switches its bit on and, in the next turn, off again, so 16 counts need about 32 turns.
+
+### Password
+
+Bank 5 $8F58 is the page where you write the password. $9248 undoes the scrambling (exclusive-or with bytes of the program) and compares the sum with `$010A`. No fixed word is compared.
+
+### The American version
+
+All 74 uses of `$0133`, `$0135` and `$0136` are the same as in [Rambo (U)](../../usa/p-t/rambo.md).

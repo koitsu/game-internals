@@ -8,15 +8,30 @@ Garfield no Isshukan (Japan) (En).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+### Choose the stage
+
+1. Wait on the title (PUSH START).
+2. On **controller 2**, press **B + Up + Left** together. Press no other button.
+3. Let go and press them again for each stage that you want to skip: once for the second stage, twice for the third, and so on up to 8 times for the ninth and last. The 9th time brings you back to the first.
+4. Press **Start** on controller 1.
+
+Nothing on the screen or in the sound tells you that it works, so count well.
+
+Confirmed in the emulator: after 3 and after 8 times the game began in other places. Without the code, and with the same buttons on controller 1, it began in the first stage.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 4x8K CHR. NMI $C063, RESET $C000, IRQ $8080.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 4 $A185. Buttons in `$3B`, `$3C`, `$3F`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Pad routine: bank 4 $A16B. Controller 1: `$3B` held, `$3D` the picture before. Controller 2: `$3C` and `$3E`.
+Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+### Choosing the stage
+
+Bank 7 $F124, on the title (`$0302` = 3) as long as Start is not pressed: if `$3C` is $52 (B + Up + Left) and was not $52 in the picture before (`$3E`), the stage `$0311` goes up by 1, and 9 becomes 0. In the game $F1D1 adds 1 after each stage; at 9 comes the ending ($F31E).
+
+Seen in MesenCE (1 January 2027): three times = `$0311` 3, eight times = 8, nine times = 0. The number stayed the same after Start, and the picture was another one than without the code. Controls: without the code, and with B + Up + Left on controller 1, it stayed 0. Pressed in the game itself: nothing.
+
+This is the only use of controller 2. The others are walking, jumping and hitting, Select for the thing in use ($D23E) and Start for the pause. Reset looks at no buttons.

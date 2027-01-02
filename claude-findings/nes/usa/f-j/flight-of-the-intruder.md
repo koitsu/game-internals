@@ -8,15 +8,25 @@ Flight of the Intruder (USA).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None that you can use. Nothing was tried in the emulator.
+
+### Leave the mission (switched off)
+
+In a mission, **B + Start** together would end the mission at once. The makers left this in the program but switched it off, and nothing in the game can switch it on. Start alone is the normal pause.
+
+From the code only.
 
 ## Technical details
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C600, RESET $C000, IRQ $C68B.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; only a switched-off code found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $CAEF. Buttons in `$0520`.
+Pad routine: bank 7 $CAE3, which reads each controller three times. Buttons in `$0520` (controller 1) and `$0521` (controller 2). `$0595` would exchange the two, but it is never set.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The button variable `$059E` that the script found is wrong, so its search says little.
+### B + Start
+
+Three places test B and Start together: bank 0 $8BBE, bank 0 $A034 and bank 4 $A58C. They go on to the code that leaves the mission (`$0527` = 3) only if bit 7 of `$BA` is set. The only write to `$BA` in the program is the 0 at Reset (bank 7 $C3BC).
+
+The other uses are the menus (bank 3 $A838 to $AC2B), flying and the pause. Reset clears the memory. There are no passwords.

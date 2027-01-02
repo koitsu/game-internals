@@ -8,15 +8,15 @@ Tanigawa Kouji no Shougi Shinan II (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, no CHR ROM. NMI $8200, RESET $FFB0, IRQ $FFD3.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $8BA7, bank 3 $AB3B. Buttons in `$C4`, `$C5`, `$C6`, `$C7`.
+Pad routine: the controllers are read at bank 0 $8BA7, bank 3 $AB3B. Held buttons in `$C5` (controller 1) and `$C6` (controller 2). `$C7` says which of the two is used at the moment, and `$C4` is only for reading.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up. The disk version of this game reads the controllers in the same way.
+Banks 0, 1, 3 and 4 each have the same small routines: one waits until the buttons are let go (bank 0 $8BC5), one gives back A or B ($8BCC) and one the direction ($8BED). The game asks for buttons only through them, and no list of buttons was found. The disk version of this game reads the controllers in the same way.

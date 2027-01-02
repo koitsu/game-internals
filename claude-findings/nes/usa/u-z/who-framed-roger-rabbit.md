@@ -30,9 +30,9 @@ Confirmed: tried in the emulator.
 
 Mapper 7, 8x16K PRG, no CHR ROM. NMI $FFB4, RESET $FFF2, IRQ $FFC3.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 0 $84F6. Buttons in `$17`, `$16`.
+Pad routine: bank 0 $84F6. Held buttons in `$16` (controller 1) and `$18` (controller 2), new ones in `$17` and `$19`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### More lives with a password
@@ -60,3 +60,7 @@ To test: a right password, Select + Down held at the last A: `$C4` = 6.
 - $DEC5 compares the 24 places `$05BC`-`$05D3` with the text at $DE93, `ROGERTHE RABBIT ANDEDDIE`, before the normal check. If it is equal, $DEAC copies the table $E9C2 into the 23 item counts `$0574` to `$05A0`. The same table is what you get when you find an item ($E94F).
 
 Seen in MesenCE (26 December 2026): 23 letters put in by hand, the last one with A. `$C4` = 3, `$0574` = 8, `$0576` = 5, `$05A0` = 3, and the game began. The same with Select + Down held: `$C4` = 6 and 6 faces on the screen. With one wrong letter: back to the title.
+
+### The other button tests
+
+Title: Select changes the line (bank 0 $816E), and a new button of either controller ends the demo (bank 0 $813F). In the game: Start for the pause (bank 1 $AADF), Select with a direction to choose an item (bank 1 $8D0F and $8D5D), walking, jumping and hitting. Controller 2 is used for nothing else. No other combination is tested.

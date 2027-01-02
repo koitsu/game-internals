@@ -11,18 +11,18 @@ Dash Galaxy in the Alien Asylum (USA).nes
 ### Level select
 
 1. On the title screen hold **B + Select + Up + Left**.
-2. The title shows "SELECT STARTING LEVEL: 00". Choose a level.
+2. The title shows "SELECT STARTING LEVEL: 00". **Up** and **Down** choose a level from 00 to 09.
 3. Press **Start**.
 
 Confirmed: tried in the emulator.
 
-The rest of the game was only checked by a script, so other secrets may have been missed.
+The other button tests of the game were read too; there is no other secret in them.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $919B, RESET $90AC, IRQ $9295.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
 Pad routine: the controllers are read at bank 0 $9358. Buttons in `$053E`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -33,6 +33,6 @@ On the title screen hold **B + Select + Up + Left** (`$053E` = $6A): bank 0 $9D1
 
 Seen in MesenCE (26 December 2026): the title shows "SELECT STARTING LEVEL: 00". Start then begins the game at that level.
 
-### Other places with more than one button
+In the choice, Up raises the level as long as it is below $0A and Down lowers it; the level is in `$0553`.
 
-- bank 0 $9D15: `lda 053E; and #6A; cmp #6A; bne 9D27; jsr 9D48; lda #00; sta 055F; rts` (B + Select + Up + Left)
+The other uses of `$053E` are ordinary: Start for the pause ($92B4), B and Select for actions in the rooms, and the directions. Controller 2 is not used. The demo plays from the table at $939A. Reset clears the memory and looks at no buttons. The game has no names or passwords.

@@ -8,15 +8,17 @@ Honoo no Toukyuuji - Dodge Danpei 2 (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 69, 16x16K PRG, 32x8K CHR. NMI $F645, RESET $F536, IRQ $F816.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 2 $9D85, bank 3 $97E8. Buttons in `$F5`, `$F7`, `$11`, `$F8`, `$26`, `$040E`.
+Pad routine: bank 15 $FD3E; other banks hold copies of it. Controller 1: `$F7` held, `$F5` new. Controller 2: `$F8` and `$F6`, without Select and Start.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+Every use is ordinary: Start or A on the title and to end the demo (bank 15 $F4EA, bank 11 $A447), Up and Down in the menus (bank 10 $926C to $9520), yes or no before a saved game is deleted (bank 10 $9591), choosing the players (bank 10 $96A8 and $9868, both controllers), Up in the match (bank 0 $8990, bank 10 $8C32; what it opens was not looked up), and moving, throwing and catching (bank 0 $963F, for player 2 $84EE). Controller 2 works only in the game for two.
+
+There is no password, so the word HEBE of the [first game](honoo-no-toukyuuji-dodge-danpei.md) cannot be used. Reset looks at no buttons.

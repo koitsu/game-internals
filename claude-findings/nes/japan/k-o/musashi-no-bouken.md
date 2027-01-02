@@ -8,15 +8,45 @@ Musashi no Bouken (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+### Start with a very strong hero
+
+1. Wait for the title screen.
+2. Press **Select, B, A, Left, Right, B, Right, Select**. A sound plays.
+3. Press **Start** and begin a new game.
+
+After the long story at the start, Musashi is at level 45 with 255 energy, 255 magic, 205 in the other values and 65535 gold. He also carries a set of items.
+
+The code works on the title screen only, not in the menu that follows. Reset switches it off.
+
+Confirmed: tried in the emulator. Without the code he is at level 1 with 15 energy and no gold.
+
+### Sound test
+
+On the title screen press **A, B, A, B, A, B, Right, Select**. A small box with a number opens.
+
+- **Left / Right**: music or sound effects.
+- **Down / Up**: one number higher or lower.
+- **A** plays it, **B** stops it.
+
+To leave, press Reset.
+
+Confirmed: tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $74D0, RESET $C000, IRQ $C000.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 3 $BCD3. Buttons in `$6B`.
+Pad routine: bank 3 $BCD3. New buttons in `$6B`, those of the time before in `$6C`. Each new button also goes into a list of the last 8 presses, `$6A1D` to `$6A24`, the latest first.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The comparison at bank 0 $BF1F is a mark of 8 bytes in the save RAM.
+Correction: the comparison at bank 0 $BF1F is not a mark in the save RAM, as we wrote here before. It compares the last 8 presses with a list.
+
+### The two codes
+
+- The title loop is at bank 7 $E36B. Lists, the latest press first: bank 0 $BF30 (20 01 40 01 02 80 40 20) and $BF38 (20 01 40 80 40 80 40 80).
+- Strong hero: bank 7 $E386 calls bank 0 $BF03. If the list fits, sound $1E plays and `$C9` = 1. When a new game begins, bank 7 $E3D3 looks at `$C9` and calls bank 1 $BF90, which copies 11 values from $BFAB to `$64EB` (level $2D, and so on) and 9 items from $BFB6 to `$650F`.
+- Sound test: bank 7 $FE8B.
+
+Seen in MesenCE (1 January 2027): with the code, `$64EB` = $2D, `$64EC` = $FF and `$650F` = $18 after the story, and the page with the values showed level 45. Without it `$64EB` = 1, and $E3DE never ran. The sound test was opened too.

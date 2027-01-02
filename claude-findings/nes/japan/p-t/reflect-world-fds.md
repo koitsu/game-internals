@@ -23,9 +23,9 @@ Confirmed: tried in the emulator. The area, the name and the death were set by h
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **from code; tests in MesenCE are noted below.** Besides the part below, the calls of the button service that we found were read; the rest of the game was not read line by line. No other secret was found.
 
-Pad routine: the controllers are read at file 2 $CA83. Buttons in `$0513`, `$00`, `$02`.
+Pad routine: file EP, $CA60 (service number $31). It gives the held buttons in A and the new ones in X; `$93` keeps the held ones. Both controllers count, controller 2 without Select and Start.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Secret name: HIMAMURA
@@ -50,3 +50,13 @@ To test: before loading `$0511` = $73 and `$32` = 5 or more; hold A + B + Select
 Seen in MesenCE (26 December 2026): new game, in the field. Name HIMAMURA written into the save (`$6010`), `$0511` = $73, and the game over started by hand ($C42C = $E1). `$32` went 1, 2, 3, 4, 5. A + B + Select + Start: $9790 ran and `$051C`-`$051F` were all $FF; a new game has $64 (100). The screen was black at PRESS START and after loading, probably because of the forced game over. Not tried without the buttons.
 
 Seen in MesenCE (26 December 2026): the black picture of the earlier test came from the test itself: the change at $C42C that forces the game over was still there after loading and started the next one. With the old byte ($BD) put back, the field came after loading and Select showed STATUS, PLAYER HIMAMURA, GOLD 4294967295. The same with Start alone: GOLD 100. The disk stayed on side B; with side A the loading stopped with ERR.07.
+
+### The calls of the button service
+
+Correction: `$0513` is not a button variable, as we wrote here before. The button service never writes it.
+
+- File WL: $800D waits for Start; $958D, $974A and $9775 belong to GAME OVER (see above).
+- File GM: $C3BD gives the directions and the new buttons for the field, $B2C5 waits for Start in the pause.
+- File BP: $7587 does the same for the fights, $7541 waits for Start in the pause.
+
+Only GAME OVER tests a combination of buttons.

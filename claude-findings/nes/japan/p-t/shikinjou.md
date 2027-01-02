@@ -8,15 +8,18 @@ Shikinjou (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, no CHR ROM. NMI $C006, RESET $FFB0, IRQ $C003.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $D3A5. Buttons in `$8E`.
+Pad routine: the controllers are read at bank 7 $D3A5. Held buttons in `$8E` ($D38B); $D379 makes a number for the direction from them, `$8D`. Controller 2 is not read.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+- Bank 7 $E5AC: Start on the title. $DA02: Start for the pause.
+- Bank 7 $DA75: B opens the menu and A takes moves back.
+- Bank 7 $EBF2: the menu with six lines. The next stage can be chosen only up to the highest that you reached (`$07F0`, `$07F1`).
+- Bank 7 $F224: the password of eight digits, which are four numbers below 35. They hold the stage, the kind of game and one free number that hides the others. It accepts any stage up to 150, and there is no special password.

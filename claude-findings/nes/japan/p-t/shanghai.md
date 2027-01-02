@@ -35,3 +35,5 @@ Buttons: held `$F7`/`$F8`, new `$F5`/`$F6`. Bits: A=80 B=40 Select=20 Start=10 U
 Bank 5 $80D2 `lda $F7; cmp #$6A`; $821E and $826E `cmp #$E5`, then $8291, text at $82D4.
 
 Seen in MesenCE (2026-12-26): both screens.
+
+An early version of the game is on a disk of the makers (`sunsoft-dev-disk-lot-j226i22-no-3-fds.md`). These two button codes are not in it.

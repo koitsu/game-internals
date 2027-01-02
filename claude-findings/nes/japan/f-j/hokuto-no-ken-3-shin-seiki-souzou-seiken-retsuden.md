@@ -8,15 +8,17 @@ Hokuto no Ken 3 - Shin Seiki Souzou Seiken Retsuden (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $C883, RESET $FFF0, IRQ $C9B2.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $AE8F. Buttons in `$05`, `$03`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Pad routine: bank 7 $AE7B. Controller 1: `$03` held, `$05` new. Controller 2 is read into `$04` and `$06`, but never used.
+Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
 3:$BF9A and 8:$BC3F compare the place of the player and the number of the map with lists of places (hidden things to find with the search command, a normal part of the game). 10:$BE92 is the mark MASAHIRO in the save RAM.
+
+The order of the bits was wrong here before. The tests are: A ($F263, $B1B3) to open the commands and to confirm, B ($F27A) to cancel, and the directions for walking (bank 5 $BBC6), the menus and the names (bank 12 $BD9E). Start and Select are used for nothing. A part that would let controller 2 help ($AE4D) is never called, and its switch `$09` is never set. Reset looks at no buttons.

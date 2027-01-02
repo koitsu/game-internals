@@ -65,3 +65,7 @@ Bit 7 would leave out the opening scene. No button changes this byte, so these a
 ### Reset
 
 No button is read there. RAM is cleared.
+
+### The Japanese game
+
+[Ninja Ryuuken Den III](../../japan/k-o/ninja-ryuuken-den-iii-yomi-no-hakobune.md) does not have the code for 99 continues. Its title tests only Select, Up, Down and Start. The switched-off stage select and sound test are in both versions.

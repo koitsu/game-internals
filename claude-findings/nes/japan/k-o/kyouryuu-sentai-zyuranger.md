@@ -8,15 +8,19 @@ Kyouryuu Sentai Zyuranger (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $CF4F, RESET $FE00, IRQ $E8AB.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $C665. Buttons in `$1A`, `$036B`, `$20`.
+Pad routine: bank 7 $C626. Held buttons in `$1A` (controller 1) and `$1B` (controller 2), new ones in `$1E` and `$1F`. Copies in the game: `$036B` and `$0367`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+Every use is ordinary: the title (Select and Start, bank 5 $A8DD and $A910), the small games for one or two players (bank 5 $85BF to $9F0E), the menus (bank 1 $8456, bank 7 $C510), the pause (Start, bank 7 $C5FD), and moving, jumping and shooting.
+
+The password has three signs, each with three pictures, so there are 27 of them. Bank 1 $816D accepts eight. The game shows the same eight itself (table at bank 7 $C5C0): four places in the game, each with `$B5` = 0 or 1.
+
+Bank 7 $C652 would start the game again when Start is pressed with Select held. No call or jump to it was found. Reset looks at no buttons.

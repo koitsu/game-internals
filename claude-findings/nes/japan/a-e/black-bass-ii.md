@@ -45,9 +45,9 @@ Confirmed: tried in the emulator. That this kind is the black bass was taken fro
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $FB88, RESET $FB32, IRQ $FB32.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 7 $F989. Buttons in `$17`.
+Pad routine: bank 7 $F97D. `$17` = controller 1, `$18` = controller 2; `$63` chooses which one is used (two players take turns). Bank 7 $C8B6 puts the held buttons in `$0370` and the new ones in `$036F`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Secret name: MIRUN
@@ -80,3 +80,12 @@ Seen in MesenCE (26 December 2026): name MIRUN, beginner tournament, first throw
 The number is drawn as in the American version: 0.0 to 12.7. `$0408` is the **kind of fish** (0 = black bass). `$030E` is the number of the special spot under the boat ($E500), 0 = open water; it is not the first lake. There the kind is 1, 2 or 3 by chance, with the name always 0.
 
 Seen in MesenCE (26 December 2026): a hooked fish made by hand as in the American version, A held. With `$9C` = 1 the screen showed 1.2 and then 3.6 (`$0411` = $19 and $49), without it 0.0. Throw with `$030E` = 0: `$0408` = 0 with the name ($C3EF ran), 3 without.
+
+### The other button tests
+
+- Bank 7 $F8FD: Start for the pause.
+- Bank 7 $DF46, with a fish on the hook: A pulls ($E003), B gives line ($E0E7), the directions, and Select ($E10B). Select works once for each fish: by chance (100, 80 or 60 percent, by `$044C`) the values of the fish's pull are set to 0. We do not know if the manual tells about it. Not tried.
+- Bank 7 $D461: the directions, A, and A + B together only choose a picture of the angler (`$039F`).
+- Bank 6: the menus and the pages (A or Start).
+
+Reset clears the memory and looks at no buttons. The only special name is MIRUN.

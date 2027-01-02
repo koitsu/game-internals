@@ -8,15 +8,15 @@ Kaguya Hime Densetsu (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $C000, RESET $FF1E, IRQ $51DF.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 15 $C1F8. Buttons in `$38`, `$5F`.
+Pad routine: bank 15 $C1DE. Held buttons in `$38` (controller 1); `$5F` is a copy. Controller 2 is read into `$3A`, but never used.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+All 45 uses of `$38` and the uses of the copy are ordinary: walking and fighting (bank 15 $F008 to $F944, bank 14 $8DF6 to $9EA0), A to confirm, the menus with Up and Down (bank 14 $A093 and $A34C), Start to begin and for the pause (bank 15 $C822, $F4B6), and Select and Start on one page (bank 14 $A824 and $A829). No test wants several buttons. Reset looks at no buttons.

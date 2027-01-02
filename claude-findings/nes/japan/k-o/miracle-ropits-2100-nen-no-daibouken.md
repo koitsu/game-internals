@@ -21,7 +21,7 @@ Confirmed: tried in the emulator.
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C0C9, RESET $C008, IRQ $61E3.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
 Pad routine: the controllers are read at bank 7 $C2F7. Buttons in `$41`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -32,10 +32,6 @@ Without ever letting go of everything, go through these states on the D-pad and 
 
 It sets `$CB` (player 1) or `$CC` (player 2) to 3. $C711 counts these numbers down for each life or continue, so it gives you three more. Which of the two was not proved.
 
-### Other places with more than one button
-
-- bank 7 $CA23: `lda 41,x; cmp CA4B,y; bne CA2C; inc 52,x; jsr C380; jmp CA0A; ldx E8; lda 52,x`
-
 ### Read again: where the code counts
 
 Bank 7 $C9E0 shows GAME OVER for one player (called from $C71C-$C770 when `$CB` or `$CC` reaches 0) and reads the held buttons `$41`,x while the music plays. Progress is in `$52`,x. Other states in between are ignored, there is no reset to the start. So "let go of Down" (A + B again) does no harm.
@@ -45,3 +41,5 @@ At $CA13 it needs `$06E0`,x other than 0. The only place that sets it is bank 2 
 To test: `$06E0` must be $FF (take an extra life). On GAME OVER the six states of `$41`: 80 C0 C8 C4 40 00: `$52` = 6, then `$CB` = 3 and play goes on.
 
 Seen in MesenCE (26 December 2026): the last life and the mark for the extra life (`$06E0` = $FF) were set by hand. At GAME OVER the six steps with controller 1: `$52` = 6, and after the music `$CB` = 3 and the game went on.
+
+The other uses of `$41` are ordinary: Start on the title and for the pause ($EE7E), Select to change the number of players ($C50B), and Start or Select to leave the demo ($C56D). Reset ($C008) looks at no buttons; it only keeps the scores when `$AC` and `$AD` are still $14 and $22.

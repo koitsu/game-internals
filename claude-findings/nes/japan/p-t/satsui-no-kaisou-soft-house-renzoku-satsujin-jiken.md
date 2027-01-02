@@ -8,15 +8,25 @@ Satsui no Kaisou - Soft House Renzoku Satsujin Jiken (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+### Save without waiting for the end of a chapter
+
+While the list of commands is open (look, ask, move and so on), press **Select and Start at exactly the same time**. The game asks if you want to save. Nothing on the screen tells you about it.
+
+It works only in chapters 2 to 6, not in chapter 1. If you press Select a moment too early, nothing happens.
+
+Tried in the emulator with the number of the chapter set to 2 by hand, because we did not play that far. In chapter 1 it did nothing, as the code says. The manual may explain it; we do not have it.
 
 ## Technical details
 
 Mapper 1, 16x16K PRG, no CHR ROM. NMI $CC18, RESET $FFF3, IRQ $CC06.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code and tried in MesenCE;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 15 $CE51. Buttons in `$06`.
+Pad routine: the controllers are read at bank 15 $CE51. Held buttons in `$06`, new ones in `$08`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up. Four small routines at bank 15 `$E439`-`$E454` wait until A or B is pressed or let go.
+Bank 15 $D120 is the one place that reads the lists of commands. If Select is held, $D143 looks at Start: with it, $D2C9 gives back $FF as the answer, but only if the list was opened with `$C3` not 0. $EA51 opens the main list and sets `$C3` to 1 if `$06D0`, the chapter, is 2 to 6. For the answer $FF, $EA93 keeps the 14 bytes at `$06C4` and the place in the story, and goes to chapter $0A, which is the story of saving. $ED5D brings everything back.
+
+Seen in MesenCE (1 January 2027): with `$06D0` set to 2, `$C3` was 1, Select + Start made `$06D0` $0A and the questions about saving came. In chapter 1 `$C3` was 0 and the list stayed open.
+
+Other code: Four small routines at bank 15 `$E439`-`$E454` wait until A or B is pressed or let go.

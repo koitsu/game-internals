@@ -26,22 +26,14 @@ Confirmed: tried in the emulator.
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $FFC0, RESET $FF00, IRQ $FEEC.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 5 $8164, bank 6 $896E. Buttons in `$25`.
+Pad routine: bank 6 $8962, controller 1 only. Held buttons in `$25`. Presses are counted: A in `$27`, B in `$28`, Select in `$2A`, Start in `$29`. Bank 5 $8158 reads the first four buttons again and looks at B and Start, for the opening.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
-
-### Continue after Game Over
-
-After a game over (`$28` = 4; not so, see below) hold **Up + Left**: bank 6 $8911 sets `$E4` to 2 and starts again at $8015; without the buttons `$E4` gets another value. It looks like a continue, but what the 2 stands for was not proved.
-
-### Other places with more than one button
-
-- bank 6 $8911: `lda 25; and #0A; cmp #0A; bne 891B; ldx #02; stx E4; jmp 8015; rts` (Up + Left)
 
 ### Read again in the code (26 December 2026)
 
-**It is on the title screen, not after Game Over**, and it is not a continue. This is the same program as 3-D WorldRunner (U).
+Both codes are on the title screen. This is the same program as [3-D WorldRunner](../../usa/0-9/3-d-worldrunner.md): in bank 6, which reads the buttons, only 19 bytes differ (the port of the 3-D glasses, a name and one number).
 
 `$28` counts the presses of **B** on the title; it must be 4. At Start bank 6 $8911 looks at the held buttons `$25`: with Up + Left `$E4` = 2, and bank 7 $CA6D gives `$70` = 2, the speed. A + Start keeps the world `$EE`. Select switches the 3-D picture on and off (`$EF`).
 
@@ -50,3 +42,5 @@ To test: title, B four times (`$28` = 4), Up + Left held, Start: `$E4` = 2, in t
 Seen in MesenCE (26 December 2026): title, B four times (`$28` = 4), Up + Left held + Start: `$E4` = 2. While running `$70` = 2; in a normal game it was 1.
 
 Seen in MesenCE (26 December 2026): on the title `$EE` was set to 3 by hand. A + Start: WORLD 4 - 1. Start alone: WORLD 1 - 1.
+
+The other uses of the buttons are steering, jumping (A, $8E0F and $8E38), shooting (B) and the pause (Start). The words THIS IS A TEST are in bank 5 at $99F0; no address that we could find points to them. Reset looks at no buttons.

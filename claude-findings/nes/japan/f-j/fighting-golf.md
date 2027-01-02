@@ -8,15 +8,19 @@ Fighting Golf (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C079, RESET $C000, IRQ $C0B7.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $C14C. Buttons in `$1E`, `$1A`, `$C3`.
+Pad routine: bank 7 $C140. New buttons in `$1E` (controller 1) and `$1F` (controller 2), held ones in `$1A` and `$1B`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+Each test wants one button, or one of a few: the title, the demo and the menus ($C696, $C6E5, $F6B1), the choice of club and direction ($C72D to $C779), the shot, and the pages with the scores ($FEAC). `$C3` is a copy of the new buttons of the player whose turn it is ($F967); for a computer player the program writes its own "buttons" there.
+
+[Lee Trevino's Fighting Golf](../../usa/k-o/lee-trevinos-fighting-golf.md), the American version, has the same 23 tests of `$1E`, and no secret either.
+
+Reset clears the memory. There are no names or passwords.

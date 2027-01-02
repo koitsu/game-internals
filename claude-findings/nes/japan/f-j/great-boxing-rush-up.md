@@ -8,15 +8,15 @@ Great Boxing - Rush Up (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $C006, RESET $FFB0, IRQ $C003.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $D14F, bank 7 $D23D. Buttons in `$8E`.
+Pad routine: bank 7 $D135 (controller 1) and $D223 (controller 2). Both put the held buttons in `$8E`, and $D123 and $D211 the direction in `$8D` (0 to 7, or $FF for none).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+Every call of these routines was read. They want one button or one direction at a time: Start ($10) to go on, to end the demo and for the pause ($DA52), Select ($20) to change a choice, A and B for the punches ($D5B2). Controller 2 is read in some menus and for the second boxer. No list, no counter, no combination of buttons. Reset looks at no buttons.

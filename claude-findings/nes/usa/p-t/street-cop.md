@@ -8,15 +8,15 @@ Street Cop (USA).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $F942, RESET $FFD3, IRQ $FFF0.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $F2AF. Buttons in `$0325`, `$0323`.
+Pad routine: bank 7 $F2A2 for controller 1 (new buttons in `$031D`) and bank 7 $F2F9 for the Power Pad (new steps in `$0322` to `$0324`, feet on the mat in `$031F` to `$0321`).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The game is played on the Power Pad. The button variables that the script found are doubtful.
+The game is played on the Power Pad. Controller 1 has Start for the pause (bank 7 $C1D2) and the menu, and some of its buttons do the same special actions as steps on the mat (bank 7 $D356 to $D39E). No sequence and no unusual combination is tested.

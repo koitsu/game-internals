@@ -8,15 +8,25 @@ Mito Koumon - Sekai Manyuu Ki (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+### Leave the password page
+
+On the title choose **CONTINUE**, and the page for the password opens. Press **A** on **controller 2**, and you are back at the title. With controller 1 we found no button that does this.
+
+Confirmed: tried in the emulator. A on controller 1 only writes another letter.
 
 ## Technical details
 
 Mapper 67, 8x16K PRG, 16x8K CHR. NMI $C0DF, RESET $C000, IRQ $C15B.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 7 $CF50. Buttons in `$0F`, `$00`, `$10`.
+Pad routine: bank 7 $CF50. New buttons in `$0F` (controller 1) and `$10` (controller 2), held ones in `$11`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+### The password page
+
+Bank 3 $A92E: A or B of controller 1 writes, the D-pad changes the letter, and A of controller 2 ($A93D) adds 1 to `$1A`. The main loop (bank 7 $C07A) then goes to $C091, which adds 1 to the chapter `$7C`. On this page `$7C` is $FF (bank 3 $AC7C), so it becomes 0, the title.
+
+Seen in MesenCE (1 January 2027): `$7C` went from $FF to 0 and the title came back. With A on controller 1 instead, `$7C` stayed $FF.
+
+Left over: A on controller 2 is also tested at bank 6 $B668 and bank 7 $DA28, but what it did was taken out of the program. The other uses of the buttons are ordinary.

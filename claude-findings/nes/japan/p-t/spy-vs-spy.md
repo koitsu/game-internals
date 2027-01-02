@@ -8,17 +8,20 @@ Spy vs Spy (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 185, 2x16K PRG, 1x8K CHR. NMI $8092, RESET $8000, IRQ $FEED.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $80E6. Buttons in `$09`, `$0A`, `$0B`.
+Pad routine: the controllers are read at bank 0 $80E6. Held buttons in `$09` (controller 1) and `$0A` (controller 2); `$0B` is only for the expansion port while reading. `$0D` is a copy for each spy in turn ($DF7A, $DF89).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+- Bank 1 $D93F: any button leaves the first screen.
+- Bank 1 $E596: one button at a time from the table at $DB09, for menus and pause.
+- Bank 1 $DF9B: the two spies.
+- Bank 0 $9B18: any button leaves the last screen.
 
 The American version was read too and has no secret either (`usa/p-t/spy-vs-spy.md`).

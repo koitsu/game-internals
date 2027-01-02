@@ -8,15 +8,17 @@ Space Invaders (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 0, 1x16K PRG, 1x8K CHR. NMI $83B1, RESET $8000, IRQ $843C.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $C640. Buttons in `$F2`.
+Pad routine: the controllers are read at bank 0 $C640. Held buttons in `$F2` (controller 1) and `$F3` (controller 2), the ones of the last frame in `$F4`. `$F0` is the copy for the player whose turn it is; in the demo the game makes it from random numbers ($C668).
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up. Start and Select on the title choose and start the game (`$C2D1`-`$C2E5`), and Start pauses (`$C43D`).
+These are all tests: $CBDB (Left and Right), $CC35 (A or B shoots, only when it was not held before), Start and Select on the title choose and start the game (`$C2D1`-`$C2E5`), and Start pauses (`$C43D`).
+
+No other places that look at buttons were found, and no list of buttons.

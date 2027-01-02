@@ -8,15 +8,15 @@ Super Mogura Tataki!! - Pokkun Mogurar (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $FC80, RESET $FF81, IRQ $FC92.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 1 $E3D5, bank 1 $FECA. Buttons in `$00`, `$01`, `$74`, `$75`.
+Pad routine: the game is played on a mat with twelve fields. Bank 1 $E3CD reads it twice: `$74` and `$75` held, `$76` and `$77` new. $E464 makes one number from them, `$06C8`. A routine for normal controllers is at bank 1 $FEBD, but nothing calls it.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up. The game is played with its own mat with buttons; `$76` and `$77` hold the mat.
+The number `$06C8` is used at bank 1 $E6B1 and $E72D, always for one field at a time. No list of fields was found. The game is played with its own mat with buttons; `$76` and `$77` hold the mat.

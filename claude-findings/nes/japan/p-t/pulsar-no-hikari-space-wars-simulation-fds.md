@@ -8,14 +8,22 @@ Pulsar no Hikari - Space Wars Simulation (Japan).fds
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 At the end the game can show a "SECRET CODE". That is a number for the player to read, not something to press.
 
 ## Technical details
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
 The disk system BIOS reads the controllers: `$F5` new, `$F7` held. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 The text SECRET CODE (file 14 `$C88C`) belongs to a result screen: the game computes a number from `$06DF` and `$06E0` (`$C8BB`) and shows it. It is not a button code. What the number is for was not found.
+
+### All uses of the buttons
+
+- File 3 (TTL MAIN) $B209, $B235 and $B6D8: the title and its settings.
+- File 14 (MAIN PRG) $9F22 to $9F58: Select opens a choice; Up, Down and Select are used in it.
+- File 14 $B0FE, $C71C, $CAE5, $CC60, $CCB7, $CDCB and $CE9C: the rest of the game.
+
+They are tested one button at a time. Controller 2 is not used.

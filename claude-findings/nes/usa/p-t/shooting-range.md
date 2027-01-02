@@ -8,29 +8,21 @@ Shooting Range (USA).nes
 
 ## Secrets
 
-No secret was found. LEVEL SELECT is a line of the ordinary menu (NORMAL GAME, PARTY GAME, LEVEL SELECT).
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
-The rest of the game was only checked by a script, and nothing was tried in the emulator.
+LEVEL SELECT is a line of the ordinary menu (NORMAL GAME, PARTY GAME, LEVEL SELECT).
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $8894, RESET $80A0, IRQ $88DC.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $A086, bank 0 $A407. Buttons in `$5E`.
+Pad routine: bank 0 $A407. New buttons of controller 1 in `$5E`. Bank 0 $A086 reads the light gun.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
-
-### Result: no secret button code found
-
-The open points were read by hand later; see the end of this file.
-
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
-
-### Words in the program
-
-These words were found as text: LEVEL SELECT. They can be part of an ordinary menu; no button code that leads to them was found.
 
 ### LEVEL SELECT
 
 The menu text is at bank 1 $EC84. It is the menu that every game starts with.
+
+The uses of `$5E` are single buttons in the menus, Start to end a page, and the two characters that you choose at bank 0 $AF6A. Select is not used. Reset ($80A0) only looks for a mark (41 42 at `$0101`) that says that the memory was kept.

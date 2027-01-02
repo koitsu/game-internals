@@ -16,17 +16,17 @@ Lunar Ball (Japan).nes
 
 Confirmed in the emulator: the game chooses another song after 10 Resets, but not after 9 or 11. Nobody has listened to it yet.
 
-The stage skip of the American version, Lunar Pool (58 Resets), is not in this version.
+### A stage skip that is switched off
 
-The rest of the game was only checked by a script, so other secrets may have been missed.
+In the American version, Lunar Pool, you can skip stages with Select after 58 Resets. The stage skip is in this version too, without any Resets, but the makers switched it off in the program. You cannot use it with buttons. In the emulator it worked after we had changed one letter in the game.
 
 ## Technical details
 
 Mapper 0, 1x16K PRG, 1x8K CHR. NMI $FF20, RESET $E809, IRQ $FF1F.
 
-Status: **from code; the Reset secret was run in MesenCE.** The Reset part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 0 $CD19. Buttons in `$0180`, `$0181`, `$0182`, `$0183`.
+Pad routine: bank 0 $CD0B. Held buttons in `$0180` (controller 1) and `$0181` (controller 2); `$0182` and `$0183` are controllers in the expansion port.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
 ### Secret: another song at "game over", by pressing Reset 10 times
@@ -38,8 +38,12 @@ How it works: the start-up code compares 16 bytes at `$0440` with a fixed text (
 
 Seen in MesenCE: at "game over" the game asks for sound 8 after 10 Resets and for 16 after 9 or 11. I checked the number, not the sound itself.
 
-The American version, Lunar Pool, has the same secret. Its other Reset secret (58 times: stage skip) is **not** in this version: `$5F` is compared with nothing but 10.
+The American version, Lunar Pool, has the same secret. In its stage skip it asks for `$5F` = 58. Here `$5F` is compared with nothing but 10, and the stage skip has another lock, see below.
 
-### Button codes: none found by the scan
+### The stage skip
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Lunar Pool jumps to the next stage at $F2EF when `$5F` is 58 and Select is held. At the same place, $F2AC, this version compares the program byte $E85F with $4A, and skips the test of Select when they are equal. $E85F is the J of the text JEMINI DAZO!! that the start-up code uses to recognise a Reset, so they always are. With any other letter there, Select alone leads to $F38D, the next stage.
+
+Seen in MesenCE (1 January 2027): with $E85F changed to 0, Select took the game from stage 1 to stage 2 (`$0187`). Without the change it stayed at stage 1.
+
+The sound test of the American version (friction 58) is not in this version: the code at $EB0D there has no counterpart here. The other uses of the buttons are ordinary: Start ($E932, $EA5E and $F51A), the D-pad for stage and friction ($EABE), and aiming ($E340).

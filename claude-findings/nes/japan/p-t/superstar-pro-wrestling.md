@@ -8,14 +8,18 @@ Superstar Pro Wrestling (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 4, 8x16K PRG, 16x8K CHR. NMI $D312, RESET $FFD8, IRQ $D3F6.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-The controllers are read at bank 7 `$DDB8`: `$F5`, `$F6` (controllers 1 and 2). Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+The controllers are read at bank 7 `$DDB8`: `$F5`, `$F6` new (controllers 1 and 2), `$F1`, `$F2` held. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+- Bank 7 $C1B4, $C217 and $C232: the title, Start and Select.
+- Bank 1 $80A0 to $80D5: the direction for all menus; Select works like Down.
+- Bank 1 $819E, $81D0, $8203 and bank 7 $C5F8, $C8F5: held Start leaves the pictures before a fight.
+- Bank 3 $A464 to $AF00 and bank 7 $E1AF to $F52A: the moves. Some need A + B together ($A3CD) or both with Left or Right ($ABB9); these are normal moves.
+- Bank 3 $B1B4 and $B1D6: A or B at the edge of the ring, for each player.

@@ -21,16 +21,26 @@ Confirmed: tried in the emulator.
 
 The Japanese version, Cosmo Genesis, has the same secret.
 
-The rest of the game was only checked by a script, so other secrets may have been missed.
+### Find the faint signal
+
+Somewhere on the map lies a hidden place, where the game says FAINT SIGNAL RECEIVED. Controller 2 can show you where it is.
+
+1. Fly into an **asteroid belt** (the message says ENTERING ASTEROID BELT).
+2. Press **A** or **B on controller 2**.
+3. The target on your map jumps to the hidden place.
+
+It works once in each asteroid belt, and not when you carry a starbomb: then the same buttons fire it, as the game itself tells you.
+
+Confirmed: tried in the emulator; being in the asteroid belt was set by hand.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $E2B0, RESET $8322, IRQ $F79B.
 
-Status: **from code; the Reset secret was run in MesenCE.** Only the Reset part was read; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 1 $E24C. Buttons in `$15`.
-Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+Pad routine: the controllers are read at bank 1 $E24C. Buttons held in `$15` (controller 1) and `$16` (controller 2).
+Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
 ### Secret: mission already done, by pressing Reset 5 times
 
@@ -47,6 +57,10 @@ From code only: when you then dock (`$039F` = 5), bank 1 $C9E5 goes to $A171 bec
 
 The Japanese version, Cosmo Genesis, has the same secret.
 
-### Button codes: none found by the scan
+### The faint signal
 
-A script looked at every place in the program that uses the button variables above. It searched for lists of buttons, for several buttons that must be pressed together, for long chains of button tests and for comparisons with tables. It found only ordinary tests of single buttons. A code that is hidden in another way (buttons copied to other variables first, or counted without a table) could have been missed. The variables were also found by the script; if one of them is wrong, this result is worth nothing.
+Bank 1 $D25C runs in every picture of the flight: a button of controller 2 (A or B) counts once (`$E9`, cleared when you enter a place). Without a starbomb (`$E8` = 0) and with `$9D` not 0 (in an asteroid belt), it looks through the map of 10 x 10 places for the kind $0B and puts its position into `$78` and `$7A`, the target.
+
+Seen in MesenCE (1 January 2027): `$9D` = 1 by hand, then A on controller 2: the target went from 0/0 to 8/4, where the only $0B of the map was. Control with `$9D` = 0: it stayed at 0/0.
+
+The other uses of the buttons are flying, shooting, the map, the pause and the title.

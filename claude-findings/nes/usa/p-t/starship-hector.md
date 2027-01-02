@@ -10,13 +10,13 @@ Starship Hector (USA).nes
 
 No secret button code that works was found. The parts of the game's code that check the buttons were read, but the game was not run to look for more.
 
-A stage select of the developers is still in the game, but no button leads to it.
+A stage select of the developers is still in the game, but no button leads to it. We saw it only by changing the program in the emulator.
 
 ## Technical details
 
 Mapper 2, PRG 8 x 16K (bank 7 fixed), CHR RAM.
 
-Status: **from code, not yet run.**
+Status: **read in the code; no secret found.** The unused stage select was run in the emulator.
 
 Pad routine bank 7 $D72A-$D776. Held: `$38`/`$39`, ORed in `$3C`. Newly pressed: `$3A`/`$3B`, ORed in `$3D`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -35,6 +35,8 @@ Bank 7 $F328 is a complete stage select screen:
 
 Nothing leads to it. The code before it ends in a jump, and no `JMP`, `JSR` or address-table entry for $F328 exists in the fixed bank.
 The byte pair `28 F3` turns up in banks 4 and 6, but only as data. **No input reaches it.**
+
+Seen in MesenCE (1 January 2027): with the jump at $F325 changed to $F328 in the memory of the emulator, the screen came (SHOOTING GAME HECTOR TEST, HISTORY 1), Up twice made HISTORY 3, and Start began that stage. The Japanese version, [Hector '87](../../japan/f-j/hector-87.md), has the same screen at $F4EA.
 
 ### Reset
 

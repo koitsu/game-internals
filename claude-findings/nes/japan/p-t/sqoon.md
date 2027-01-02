@@ -14,18 +14,22 @@ Sqoon (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $8055, RESET $8041, IRQ $8132.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $8167. Buttons in `$21`, `$1F`.
+Pad routine: the controllers are read at bank 0 $8167. Held buttons in `$1F`, new ones in `$21`. One controller is read at a time.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+- $8445 and $84D1: Select and Start on the title. $80EC: Start or Select in the demo.
+- $8ABF and $90C9: Start for the pause.
+- $8F91 to $8FBE: the directions and the two shots.
+- $9E44 and $9EA6: B, for the shot.
+- Bank 1 $F6DA: held B changes one value of a sound effect, as in the American version.
 
 ### Leftover: Select does nothing
 
@@ -35,6 +39,6 @@ At `$8FCC` the game tests Select, but both results go to the same place. The Ame
 
 Mapper 0, 2x16K PRG, 1x8K CHR. NMI $8055, RESET $8041, IRQ $8132.
 
-The scan gives the same result as for the first ROM.
+It has the same 17 tests of the button variables as the first ROM; the addresses differ.
 
 The addresses above the version sections are those of `Sqoon (Japan) (Rev 1).nes`.

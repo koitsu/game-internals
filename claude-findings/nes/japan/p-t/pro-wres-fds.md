@@ -8,13 +8,19 @@ Pro Wres (Japan) (En).fds
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at file 0 $62E7. Buttons in `$40`, `$3D`.
+Pad routine: file 1 $62C7. Controller 1: held `$3C`, new `$3D`; controller 2: `$3E`, `$3F`. File 5 $837A copies those of the player whose turn it is to `$40` and `$41`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+- File 1 $6DEF: Start skips the title.
+- File 5 $6E2E: the buttons of each player on the page for choosing; Select changes the number of players, Start begins.
+- File 5 $782C: Start for the pause.
+- File 5 $83C8 to $A413: the moves in the ring.
+- File 8 $82D8: Start after the congratulations.
+
+The American cartridge, [Pro Wrestling (U)](../../usa/p-t/pro-wrestling.md), has the same tests. No combination of buttons is tested outside the ring.

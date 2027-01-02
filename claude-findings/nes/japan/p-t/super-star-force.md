@@ -8,16 +8,20 @@ Super Star Force (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C07A, RESET $C012, IRQ $C07A.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-The controllers are read at bank 7 `$C0E4`: `$40` held, `$47` new. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
+The controllers are read at bank 7 `$C0E4`: `$40` held, `$41` held one picture before, `$47` held in both. $EE66 tells if a button is new. Controller 2 is not read. Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+- Bank 7 $C305 and $C3C3: Start on the title and after it.
+- Bank 7 $C4BD: Select for the other screen, $C4D2: Start for the pause.
+- Bank 7 $C708 and $C76D: the directions. $C8A3: A for the shots, with a longer or shorter time between them from the table at $CFDC.
+- Bank 7 $DA09, $DB2E and $EAF0: B.
+- Bank 7 $E8DC and $E989: A, B, Left and Right in the shop and its lists.
 
 The text "THESE SECRET" (bank 3 and bank 5 `$A7F3`) is the end of a story text ("TO REVEAL THESE SECRET"); no button code that leads to it was found. The code of the first Star Force (`japan/p-t/star-force.md`) was not found here.

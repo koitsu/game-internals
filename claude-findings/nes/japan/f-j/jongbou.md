@@ -22,20 +22,16 @@ Confirmed: tried in the emulator.
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C0D1, RESET $C008, IRQ $61E3.
 
-Status: **from code, not yet run.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 7 $C2B5. Buttons in `$37`.
+Pad routine: bank 7 $C29B. Held buttons in `$37` (controller 1) and `$39` (controller 2). `$FA` holds the third input of the expansion port, for a paddle; if it is not 0, `$39` is its position ($EE0E).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Title code: Up, Down, Left, Right
 
 On the title screen press **Up, Down, Left, Right**. Bank 7 $C575 compares them with the table $C653 (`08 04 02 01`); a wrong press sets the counter `$5A` to $FF and closes the code.
 
-With all four, `$5A` = 4. Then $CFEE skips the set-up of two bats, balls or players at the start, and $D025 sets a value for each of them later (`$068C,x` = $FF or `$06EF,x` = 1). What you see is not known.
-
-### Other places with more than one button
-
-- bank 7 $C585: `lda 37; and #CF; cmp C653,x; beq C595; lda #FF; sta 5A; jmp C59B; inc 5A`
+Select and Start are left out of the comparison (`and #$CF`). With all four, `$5A` = 4; see below for what it does.
 
 ### Read again in the code (26 December 2026)
 
@@ -44,3 +40,5 @@ With all four, `$5A` = 4. Then $CFEE skips the set-up of two bats, balls or play
 To test: lose in stage 2 or later, note `$06EF`; title, code (`$5A` = 4), Start: `$06EF` is unchanged. Without the code it is 1.
 
 Seen in MesenCE (26 December 2026): `$06EF` was set to 5 by hand on the title. With Up, Down, Left, Right (`$5A` = 4) and Start it was still 5 after the start; with Start alone it was 1. A later look showed a stage with another layout than stage 1.
+
+The other uses are ordinary: Select for one or two players ($C560), Start ($DD6B), moving, A to shoot, and the paddle. Reset keeps the record if `$90` and `$91` are $14 and $22 ($C021); it looks at no buttons.

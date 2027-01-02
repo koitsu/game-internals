@@ -23,18 +23,14 @@ Confirmed: tried in the emulator.
 
 Mapper 1, 8x16K PRG, 1x8K CHR. NMI $FF10, RESET $FF2B, IRQ $FF2B.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 0 $8DAD, bank 0 $8E45. Buttons in `$16`, `$15`, `$17`.
+Pad routine: bank 0 $8DAD. Buttons of controller 1 in `$14` (new) and `$15` (held), of controller 2 in `$16` and `$17`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Erase the saved game
 
 On the title screen hold **A + B + Start + Up** (`$15` = $D8): bank 0 $8097 goes to $A644, and `$7F3A` in the save memory becomes $FF. It clears the saved game. Do not try it with a saved game you want to keep.
-
-### Other places with more than one button
-
-- bank 0 $8097: `lda 15; cmp #D8; beq 80B6; lda 14; and #10; bne 80C8; jsr 92A1; lda 0300` (A + B + Start + Up)
 
 ### Read again
 
@@ -45,3 +41,5 @@ To test: with a saved game (`$7F3A` = $80) use the buttons on the title: `$7F3A`
 Seen in MesenCE (26 December 2026): the program ran $80B6 with the four buttons. There was no real saved game, so the loss itself was not seen.
 
 Seen in MesenCE (26 December 2026): a game was begun and one move made (pawn to 5-6), then Reset. With Start alone the move, the clocks and the count "1" were there again. With A + B + Up held and then Start the board was in its first position, the clocks showed 0 and the count was 0. Afterwards `$7F3A` is $80 again, because the game marks the new, empty board as saved.
+
+The other uses are ordinary: waiting for A or B of either controller (bank 0 $9907), the menus and the board. No other combination is tested.

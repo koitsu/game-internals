@@ -8,15 +8,18 @@ Moero!! Juudou Warriors (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 72, 8x16K PRG, 16x8K CHR. NMI $D01A, RESET $FFC1, IRQ $D019.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $D717. Buttons in `$09`, `$068B`, `$0B`, `$07`.
+Pad routine: bank 7 $D717. Held buttons in `$07` and `$08`, new ones in `$09` and `$0A`, repeated ones in `$0B` and `$0C`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+- Bank 0 $90FD: A + B with Up, Down or Right, and B with a direction, are the throws. The three with A + B need a technique that your fighter has (`$57`) and enough strength. That is the normal play.
+- Left over: at bank 0 $810D Select held would set `$B1` = 3 and a mark in `$34`. What it was for is not certain, perhaps to end a fight at once. No call to it was found, so it cannot be used.
+
+The other uses are ordinary: the menus, the name and the password.

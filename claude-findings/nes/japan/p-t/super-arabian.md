@@ -8,16 +8,18 @@ Super Arabian (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 0, 1x16K PRG, 1x8K CHR. NMI $8141, RESET $8000, IRQ $81FD.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-The controllers are read at bank 0 `$CF17`: `$F2` now, `$F4` one picture before. Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
+The controllers are read at bank 0 `$CF17`: `$F2` now, `$F4` one picture before; `$F3` is controller 2. `$F0` and `$F6` are the copies for the player whose turn it is ($CED7). Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
 A and B on the title change the level from 1 to 7 (`$49`, `$C8DC`-`$C8F7`); the title shows this openly. `$D061` tests Start and Select, one at a time.
 
-The word SECRET was found in the program as text; no button code that leads to it was found.
+The word SECRET is part of a text of the game, THE SECRET LETTER OF LEVEL (`$C39A`), not of a hidden thing.
+
+Other places: `$C0BD` waits for a button, `$C7C5` is the title (Start and Select), `$D074` is Start for the pause, and the rest moves the hero.

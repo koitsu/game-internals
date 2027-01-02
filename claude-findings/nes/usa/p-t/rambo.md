@@ -88,3 +88,7 @@ $C000 clears all RAM. No warm-boot check.
 ### Version: PRG0
 
 Same result, both secrets included: the button code is the same. The changes are in bank 5.
+
+### The Japanese version
+
+[Rambo (J)](../../japan/p-t/rambo.md) has both secrets too, and the same uses of the buttons.

@@ -132,3 +132,7 @@ Seen in MesenCE (26 December 2026): the round was chosen by a change of the prog
 In several runs an enemy hit the hero before the button sequence was finished, so clear the enemies first.
 
 For places 5, 7 and 11 the spot was kept at the hero, so every touch came by itself. For place 9 the two reads of the microphone (bank 10 $ABBD and $ABCE) were replaced by reads of a counter that changes all the time (`$15`).
+
+### The Japanese version
+
+[Kaiketsu Yancha Maru](../../japan/k-o/kaiketsu-yancha-maru.md) has the same hidden places, with the same spots and the same ways out. On the Famicom the place in 5-8 can be opened, because controller 2 has a microphone.

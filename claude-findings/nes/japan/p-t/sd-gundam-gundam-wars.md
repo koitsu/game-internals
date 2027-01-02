@@ -8,15 +8,28 @@ SD Gundam - Gundam Wars (Japan) (Datach).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None that a player can reach. The makers left a test page for fights in the game: you choose two attacks by their numbers, 1 to 60, and the kind of ground, and watch the fight. We found nothing that opens it.
+
+This is from the code only. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 157, 16x16K PRG, no CHR ROM. NMI $D218, RESET $C001, IRQ $D3FE.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; only a test page that nothing opens was found;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 15 $D7C8. Buttons in `$40`, `$41`.
+Pad routine: the controllers are read at bank 15 $D7C8. New buttons in `$40`, held ones in `$41`; `$43` and `$44` for controller 2. $D266 puts both controllers together.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-The list of all tests of the button variables was looked through and nothing odd was seen. What each of them does in the game was not looked up.
+### The test page
+
+Bank 13 $9599 runs the fight. Its step `$6D` chooses from five routines at $95AF: 0 = prepare ($95B8), 1 = **the test page** ($9C90), 2, 3 and 4 = the fight.
+
+On the test page ($9CCB) held Up and Down change the number `$0601`,x from 1 to 60, Select goes through the 15 kinds of ground in `$A8`, and A goes on to the fight.
+
+Bank 15 $C96B starts this part with `$6D` = 0, or 2 if `$62` is 3 (probably the demo). The steps inside it write 3 ($981E, $9D3A) and 4 ($99CF). No write of 1 was found.
+
+### Other places
+
+- Bank 15 $D2F7: Start leaves the part with `$62` = 3 (probably the demo).
+- The other tests are menus and the choices in a fight.

@@ -28,7 +28,7 @@ Confirmed: tried in the emulator.
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $FFC0, RESET $FF00, IRQ $FEEC.
 
-Status: **from code, not yet run.**
+Status: **read in the code and tried in MesenCE.**
 
 Pad routine: the controllers are read at bank 6 $896E. held `$25`, previous `$24`; presses are counted in `$27` (A), `$28` (B), `$2A` (Select), `$29` (Start).
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -68,3 +68,5 @@ To test the continue: lose all lives in world 2 or later, title, A + Start: `$EE
 Seen in MesenCE (26 December 2026): title, B four times (`$28` = 4), Up + Left held + Start: `$E4` = 2. The speed itself was measured only in the Japanese sister game JJ, where the same code gives `$70` = 2 instead of 1.
 
 Seen in MesenCE (26 December 2026): on the title `$EE` was set to 3 by hand. A + Start: WORLD 4 - 1. Start alone: WORLD 1 - 1.
+
+The Japanese version, [JJ](../../japan/f-j/jj.md), has both codes at the same addresses.

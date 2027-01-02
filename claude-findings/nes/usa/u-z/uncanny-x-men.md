@@ -18,13 +18,21 @@ The hidden fifth and last level begins. Start alone begins the level you chose.
 
 Confirmed: tried in the emulator.
 
+### Leave the practice level
+
+In **PRACTICE**, the first line of the list of levels, hold **A** and press **Start**. You are back at the list and can choose a real level.
+
+Start alone only shows the page with the scores. In the other levels A + Start does the same as Start.
+
+Confirmed: tried in the emulator with one player.
+
 ## Technical details
 
 Mapper 2, 8x16K PRG, no CHR ROM. NMI $C006, RESET $FFB0, IRQ $C003.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 7 $CF1C. Buttons in `$37`.
+Pad routine: bank 7 $CF10 (controller 1) and $CF65 (controller 2). Held buttons in `$37` and `$F4`, with Select and Start of both controllers in each; each controller alone in `$051D` and `$051E`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Last level
@@ -46,3 +54,11 @@ The code at $E128 does two things. First B + Select + Start must be held ($70). 
 To test: `$8F` = 4 (four levels done), level screen, hold B + Select + Up, press Start: `$63` = $14.
 
 Seen in MesenCE (26 December 2026): the four finished levels were set by hand (`$8F` = 4). B + Select + Up held, Start: `$63` = $14, then the two heroes were chosen and a level in a space station began.
+
+### Leaving the practice level
+
+Bank 7 $EA7A, called from the main loop at $E954. Start held by a hero who is alive goes to the page with the scores ($EAC1). Only when the level `$0503` is 5 (PRACTICE), A is looked at too: then the routine returns a value other than 0, and $E959 goes back to the list ($E915). The same is done for the second hero with `$051E`.
+
+Seen in MesenCE (1 January 2027): A + Start in PRACTICE: the list of levels. Start alone: the page with the scores. A alone: a shot.
+
+The other uses of the buttons are the menus, walking, hitting and Select for the special power.

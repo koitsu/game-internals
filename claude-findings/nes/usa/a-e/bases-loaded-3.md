@@ -27,3 +27,7 @@ Buttons: `$34`/`$35` held, `$32`/`$33` new. Bits: A=80 B=40 Select=20 Start=10 U
 Bank 15 $E825 `and #$C0; cmp #$C0` stores 1 in `$0371`. Bank 14 $9B79 then uses the tables at $A68D instead of $A67B for one group of hits (9 of 96 entries get the vertical speed $48 instead of about $27). $F827 lets the camera follow the height.
 
 Seen in MesenCE: `$0371` = 1.
+
+### The Japanese game with the same code
+
+[Moe Pro! '90 - Kandou Hen](../../japan/k-o/moe-pro-90-kandou-hen.md) has the same test at Reset. There the high balls were seen in the emulator (1 January 2027): they fly almost straight up, and the camera follows them above the stands.

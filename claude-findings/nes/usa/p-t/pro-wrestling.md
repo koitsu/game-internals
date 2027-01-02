@@ -47,3 +47,7 @@ $FBB0 clears RAM from $0005 up to $06FF. No warm-boot check.
 ### Version: PRG0
 
 Same result. Only 9 different places of data, repeated in three banks, and none of them is about buttons.
+
+### The Japanese version
+
+[Pro Wres (J) (disk)](../../japan/p-t/pro-wres-fds.md) tests the buttons in the same way. No secret was found there either.

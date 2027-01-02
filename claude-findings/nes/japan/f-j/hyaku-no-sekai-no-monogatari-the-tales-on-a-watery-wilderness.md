@@ -8,15 +8,15 @@ Hyaku no Sekai no Monogatari - The Tales on a Watery Wilderness (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 1, 8x16K PRG, 16x8K CHR. NMI $C17A, RESET $FFDF, IRQ $FFDF.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 2 $8128. Buttons in `$24`, `$0367`.
+Pad routine: bank 2 $811C. Held buttons in `$2C` (controller 1) and `$2D` (controller 2); `$24` is both together, so each controller can do everything. `$0367` keeps the last buttons for the repeat.
 Bits: A=01 B=02 Select=04 Start=08 Up=10 Down=20 Left=40 Right=80.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+Every use is ordinary: A to confirm and B to go back in the menus (bank 7 $DEA4, bank 5 $851B), the directions with a repeat ($DE7D), A to go on in the texts (bank 0 $A003), A or Start to skip the opening (bank 1 $8568), Start to skip a picture (bank 7 $D284), and Select or Start during the turns (bank 1 $AA60 and $AB13). Two animations also look at whether a button is held (bank 2 $8992 and $8CB2). Reset looks at no buttons.

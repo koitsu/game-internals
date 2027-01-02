@@ -16,13 +16,11 @@ Michael English Daibouken (Japan).fds
 
 Confirmed: tried in the emulator.
 
-The rest of the game was only checked by a script, so other secrets may have been missed.
-
 ## Technical details
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
 Pad routine: the disk system BIOS reads the controllers. Buttons in `$F5`, `$F7`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -32,11 +30,4 @@ Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 On the title screen hold **B + Select + Start** and press **A**: `$61A2` = $0C, which loads the end picture.
 An earlier version of this file said that the program goes back to the beginning. That was wrong.
 
-### Other places with more than one button
-
-- file 0 $D43F: `lda F5; and #80; beq D45F; lda F7; and #40; beq D45F; lda F7; and #10`
-- file 0 $D445: `lda F7; and #40; beq D45F; lda F7; and #10; beq D45F; lda F7; and #20`
-- file 0 $D44B: `lda F7; and #10; beq D45F; lda F7; and #20; beq D45F; lda #0C; sta 61A2`
-- file 1 $8CFA: `lda F7; and #20; beq 8D09; lda F5; and #80; beq 8D09; jsr 8CF6; rts`
-
-Seen in MesenCE (26 December 2026): on the title screen (PLEASE SET DISK B) the buttons ran $D457 once. WAIT A MOMENT appeared, and then the picture of the cats with SEE YOU AGAIN!!. Without the buttons the title stayed. The check runs only on the title; on the menus and in a level the buttons did nothing special.
+The other uses are ordinary: Start, Select, A, B and the D-pad on the page with the names (file 1 $665E to $67A4), the choice of a place ($6A77 to $6ACE and $6F36 to $6F7B), and walking, jumping and B in a level ($724A to $74C3). File 1 $8CFA would add one to `$6209` when A is pressed with Select held, but nothing calls it. Controller 2 is never used.

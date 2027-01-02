@@ -50,3 +50,7 @@ With two players, player 1 was put out by hand (`$043A` = 0, `$0400` = $80). Wit
 ### Reset
 
 No signature, no button check, no Reset counter.
+
+### The Japanese version
+
+[Ikari III](../../japan/f-j/ikari-iii.md) has the same code and the same button tests. Only the choice after a lost game differs: it lets you continue three times, then only a new game is left. This comes from the code only.

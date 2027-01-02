@@ -8,15 +8,15 @@ Last Starfighter, The (USA).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $8006, RESET $8081, IRQ $8067.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** All calls of the pad routine and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 0 $815E. Buttons in `$00`, `$50`, `$51`, `$52`.
+Pad routine: bank 0 $8150, called through $8124 and $8126. `$09`/`$0A` = controller 1/2 held, `$06` = directions held and the other buttons new.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-The variable with the buttons was not found for certain.
+The nine calls are the menu (Select chooses 1 or 2 players, $8B27), the game with its pause ($9F04), waiting for a button, and the name for the high scores ($A257). The name is not compared with any other.

@@ -17,13 +17,13 @@ Bio Miracle Bokutte Upa (Japan).fds
 
 Confirmed in the emulator: games were started in 1-1, 2-1 and 4-1.
 
-The rest of the game was only checked by a script.
+The [version on cartridge](bio-miracle-bokutte-upa.md) has the same secret; there A raises the number instead of Select.
 
 ## Technical details
 
 Famicom Disk System image, 2 sides. No mapper.
 
-Status: **from code; tests in MesenCE are noted below.** The part below was read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
 Pad routine: the disk system BIOS reads the controllers. Buttons in `$F5`, `$F7`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
@@ -39,3 +39,7 @@ Seen in MesenCE (26 December 2026): the number 1-1 appears under PUSH START KEY.
 ### Other places with more than one button
 
 - file 2 $65CA: `lda F7; cmp #A8; bne 65DA; lda F8; cmp #44; bne 65DA; lda #01; sta 1D` (A + Select + Up)
+
+The number goes up to 17 (6-3) and then back to 0 (file 2 $AD89).
+
+The other uses of `$F5` and `$F7` are the page at the start (bank 2 of the disk, $ACA8), walking, jumping, hitting with B ($9096) and Start for the pause ($B7DF). Controller 2 (`$F8`) is used only for the stage select. The demo plays from the table at $64C8.

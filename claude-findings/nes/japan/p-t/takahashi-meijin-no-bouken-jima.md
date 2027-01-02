@@ -23,34 +23,28 @@ Confirmed: the egg and the continue were tried in the emulator, one after the ot
 
 Mapper 3, 2x16K PRG, 4x8K CHR. NMI $B6A0, RESET $8000, IRQ $B6E8.
 
-Status: **from code, not yet run.** The parts at the end were read in the code; the rest of the game was only scanned automatically.
+Status: **read in the code and tried in MesenCE;** every use of the button variables that the tools find was read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 1 $C4D7.
-
-### Result: not checked
-
-Correction: this was the result of the script only. A secret was found later by reading the code; see the end of this file.
-
-The scan did not find where this game keeps the buttons, so nothing can be said about secret codes. The code has to be read by hand.
-
-### Words compared with memory
-
-Most of these are marks that show if the memory survived a reset (kept high score) or belongs to this game:
-
-- bank 0 $8954: "HECTOR"
+Pad routine: the controllers are read at bank 1 $C4D7: `$08` held (controller 1), `$09` (controller 2, not used). Bank 0 $B725 makes new presses of Start and Select from them, `$0F`.
+Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
 ### Secret: continue
 
-Correction: the button variables were found by hand; `$47` is not 0 when a direction is held.
-
-Bank 0 $ACB3: picking up item type 8 sets `$053D` = $FF. When Start is pressed after game over or on the title and a direction is held ($B006), the code at $806F and $8137 does not clear `$37`/`$38` (area and round). `$053D` is cleared at reset. In which egg item 8 is, was not worked out. "HECTOR" ($8954) is only the mark for a kept high score.
+Bank 0 $ACB3: picking up item type 8 sets `$053D` = $FF. When Start is pressed after game over or on the title and a direction is held ($B006), the code at $806F and $8137 does not clear `$37`/`$38` (area and round). `$053D` is cleared at reset. "HECTOR" ($8954) is only the mark for a kept high score.
 
 To test: watch `$053D`, `$37` and `$38`. For a quick test set `$053D` to $FF.
 
-Seen in MesenCE (26 December 2026): the item was set by hand (`$053D` = $FF) and the area was set to 3 (`$37` = 2). After game over, on the title, Right + Start went on in area 3. The same without the item began in area 1. The place of the item is still unknown.
+Seen in MesenCE (26 December 2026): the item was set by hand (`$053D` = $FF) and the area was set to 3 (`$37` = 2). After game over, on the title, Right + Start went on in area 3. The same without the item began in area 1.
 
 ### Where the egg is (26 December 2026)
 
 Item 8 comes only from object type $1A (handler up to $AB31, init $AD2F). It is invisible and lies on the ground. When the hero touches it while he moves up (`$05D4` negative), a flag is set, and as soon as he no longer touches it, it becomes an egg (type $1C). $AD2F leaves it out when `$053D` is already set. The object lists (32 rounds x 3 lists, pointers at $F0D0, packed bits: 6 for the type, 8 more from type $38 up, 8 more from $3E up, then the distance) were unpacked: type $1A is there **once**, area 1 round 1, x = 7968. The American version has it at the same place.
 
 Seen in MesenCE: round 1-1, scroll position set near the end by hand (`$3A` = $1E). A jump at the spot made the egg appear ($AB27); walking into it ran $ACB3 and `$053D` became $FF without any change by hand. Jumps 20 or 30 pixels before it did nothing.
+
+### Other places
+
+- Bank 0 $80FA: Start or Select ends the demo. $81DE and $81F1: Start for the pause.
+- Bank 0 $AE26 and $AE59: the title. $AFF8: Start after game over.
+
+The American version, Adventure Island (`../../usa/a-e/adventure-island.md`), has the same continue and the same egg at the same place.

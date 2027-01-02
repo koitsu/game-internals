@@ -8,15 +8,29 @@ Gozonji - Yaji Kita Chin Douchuu (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+### Fast texts
+
+Press **Select** on controller 1. From now on the texts appear about four times as fast. Press it again to go back. It works at any time, also before a text begins, and the game does not show that it is on.
+
+You can also hold any button except **A** while a text appears. Then only this text is fast.
+
+Confirmed in the emulator. We do not know if the manual tells about it.
 
 ## Technical details
 
 Mapper 1, 16x16K PRG, 16x8K CHR. NMI $CC5F, RESET $FFF3, IRQ $CC38.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code and tried in MesenCE.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line.
 
-Pad routine: the controllers are read at bank 7 $90B6, bank 15 $D0B6. Buttons in `$06`, `$08`.
+Pad routine: bank 15 $D0A6; bank 7 holds the same program again. Held buttons in `$06`, new ones in `$08`. Controller 2 is read into `$07` and `$09`, but never used.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+### Fast texts
+
+Bank 15 $CCED, in every picture: a new Select changes `$44` between 0 and 1. $E301, for each letter: if `$44` is 0 and no button except A is held (`$06` and $7F), the game waits three pictures more; one picture is always waited ($E314).
+
+Seen in MesenCE (1 January 2027), the same text for 40, 80 and 120 pictures: normal 2, 17 and 31 steps, not finished; Select pressed once before it (`$44` = 1) 27 and 36, finished; B held 10 and 36, finished.
+
+The same test at $E619 reads `and $7F` instead of `and #$7F`, a mistake of the makers, so there only `$44` counts for sure.
+
+The other uses are walking, the menus ($D3DF) and Start, which ends the waiting at $DAF9. Reset looks at no buttons.

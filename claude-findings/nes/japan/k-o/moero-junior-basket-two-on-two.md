@@ -8,15 +8,15 @@ Moero!! Junior Basket - Two on Two (Japan).nes
 
 ## Secrets
 
-None found. A script looked at all button checks of the game, and the unusual places that it pointed out were read in the code. Nothing was tried in the emulator. A secret that is hidden in another way could still have been missed.
+None found. The button tests were read in the code. Nothing was tried in the emulator.
 
 ## Technical details
 
 Mapper 75, 8x16K PRG, 16x8K CHR. NMI $E13C, RESET $FFD0, IRQ $E17D.
 
-Status: **the unusual places were read in the code, the rest was only scanned automatically; no secret found.** Nothing was run.
+Status: **read in the code; no secret found.** Every use of the button variables that the tools find and Reset were read in the code; the rest of the game was not read line by line. Nothing was run.
 
-Pad routine: the controllers are read at bank 7 $E18A. Buttons in `$08`.
+Pad routine: bank 7 $E18A, which also reads controllers in the expansion port. Held buttons in `$06` and `$07`, new ones in `$08` and `$09`.
 Bits: A=80 B=40 Select=20 Start=10 Up=08 Down=04 Left=02 Right=01.
 
-A script looked at all uses of the button variables; a person read the first 24 or so and the unusual ones. They are ordinary: menus, movement, pause or leaving a screen.
+The uses are ordinary: the menus (a held button repeats, bank 6 $9268), Start for the pause (bank 7 $E0B6) and to leave the demo, and the play.
